@@ -1,0 +1,83 @@
+{
+  "rows": 290,
+  "success": 228,
+  "rejected": 62,
+  "all_rejections_have_fewer_than_three_radial_bins": true,
+  "rejected_cases": [
+    "03",
+    "11",
+    "12",
+    "21",
+    "22",
+    "25",
+    "26"
+  ],
+  "zero_metal_responses": 0,
+  "warning_count": 0,
+  "alpha1_variants_identical": true,
+  "frozen_code_and_manifest_match": true,
+  "hard_coverage_by_alpha": {
+    "0.0": 24,
+    "0.25": 24,
+    "0.5": 22,
+    "0.75": 22,
+    "1.0": 22
+  },
+  "case06_hard": [
+    {
+      "alpha": "0.0",
+      "metal_line_peak": "18.683689474246584",
+      "metal_line_top3": "15.994749615030443",
+      "metal_line_prominence": "1.062932835054359",
+      "anchors_inside": "15",
+      "anchors_outside": "825",
+      "soft_support_mm2": "20593.597412109375",
+      "band_background_mad": "17.57748830225109",
+      "rmse_exclude_3mm_HU": "0.0"
+    },
+    {
+      "alpha": "0.25",
+      "metal_line_peak": "18.355874342865057",
+      "metal_line_top3": "15.993586557491922",
+      "metal_line_prominence": "1.0508240002274714",
+      "anchors_inside": "15",
+      "anchors_outside": "835",
+      "soft_support_mm2": "20591.12548828125",
+      "band_background_mad": "17.46807680343385",
+      "rmse_exclude_3mm_HU": "4.603059740451408"
+    },
+    {
+      "alpha": "0.5",
+      "metal_line_peak": "17.994589559432452",
+      "metal_line_top3": "16.046320053862626",
+      "metal_line_prominence": "1.0285171860484892",
+      "anchors_inside": "15",
+      "anchors_outside": "839",
+      "soft_support_mm2": "20585.19287109375",
+      "band_background_mad": "17.49566249696493",
+      "rmse_exclude_3mm_HU": "9.206119480902816"
+    },
+    {
+      "alpha": "0.75",
+      "metal_line_peak": "17.664083714920164",
+      "metal_line_top3": "15.796499770441438",
+      "metal_line_prominence": "1.0024990422103874",
+      "anchors_inside": "15",
+      "anchors_outside": "840",
+      "soft_support_mm2": "20571.844482421875",
+      "band_background_mad": "17.620050465058824",
+      "rmse_exclude_3mm_HU": "13.809179221354222"
+    },
+    {
+      "alpha": "1.0",
+      "metal_line_peak": "17.255209859934077",
+      "metal_line_top3": "15.683045774833838",
+      "metal_line_prominence": "0.9659522526904804",
+      "anchors_inside": "15",
+      "anchors_outside": "831",
+      "soft_support_mm2": "20548.6083984375",
+      "band_background_mad": "17.86341903740366",
+      "rmse_exclude_3mm_HU": "18.41223896180563"
+    }
+  ]
+}

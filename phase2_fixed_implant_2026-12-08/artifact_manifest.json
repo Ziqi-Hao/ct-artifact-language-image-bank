@@ -1,0 +1,112 @@
+﻿[
+    {
+        "file":  "analyze_results.py",
+        "bytes":  5220,
+        "sha256":  "48c2e9c729e651289eca0dcb39754e2277ab82bddbc82657e8c6ce41ff6d5381"
+    },
+    {
+        "file":  "anatomy_clusters.json",
+        "bytes":  522,
+        "sha256":  "5e71cc639d20a07a1abe169f807616066d8c47df84172094d5220fc7fbf5a1c0"
+    },
+    {
+        "file":  "diagnostic_curves.png",
+        "bytes":  121982,
+        "sha256":  "36ab26a6dc9fa7cb709fded27f3885220d55c76aca5c6b4ea61e7d24b202f534"
+    },
+    {
+        "file":  "diagnostic_ladders.png",
+        "bytes":  588847,
+        "sha256":  "249cae62cbe9f4fd6eed7835774c489980b0f380d0f19d71cbde51c04883fa15"
+    },
+    {
+        "file":  "EXPERIMENT_PLAN.md",
+        "bytes":  2572,
+        "sha256":  "b687fe7484d95cd570a7818efe44a847b79ba7223f2a5b24384d942163265495"
+    },
+    {
+        "file":  "mask_qa.csv",
+        "bytes":  4808,
+        "sha256":  "fd3b3be964ccfca7ff1c5ac1425ec8a84377dd5ffb880cf9e388eb8ee3837ebb"
+    },
+    {
+        "file":  "mask_qa_01_10.png",
+        "bytes":  414406,
+        "sha256":  "c919e3f54c4fc57d307918ac22a953806c43dea2ef682e2162bc38af8941ba17"
+    },
+    {
+        "file":  "mask_qa_11_20.png",
+        "bytes":  416427,
+        "sha256":  "7833d73f6987fc69621c88e7409090cde001dee02ff390eb617ce679021dbf85"
+    },
+    {
+        "file":  "mask_qa_21_29.png",
+        "bytes":  522998,
+        "sha256":  "ad5a46a6aba683f4d9af1e2f3dda3e3b3b7cbb2baf13e50b6a6516c169a2f03d"
+    },
+    {
+        "file":  "mask_review.json",
+        "bytes":  1180,
+        "sha256":  "c3bc9b5bbf64ea348b17bc137589df9e585139bb859e09f6cc7ff887f31c5869"
+    },
+    {
+        "file":  "per_case_trends.csv",
+        "bytes":  48671,
+        "sha256":  "65481696cc9b580b8f58124406bdd7b4deedc80bf50471c39009cfc50a53729c"
+    },
+    {
+        "file":  "per_image.csv",
+        "bytes":  135743,
+        "sha256":  "d0622115d5716d720b5b690bba42efd762cb2b9f06dee601cf9b98ac35cf6f22"
+    },
+    {
+        "file":  "rejection_diagnostics.csv",
+        "bytes":  2659,
+        "sha256":  "d3ac11c543254092d3eb781d2a667c41374b9cdad6e8926caf93fe8f9b27c1df"
+    },
+    {
+        "file":  "rejection_tracebacks.json",
+        "bytes":  4917,
+        "sha256":  "e1d2dc8ca63c9c7ce5d3bec85a5d5f1d57c3493ddc5a99e6ab0eab7b90f4f19c"
+    },
+    {
+        "file":  "reproduce.ps1",
+        "bytes":  818,
+        "sha256":  "18f6a84b895b265129d5d4e970460c3459100bba23fbe42808a49446f54128ac"
+    },
+    {
+        "file":  "RESULTS.md",
+        "bytes":  10865,
+        "sha256":  "330eb41342625aec081c656a5ccb8c1205ed39a1a6667f50188da1b1f81d7c49"
+    },
+    {
+        "file":  "run_experiment.py",
+        "bytes":  11172,
+        "sha256":  "bfc270261e17182c54a2851a737264d28da05f42897b2cc9bebfbd0d4543f96c"
+    },
+    {
+        "file":  "run_manifest.json",
+        "bytes":  849,
+        "sha256":  "1d9b661c519b7571732064e876462d377ec09937942d0935ec4e8516b2e789cd"
+    },
+    {
+        "file":  "summary.json",
+        "bytes":  85202,
+        "sha256":  "0de55b398c5bd349ea928369906e060a8c4f4d086a58d111ba045d2e4d99a3b3"
+    },
+    {
+        "file":  "trends_feather2mm.png",
+        "bytes":  530154,
+        "sha256":  "cf57645edeab87b09e7297ae54ef80909d94af6fc4b47efef24fcd03f56a1726"
+    },
+    {
+        "file":  "trends_hard.png",
+        "bytes":  530998,
+        "sha256":  "51910593eda078436eafba545c8e5f7de1bfc818dfa2c782bdcf9a14a8e25df4"
+    },
+    {
+        "file":  "validation.json",
+        "bytes":  2495,
+        "sha256":  "1d450088655f0a3a3dcc55ff9899f44a66eeda40023d64a2d69285277e19c301"
+    }
+]

@@ -1,0 +1,21 @@
+{
+  "rows": 1377,
+  "authored": 230,
+  "counts": {
+    "observation": 115,
+    "graded": 345,
+    "query": 115,
+    "negative": 23,
+    "uncertain": 23,
+    "reference": 115,
+    "specific": 69,
+    "mixed": 300,
+    "normal": 16,
+    "quality": 256
+  },
+  "paired_contexts": 60,
+  "quality_targets": 16,
+  "unique_normalized_zh": 1377,
+  "unique_normalized_en": 1377,
+  "sha256": "eaaf7f78c3b65b2975e43d20174215214fad80b78c9da175bcd48def987aebd9"
+}

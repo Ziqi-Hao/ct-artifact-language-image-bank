@@ -1,0 +1,5214 @@
+{
+ "10.1148/rg.246045065": {
+  "title": [
+   "Artifacts in CT: Recognition and Avoidance"
+  ],
+  "author": [
+   {
+    "given": "Julia F.",
+    "family": "Barrett",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nicholas",
+    "family": "Keat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "RadioGraphics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2004,
+     11
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2004,
+     11
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "24",
+  "issue": "6",
+  "page": "1679-1691",
+  "article-number": null,
+  "DOI": "10.1148/rg.246045065",
+  "type": "journal-article"
+ },
+ "10.2217/iim.12.13": {
+  "title": [
+   "CT artifacts: causes and reduction techniques"
+  ],
+  "author": [
+   {
+    "given": "F Edward",
+    "family": "Boas",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dominik",
+    "family": "Fleischmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Imaging in Medicine"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2012,
+     4
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2012,
+     4
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "4",
+  "issue": "2",
+  "page": "229-240",
+  "article-number": null,
+  "DOI": "10.2217/iim.12.13",
+  "type": "journal-article"
+ },
+ "10.1016/j.compmedimag.2026.102728": {
+  "title": [
+   "A comprehensive review of CT artifact reduction: From traditional reduction techniques to deep learning methods"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6851-3492",
+    "authenticated-orcid": false,
+    "given": "Kai",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yinuo",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shuya",
+    "family": "Ji",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cai",
+    "family": "Meng",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chao",
+    "family": "Pan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhouping",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4599-876X",
+    "authenticated-orcid": false,
+    "given": "Diansheng",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Computerized Medical Imaging and Graphics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     3
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "129",
+  "issue": null,
+  "page": "102728",
+  "article-number": "102728",
+  "DOI": "10.1016/j.compmedimag.2026.102728",
+  "type": "journal-article"
+ },
+ "10.1148/rg.2021200049": {
+  "title": [
+   "Recognizing and Minimizing Artifacts at Dual-Energy                     CT"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4778-2383",
+    "authenticated-orcid": false,
+    "given": "Anushri",
+    "family": "Parakh",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0484-6658",
+    "authenticated-orcid": false,
+    "given": "Chansik",
+    "family": "An",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Simon",
+    "family": "Lennartz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7538-385X",
+    "authenticated-orcid": false,
+    "given": "Prabhakar",
+    "family": "Rajiah",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Benjamin M.",
+    "family": "Yeh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2779-7534",
+    "authenticated-orcid": false,
+    "given": "Frank J.",
+    "family": "Simeone",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dushyant V.",
+    "family": "Sahani",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6714-9190",
+    "authenticated-orcid": false,
+    "given": "Avinash R.",
+    "family": "Kambadakone",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "RadioGraphics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     3
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     3
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "41",
+  "issue": "2",
+  "page": "509-523",
+  "article-number": null,
+  "DOI": "10.1148/rg.2021200049",
+  "type": "journal-article"
+ },
+ "10.1016/j.nic.2022.01.001": {
+  "title": [
+   "Computed Tomography Imaging Artifacts in the Head and Neck Region"
+  ],
+  "author": [
+   {
+    "given": "Emily L.",
+    "family": "Marshall",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Daniel T.",
+    "family": "Ginat",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steffen",
+    "family": "Sammet",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Neuroimaging Clinics of North America"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     5
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     5
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "32",
+  "issue": "2",
+  "page": "271-277",
+  "article-number": null,
+  "DOI": "10.1016/j.nic.2022.01.001",
+  "type": "journal-article"
+ },
+ "10.1148/rg.2016160079": {
+  "title": [
+   "Artifacts at Cardiac CT: Physics and Solutions"
+  ],
+  "author": [
+   {
+    "given": "Kevin",
+    "family": "Kalisz",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ji",
+    "family": "Buethe",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sachin S.",
+    "family": "Saboo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Suhny",
+    "family": "Abbara",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sandra",
+    "family": "Halliburton",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Prabhakar",
+    "family": "Rajiah",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "RadioGraphics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     11
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2016,
+     11
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "36",
+  "issue": "7",
+  "page": "2064-2083",
+  "article-number": null,
+  "DOI": "10.1148/rg.2016160079",
+  "type": "journal-article"
+ },
+ "10.3174/ajnr.A6238": {
+  "title": [
+   "Unintended Consequences: Review of New Artifacts Introduced by Iterative Reconstruction CT Metal Artifact Reduction in Spine Imaging"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-4087-3418",
+    "authenticated-orcid": false,
+    "given": "D.R.",
+    "family": "Wayer",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7829-2336",
+    "authenticated-orcid": false,
+    "given": "N.Y.",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-5960-726X",
+    "authenticated-orcid": false,
+    "given": "B.J.",
+    "family": "Otto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6195-7111",
+    "authenticated-orcid": false,
+    "given": "A.M.",
+    "family": "Grayev",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-9292-7246",
+    "authenticated-orcid": false,
+    "given": "A.D.",
+    "family": "Kuner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "American Journal of Neuroradiology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     3
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2019,
+     10,
+     3
+    ]
+   ]
+  },
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "DOI": "10.3174/ajnr.a6238",
+  "type": "journal-article"
+ },
+ "10.1371/journal.pone.0248696": {
+  "title": [
+   "Comprehensive assessments of the open mouth dynamic maneuver and metal artifact reduction algorithm on computed tomography images of the oral cavity and oropharynx"
+  ],
+  "author": [
+   {
+    "given": "Yun Jung",
+    "family": "Bae",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Tae Eun",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-6310-1798",
+    "authenticated-orcid": true,
+    "given": "Byung Se",
+    "family": "Choi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8577-6964",
+    "authenticated-orcid": true,
+    "given": "Woo-Jin",
+    "family": "Jeong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Se Jin",
+    "family": "Cho",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Sung Hyun",
+    "family": "Baik",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0374-8658",
+    "authenticated-orcid": true,
+    "given": "Leonard",
+    "family": "Sunwoo",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Jae Hyoung",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "PLOS ONE"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     18
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     3,
+     18
+    ]
+   ]
+  },
+  "volume": "16",
+  "issue": "3",
+  "page": "e0248696",
+  "article-number": null,
+  "DOI": "10.1371/journal.pone.0248696",
+  "type": "journal-article"
+ },
+ "10.1002/acm2.14453": {
+  "title": [
+   "A robust index for metal artifact quantification in computed tomography"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0001-6056-9686",
+    "authenticated-orcid": false,
+    "given": "Jochen",
+    "family": "Cammin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Radiation Oncology University of Maryland  Baltimore Maryland USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Applied Clinical Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     25
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     6,
+     25
+    ]
+   ]
+  },
+  "volume": "25",
+  "issue": "8",
+  "page": null,
+  "article-number": "e14453",
+  "DOI": "10.1002/acm2.14453",
+  "type": "journal-article"
+ },
+ "10.1002/mp.14231": {
+  "title": [
+   "CT metal artifact reduction algorithms: Toward a framework for objective performance assessment"
+  ],
+  "author": [
+   {
+    "given": "J. Y.",
+    "family": "Vaishnav",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Diagnostic X‐Ray Systems Branch Office of In Vitro Diagnostic Devices and Radiological Health, Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     },
+     {
+      "name": "Canon Medical Systems, USA, Inc. 2441 Michelle Drive Tustin CA 92780 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "B.",
+    "family": "Ghammraoui",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Imaging, Diagnostics, and Software Reliability, Office of Science and Engineering Laboratories Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Leifer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Imaging, Diagnostics, and Software Reliability, Office of Science and Engineering Laboratories Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R.",
+    "family": "Zeng",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Imaging, Diagnostics, and Software Reliability, Office of Science and Engineering Laboratories Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "L.",
+    "family": "Jiang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Diagnostic X‐Ray Systems Branch Office of In Vitro Diagnostic Devices and Radiological Health, Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K. J.",
+    "family": "Myers",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Imaging, Diagnostics, and Software Reliability, Office of Science and Engineering Laboratories Center for Devices and Radiological Health United States Food &amp; Drug Administration 10903 New Hampshire Ave. Silver Spring MD 20993 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     5
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     6,
+     5
+    ]
+   ]
+  },
+  "volume": "47",
+  "issue": "8",
+  "page": "3344-3355",
+  "article-number": null,
+  "DOI": "10.1002/mp.14231",
+  "type": "journal-article"
+ },
+ "10.1186/s42492-022-00125-0": {
+  "title": [
+   "Cardiac CT blooming artifacts: clinical significance, root causes and potential solutions"
+  ],
+  "author": [
+   {
+    "given": "Jed D.",
+    "family": "Pack",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mufeng",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ge",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lohendran",
+    "family": "Baskaran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James",
+    "family": "Min",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7250-3406",
+    "authenticated-orcid": false,
+    "given": "Bruno",
+    "family": "De Man",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Visual Computing for Industry, Biomedicine, and Art"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     9
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     12,
+     9
+    ]
+   ]
+  },
+  "volume": "5",
+  "issue": "1",
+  "page": null,
+  "article-number": "29",
+  "DOI": "10.1186/s42492-022-00125-0",
+  "type": "journal-article"
+ },
+ "10.2214/ajr.174.4.1741049": {
+  "title": [
+   "Reduction of Contrast Material Dose and Artifacts by a Saline Flush Using  a Double Power Injector in Helical CT of the Thorax"
+  ],
+  "author": [
+   {
+    "given": "Patrick",
+    "family": "Haage",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "All authors: Department of Diagnostic Radiology, University of Technology,  Pauwelsstra. 30, D-52057 Aachen, Germany."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas",
+    "family": "Schmitz-Rode",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dolores",
+    "family": "Hübner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Werner",
+    "family": "Piroth",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Rolf W.",
+    "family": "Günther",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "American Journal of Roentgenology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2000,
+     4
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2000,
+     4
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "174",
+  "issue": "4",
+  "page": "1049-1053",
+  "article-number": null,
+  "DOI": "10.2214/ajr.174.4.1741049",
+  "type": "journal-article"
+ },
+ "10.2214/ajr.141.1.183": {
+  "title": [
+   "Truncated-view artifacts: clinical importance on CT"
+  ],
+  "author": [
+   {
+    "given": "JL",
+    "family": "Lehr",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "American Journal of Roentgenology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     1983,
+     7,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     1983,
+     7,
+     1
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "141",
+  "issue": "1",
+  "page": "183-191",
+  "article-number": null,
+  "DOI": "10.2214/ajr.141.1.183",
+  "type": "journal-article"
+ },
+ "10.1002/mp.16938": {
+  "title": [
+   "Reducing windmill artifacts in clinical spiral CT using a deep learning‐based projection raw data upsampling: Method and robustness evaluation"
+  ],
+  "author": [
+   {
+    "given": "Jan",
+    "family": "Magonov",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Division of X‐Ray Imaging and Computed Tomography German Cancer Research Center (DKFZ) Heidelberg Heidelberg Germany"
+     },
+     {
+      "name": "Computed Tomography Division Siemens Healthineers AG Forchheim Germany"
+     },
+     {
+      "name": "Medical Faculty Heidelberg University Heidelberg Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joscha",
+    "family": "Maier",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of X‐Ray Imaging and Computed Tomography German Cancer Research Center (DKFZ) Heidelberg Heidelberg Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Julien",
+    "family": "Erath",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computed Tomography Division Siemens Healthineers AG Forchheim Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Johan",
+    "family": "Sunnegårdh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computed Tomography Division Siemens Healthineers AG Forchheim Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eric",
+    "family": "Fournié",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computed Tomography Division Siemens Healthineers AG Forchheim Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Karl",
+    "family": "Stierstorfer",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Computed Tomography Division Siemens Healthineers AG Forchheim Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marc",
+    "family": "Kachelrieß",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of X‐Ray Imaging and Computed Tomography German Cancer Research Center (DKFZ) Heidelberg Heidelberg Germany"
+     },
+     {
+      "name": "Medical Faculty Heidelberg University Heidelberg Germany"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     16
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     3
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     16
+    ]
+   ]
+  },
+  "volume": "51",
+  "issue": "3",
+  "page": "1597-1616",
+  "article-number": null,
+  "DOI": "10.1002/mp.16938",
+  "type": "journal-article"
+ },
+ "10.1007/s10554-011-9862-x": {
+  "title": [
+   "Partial ring artifact on cardiac CT: image presentation and clinical implication"
+  ],
+  "author": [
+   {
+    "given": "Hsin-Yu",
+    "family": "Tsai",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Min-Chi",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "I-Chen",
+    "family": "Tsai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Clayton Chi-Chang",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "The International Journal of Cardiovascular Imaging"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2011,
+     4,
+     19
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2011,
+     6
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2011,
+     4,
+     19
+    ]
+   ]
+  },
+  "volume": "27",
+  "issue": "5",
+  "page": "689-693",
+  "article-number": null,
+  "DOI": "10.1007/s10554-011-9862-x",
+  "type": "journal-article"
+ },
+ "10.1118/1.2828403": {
+  "title": [
+   "Antialiasing backprojection for helical MDCT"
+  ],
+  "author": [
+   {
+    "given": "I.",
+    "family": "Mori",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2008,
+     2,
+     25
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2008,
+     3
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2008,
+     2,
+     25
+    ]
+   ]
+  },
+  "volume": "35",
+  "issue": "3",
+  "page": "1065-1077",
+  "article-number": null,
+  "DOI": "10.1118/1.2828403",
+  "type": "journal-article"
+ },
+ "10.3233/XST-211109": {
+  "title": [
+   "Cardiac CT motion artifact grading via semi-automatic labeling and vessel tracking using synthetic image-augmented training data"
+  ],
+  "author": [
+   {
+    "given": "Yongshun",
+    "family": "Xu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, University of Massachusetts Lowell, Lowell, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Asif",
+    "family": "Sushmit",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Qing",
+    "family": "Lyu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ying",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Molecular Imaging and Computed Tomography, GE Healthcare, 3000 N Grandview Boulevard, Waukesha, WI, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ximiao",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Molecular Imaging and Computed Tomography, GE Healthcare, 3000 N Grandview Boulevard, Waukesha, WI, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jonathan S.",
+    "family": "Maltz",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Molecular Imaging and Computed Tomography, GE Healthcare, 3000 N Grandview Boulevard, Waukesha, WI, USA"
+     },
+     {
+      "name": "Molecular Biophysics and Integrated Bioimaging, Lawrence Berkeley National Laboratory, University of California, Berkeley, CA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ge",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Biomedical Engineering, Rensselaer Polytechnic Institute, Troy, NY, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Hengyong",
+    "family": "Yu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Electrical and Computer Engineering, University of Massachusetts Lowell, Lowell, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of X-Ray Science and Technology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     4,
+     15
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     4,
+     15
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "30",
+  "issue": "3",
+  "page": "433-445",
+  "article-number": null,
+  "DOI": "10.3233/xst-211109",
+  "type": "journal-article"
+ },
+ "10.1016/j.ejmp.2026.105829": {
+  "title": [
+   "Fast scanning in chest CT: Investigating clinical and technical image quality features"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-3078-9781",
+    "authenticated-orcid": false,
+    "given": "Vera",
+    "family": "Tormodsrud",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0001-5638-650X",
+    "authenticated-orcid": false,
+    "given": "Jan",
+    "family": "Glittum",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "David J.",
+    "family": "Goodenough",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joshua",
+    "family": "Levy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8682-7767",
+    "authenticated-orcid": false,
+    "given": "Kristin",
+    "family": "Jensen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Physica Medica"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "147",
+  "issue": null,
+  "page": "105829",
+  "article-number": "105829",
+  "DOI": "10.1016/j.ejmp.2026.105829",
+  "type": "journal-article"
+ },
+ "10.1007/s10278-026-01942-y": {
+  "title": [
+   "Automatic Detection of Multiple Artifacts in Computed Tomography Images by Self-Attention Guided Vision Transformer"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0009-6865-0353",
+    "authenticated-orcid": false,
+    "given": "Xiaolin",
+    "family": "Meng",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Heng",
+    "family": "Cao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Cheng",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yang",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Manhua",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Imaging Informatics in Medicine"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     31
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     31
+    ]
+   ]
+  },
+  "volume": null,
+  "issue": null,
+  "page": null,
+  "article-number": null,
+  "DOI": "10.1007/s10278-026-01942-y",
+  "type": "journal-article"
+ },
+ "10.3390/s22155666": {
+  "title": [
+   "Graph-Based Motion Artifacts Detection Method from Head Computed Tomography Images"
+  ],
+  "author": [
+   {
+    "given": "Yiwen",
+    "family": "Liu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Computer Science and Engineering, Northeastern University, Shenyang 110819, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Tao",
+    "family": "Wen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Computer Science and Engineering, Northeastern University, Shenyang 110819, China"
+     },
+     {
+      "name": "Department of Computer Science and Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Wei",
+    "family": "Sun",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Computer Science, Neusoft Institute Guangdong, Foshan 528225, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Zhenyu",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science and Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoying",
+    "family": "Song",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Computer Science and Technology, Dalian Neusoft University of Information, Dalian 116023, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Xuan",
+    "family": "He",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "College of Medicine and Biological Information Engineering, Northeastern University, Shenyang 110819, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0006-4367-6301",
+    "authenticated-orcid": false,
+    "given": "Shuo",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Information Science and Engineering, Northeastern University, Shenyang 110819, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Zhenning",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Information Science and Engineering, Northeastern University, Shenyang 110819, China"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Sensors"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     28
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     7,
+     28
+    ]
+   ]
+  },
+  "volume": "22",
+  "issue": "15",
+  "page": "5666",
+  "article-number": null,
+  "DOI": "10.3390/s22155666",
+  "type": "journal-article"
+ },
+ "10.1007/978-3-031-59091-7_2": {
+  "title": [
+   "Computed Tomography Artefact Detection Using Deep Learning—Towards Automated Quality Assurance"
+  ],
+  "author": [
+   {
+    "given": "S. I.",
+    "family": "Inkinen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A. O.",
+    "family": "Kotiaho",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.",
+    "family": "Hanni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M. T.",
+    "family": "Nieminen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M. A. K.",
+    "family": "Brix",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Communications in Computer and Information Science",
+   "Digital Health and Wireless Solutions"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     5
+    ]
+   ]
+  },
+  "volume": null,
+  "issue": null,
+  "page": "17-28",
+  "article-number": null,
+  "DOI": "10.1007/978-3-031-59091-7_2",
+  "type": "book-chapter"
+ },
+ "10.1186/s42492-024-00171-w": {
+  "title": [
+   "IQAGPT: computed tomography image quality assessment with vision-language and ChatGPT models"
+  ],
+  "author": [
+   {
+    "given": "Zhihao",
+    "family": "Chen",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bin",
+    "family": "Hu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chuang",
+    "family": "Niu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tao",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuxin",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-0604-3197",
+    "authenticated-orcid": false,
+    "given": "Hongming",
+    "family": "Shan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ge",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Visual Computing for Industry, Biomedicine, and Art"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     5
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     8,
+     5
+    ]
+   ]
+  },
+  "volume": "7",
+  "issue": "1",
+  "page": null,
+  "article-number": "20",
+  "DOI": "10.1186/s42492-024-00171-w",
+  "type": "journal-article"
+ },
+ "10.1016/j.media.2024.103343": {
+  "title": [
+   "Low-dose computed tomography perceptual image quality assessment"
+  ],
+  "author": [
+   {
+    "given": "Wonkyeong",
+    "family": "Lee",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Fabian",
+    "family": "Wagner",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adrian",
+    "family": "Galdran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yongyi",
+    "family": "Shi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wenjun",
+    "family": "Xia",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ge",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xuanqin",
+    "family": "Mou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Md. Atik",
+    "family": "Ahamed",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abdullah Al Zubaer",
+    "family": "Imran",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ji Eun",
+    "family": "Oh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kyungsang",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jong Tak",
+    "family": "Baek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dongheon",
+    "family": "Lee",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Boohwi",
+    "family": "Hong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philip",
+    "family": "Tempelman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Donghang",
+    "family": "Lyu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adrian",
+    "family": "Kuiper",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Lars",
+    "family": "van Blokland",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maria Baldeon",
+    "family": "Calisto",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Scott",
+    "family": "Hsieh",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Minah",
+    "family": "Han",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jongduk",
+    "family": "Baek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andreas",
+    "family": "Maier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Adam",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Garry Evan",
+    "family": "Gold",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9273-034X",
+    "authenticated-orcid": false,
+    "given": "Jang-Hwan",
+    "family": "Choi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Medical Image Analysis"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "99",
+  "issue": null,
+  "page": "103343",
+  "article-number": "103343",
+  "DOI": "10.1016/j.media.2024.103343",
+  "type": "journal-article"
+ },
+ "10.1016/j.jacr.2025.11.002": {
+  "title": [
+   "The ACR Medical Image Quality Assessment System (MIQAS): A Unified Approach to Image Quality Assessment in Radiology"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-1157-5905",
+    "authenticated-orcid": false,
+    "given": "David B.",
+    "family": "Larson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ella A.",
+    "family": "Kazerooni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ben C.",
+    "family": "Wandtke",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maxwell",
+    "family": "Amurao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7943-7851",
+    "authenticated-orcid": false,
+    "given": "Matthew S.",
+    "family": "Davenport",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mary S.",
+    "family": "Newell",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0003-7104-3761",
+    "authenticated-orcid": false,
+    "given": "Sarah M.",
+    "family": "Pittman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrei S.",
+    "family": "Purysko",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anthony J.",
+    "family": "Scuderi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mythreyi",
+    "family": "Bhargavan-Chatfield",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of the American College of Radiology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     4
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "23",
+  "issue": "4",
+  "page": "623-633",
+  "article-number": null,
+  "DOI": "10.1016/j.jacr.2025.11.002",
+  "type": "journal-article"
+ },
+ "10.1097/RLI.0000000000001062": {
+  "title": [
+   "Improving the Safety of Computed Tomography Through Automated Quality Measurement"
+  ],
+  "author": [
+   {
+    "given": "Rebecca",
+    "family": "Smith-Bindman",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yifei",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Carly",
+    "family": "Stewart",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jason",
+    "family": "Luong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philip W.",
+    "family": "Chu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marc",
+    "family": "Kohli",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Antonio C.",
+    "family": "Westphalen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Eliot",
+    "family": "Siegel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Monika",
+    "family": "Ray",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Timothy P.",
+    "family": "Szczykutowicz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew B.",
+    "family": "Bindman",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Patrick S.",
+    "family": "Romano",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Investigative Radiology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     24
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     1,
+     24
+    ]
+   ]
+  },
+  "volume": "59",
+  "issue": "8",
+  "page": "569-576",
+  "article-number": null,
+  "DOI": "10.1097/rli.0000000000001062",
+  "type": "journal-article"
+ },
+ "10.1186/s13244-025-02037-y": {
+  "title": [
+   "Objective assessment of diagnostic image quality in CT scans: what radiologists and researchers need to know"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0007-7026-3112",
+    "authenticated-orcid": false,
+    "given": "Eva J. I.",
+    "family": "Hoeijmakers",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Bibi",
+    "family": "Martens",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Joachim E.",
+    "family": "Wildberger",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Thomas G.",
+    "family": "Flohr",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Cécile R. L. P. N.",
+    "family": "Jeukens",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Insights into Imaging"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     10
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     7,
+     10
+    ]
+   ]
+  },
+  "volume": "16",
+  "issue": "1",
+  "page": null,
+  "article-number": "154",
+  "DOI": "10.1186/s13244-025-02037-y",
+  "type": "journal-article"
+ },
+ "10.2214/AJR.14.13613": {
+  "title": [
+   "Automated Technique to Measure Noise in Clinical CT Examinations"
+  ],
+  "author": [
+   {
+    "given": "Olav",
+    "family": "Christianson",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Ravin Advanced Imaging Laboratories, Duke University, 2424 Erwin Rd, Ste 302, Durham, NC 27705."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "James",
+    "family": "Winslow",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Ravin Advanced Imaging Laboratories, Duke University, 2424 Erwin Rd, Ste 302, Durham, NC 27705."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Donald P.",
+    "family": "Frush",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Duke University Medical Center, Durham, NC."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ehsan",
+    "family": "Samei",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Ravin Advanced Imaging Laboratories, Duke University, 2424 Erwin Rd, Ste 302, Durham, NC 27705."
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "American Journal of Roentgenology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2015,
+     7
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2015,
+     7
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "205",
+  "issue": "1",
+  "page": "W93-W99",
+  "article-number": null,
+  "DOI": "10.2214/ajr.14.13613",
+  "type": "journal-article"
+ },
+ "10.1002/acm2.70288": {
+  "title": [
+   "A comparative evaluation of CT global noise calculation methods for clinical image quality assessment"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0009-1807-1687",
+    "authenticated-orcid": false,
+    "given": "Charles M",
+    "family": "Weaver",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Division of Diagnostic and Nuclear Medical Physics Department of Radiology University of Kentucky College of Medicine  Lexington Kentucky USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6838-849X",
+    "authenticated-orcid": false,
+    "given": "Gary",
+    "family": "Ge",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Diagnostic and Nuclear Medical Physics Department of Radiology University of Kentucky College of Medicine  Lexington Kentucky USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Alexander",
+    "family": "Alsalihi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Diagnostic and Nuclear Medical Physics Department of Radiology University of Kentucky College of Medicine  Lexington Kentucky USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2006-9964",
+    "authenticated-orcid": false,
+    "given": "Jie",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Division of Diagnostic and Nuclear Medical Physics Department of Radiology University of Kentucky College of Medicine  Lexington Kentucky USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Applied Clinical Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     10
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     14
+    ]
+   ]
+  },
+  "volume": "26",
+  "issue": "10",
+  "page": null,
+  "article-number": "e70288",
+  "DOI": "10.1002/acm2.70288",
+  "type": "journal-article"
+ },
+ "10.1002/mp.12729": {
+  "title": [
+   "Automated image quality assessment for chest <scp>CT</scp> scans"
+  ],
+  "author": [
+   {
+    "given": "Anthony P.",
+    "family": "Reeves",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Electrical and Computer Engineering Cornell University Ithaca NY 14850 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yiting",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Electrical and Computer Engineering Cornell University Ithaca NY 14850 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shuang",
+    "family": "Liu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Electrical and Computer Engineering Cornell University Ithaca NY 14850 USA"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     8
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2018,
+     2
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2018,
+     1,
+     8
+    ]
+   ]
+  },
+  "volume": "45",
+  "issue": "2",
+  "page": "561-578",
+  "article-number": null,
+  "DOI": "10.1002/mp.12729",
+  "type": "journal-article"
+ },
+ "10.1109/SIU71813.2026.11636632": {
+  "title": [
+   "Structured CT Imaging Artefact Assessment using Vision-Language Models"
+  ],
+  "author": [
+   {
+    "given": "Reyhan",
+    "family": "Hoşavcı",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Fatih Sultan Mehmet Vakıf Üniversitesi",
+      "place": [
+       "İstanbul, Türkiye"
+      ],
+      "department": [
+       "Biyomedikal Mühendisliği Bölümü"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R. Kübra",
+    "family": "Kumrular",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "İzmir Bakırçay Üniversitesi",
+      "place": [
+       "İzmir, Türkiye"
+      ],
+      "department": [
+       "Biyomedikal Mühendisliği Bölümü"
+      ]
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "2026 34th Signal Processing and Communications Applications Conference (SIU)"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2026,
+     7
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": null,
+  "issue": null,
+  "page": "1-4",
+  "article-number": null,
+  "DOI": "10.1109/siu71813.2026.11636632",
+  "type": "proceedings-article"
+ },
+ "10.1038/s41597-023-02484-6": {
+  "title": [
+   "2DeteCT - A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning"
+  ],
+  "author": [
+   {
+    "given": "Maximilian B.",
+    "family": "Kiss",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sophia B.",
+    "family": "Coban",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K. Joost",
+    "family": "Batenburg",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tristan",
+    "family": "van Leeuwen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-8763-5177",
+    "authenticated-orcid": false,
+    "given": "Felix",
+    "family": "Lucka",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Scientific Data"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     4
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2023,
+     9,
+     4
+    ]
+   ]
+  },
+  "volume": "10",
+  "issue": "1",
+  "page": null,
+  "article-number": "576",
+  "DOI": "10.1038/s41597-023-02484-6",
+  "type": "journal-article"
+ },
+ "10.1038/s41551-025-01599-y": {
+  "title": [
+   "Generalist foundation models from a multimodal dataset for 3D computed tomography"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0003-2932-3105",
+    "authenticated-orcid": false,
+    "given": "Ibrahim Ethem",
+    "family": "Hamamci",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7266-9844",
+    "authenticated-orcid": false,
+    "given": "Sezgin",
+    "family": "Er",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chenyu",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0003-2931-1654",
+    "authenticated-orcid": false,
+    "given": "Furkan",
+    "family": "Almas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ayse Gulnihan",
+    "family": "Simsek",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Sevval Nil",
+    "family": "Esirgun",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Irem",
+    "family": "Dogan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0005-4489-0556",
+    "authenticated-orcid": false,
+    "given": "Omer Faruk",
+    "family": "Durugol",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Benjamin",
+    "family": "Hou",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4435-7207",
+    "authenticated-orcid": false,
+    "given": "Suprosanna",
+    "family": "Shit",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weicheng",
+    "family": "Dai",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0008-4220-4403",
+    "authenticated-orcid": false,
+    "given": "Murong",
+    "family": "Xu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0261-2660",
+    "authenticated-orcid": false,
+    "given": "Hadrien",
+    "family": "Reynaud",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-2251-2093",
+    "authenticated-orcid": false,
+    "given": "Muhammed Furkan",
+    "family": "Dasdelen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-6308-2926",
+    "authenticated-orcid": false,
+    "given": "Bastian",
+    "family": "Wittmann",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-8914-3427",
+    "authenticated-orcid": false,
+    "given": "Tamaz",
+    "family": "Amiranashvili",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Enis",
+    "family": "Simsar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mehmet",
+    "family": "Simsar",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Emine Bensu",
+    "family": "Erdemir",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Abdullah",
+    "family": "Alanbay",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Anjany",
+    "family": "Sekuboyina",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Berkan",
+    "family": "Lafci",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ahmet",
+    "family": "Kaplan",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9998-916X",
+    "authenticated-orcid": false,
+    "given": "Zhiyong",
+    "family": "Lu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Malgorzata",
+    "family": "Polacin",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-7813-5023",
+    "authenticated-orcid": false,
+    "given": "Bernhard",
+    "family": "Kainz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-7321-5676",
+    "authenticated-orcid": false,
+    "given": "Christian",
+    "family": "Bluethgen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0001-9893-9136",
+    "authenticated-orcid": false,
+    "given": "Kayhan",
+    "family": "Batmanghelich",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Mehmet Kemal",
+    "family": "Ozdemir",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-4136-5690",
+    "authenticated-orcid": false,
+    "given": "Bjoern",
+    "family": "Menze",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Nature Biomedical Engineering"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     12
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     12
+    ]
+   ]
+  },
+  "volume": "10",
+  "issue": "8",
+  "page": "1610-1628",
+  "article-number": null,
+  "DOI": "10.1038/s41551-025-01599-y",
+  "type": "journal-article"
+ },
+ "10.1038/s41597-025-05922-9": {
+  "title": [
+   "Development of a large-scale grounded vision language dataset for chest CT analysis"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-7696-9366",
+    "authenticated-orcid": false,
+    "given": "Xiaoman",
+    "family": "Zhang",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chaoyi",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ziheng",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Jiayu",
+    "family": "Lei",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weiwei",
+    "family": "Tian",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-5390-9053",
+    "authenticated-orcid": false,
+    "given": "Ya",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0009-0002-8609-6826",
+    "authenticated-orcid": false,
+    "given": "Weidi",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0002-3196-2347",
+    "authenticated-orcid": false,
+    "given": "Yanfeng",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Scientific Data"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ]
+  },
+  "volume": "12",
+  "issue": "1",
+  "page": null,
+  "article-number": "1636",
+  "DOI": "10.1038/s41597-025-05922-9",
+  "type": "journal-article"
+ },
+ "10.18653/v1/2024.findings-acl.765": {
+  "title": [
+   "RadGraph-XL: A Large-Scale Expert-Annotated Dataset for Entity and Relation Extraction from Radiology Reports"
+  ],
+  "author": [
+   {
+    "given": "Jean-Benoit",
+    "family": "Delbrouck",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Pierre",
+    "family": "Chambon",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Zhihong",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Maya",
+    "family": "Varma",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrew",
+    "family": "Johnston",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Louis",
+    "family": "Blankemeier",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dave",
+    "family": "Van Veen",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Tan",
+    "family": "Bui",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Steven",
+    "family": "Truong",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Curtis",
+    "family": "Langlotz",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Findings of the Association for Computational Linguistics ACL 2024"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": null,
+  "issue": null,
+  "page": "12902-12915",
+  "article-number": null,
+  "DOI": "10.18653/v1/2024.findings-acl.765",
+  "type": "proceedings-article"
+ },
+ "10.18653/v1/2024.emnlp-main.836": {
+  "title": [
+   "RaTEScore: A Metric for Radiology Report Generation"
+  ],
+  "author": [
+   {
+    "given": "Weike",
+    "family": "Zhao",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chaoyi",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaoman",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Ya",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yanfeng",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weidi",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": null,
+  "issue": null,
+  "page": "15004-15019",
+  "article-number": null,
+  "DOI": "10.18653/v1/2024.emnlp-main.836",
+  "type": "proceedings-article"
+ },
+ "10.3174/ajnr.A3433": {
+  "title": [
+   "Quality of Extracranial Carotid Evaluation with 256-Section CT"
+  ],
+  "author": [
+   {
+    "given": "J.M.",
+    "family": "Johnson",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "M.S.",
+    "family": "Reed",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "H.N.",
+    "family": "Burbank",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "C.G.",
+    "family": "Filippi",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "American Journal of Neuroradiology"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     3,
+     7
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2013,
+     3,
+     7
+    ]
+   ]
+  },
+  "volume": "34",
+  "issue": "8",
+  "page": "1626-1631",
+  "article-number": null,
+  "DOI": "10.3174/ajnr.a3433",
+  "type": "journal-article"
+ },
+ "10.3389/fsurg.2021.732607": {
+  "title": [
+   "A Clinical Study Investigating Whether the Tongue-Out Position Improves the Quality of the Anatomical Appearance of the Pharynx on CT Imaging"
+  ],
+  "author": [
+   {
+    "given": "Jin-Long",
+    "family": "Wu",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Rui-Gang",
+    "family": "Ge",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Guang-Jian",
+    "family": "Tang",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Frontiers in Surgery"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     29
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2021,
+     9,
+     29
+    ]
+   ]
+  },
+  "volume": "8",
+  "issue": null,
+  "page": null,
+  "article-number": "732607",
+  "DOI": "10.3389/fsurg.2021.732607",
+  "type": "journal-article"
+ },
+ "10.1002/acm2.13797": {
+  "title": [
+   "Joint application of hybrid iterative reconstruction and adaptive filters on neck‐and‐shoulder CT imaging: A clinical evaluation"
+  ],
+  "author": [
+   {
+    "given": "Wenfeng",
+    "family": "Jin",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Radiology First Affiliated Hospital of Kunming Medical University  Kunming China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yifei",
+    "family": "Ma",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "United Imaging Healthcare  Shanghai China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dan",
+    "family": "Han",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology First Affiliated Hospital of Kunming Medical University  Kunming China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xiaojie",
+    "family": "Xie",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology First Affiliated Hospital of Kunming Medical University  Kunming China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Weiyuan",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology First Affiliated Hospital of Kunming Medical University  Kunming China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yan",
+    "family": "Wu",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology First Affiliated Hospital of Kunming Medical University  Kunming China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guozhi",
+    "family": "Zhang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "United Imaging Healthcare  Shanghai China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Journal of Applied Clinical Medical Physics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     14
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2022,
+     12
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2022,
+     10,
+     14
+    ]
+   ]
+  },
+  "volume": "23",
+  "issue": "12",
+  "page": null,
+  "article-number": "e13797",
+  "DOI": "10.1002/acm2.13797",
+  "type": "journal-article"
+ },
+ "10.1177/0846537120920530": {
+  "title": [
+   "Multiplatform, Non-Breath-Hold Fast Scanning Protocols: Should We Stop Giving Breath-Hold Instructions for Routine Chest CT?"
+  ],
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0000-0002-8689-9701",
+    "authenticated-orcid": false,
+    "given": "Ruhani",
+    "family": "Doda Khera",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Chayanin",
+    "family": "Nitiwarangkul",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     },
+     {
+      "name": "Department of Diagnostic and Therapeutic Radiology, Ramathibodi Hospital, Mahidol University, Ratchatewi, Bangkok, Thailand"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Ramandeep",
+    "family": "Singh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "ORCID": "https://orcid.org/0000-0003-0402-4037",
+    "authenticated-orcid": false,
+    "given": "Fatemeh",
+    "family": "Homayounieh",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Subba R.",
+    "family": "Digumarthy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Mannudeep K.",
+    "family": "Kalra",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Department of Radiology, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA"
+     }
+    ],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Canadian Association of Radiologists Journal"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     4
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2021,
+     8
+    ]
+   ]
+  },
+  "published-online": {
+   "date-parts": [
+    [
+     2020,
+     5,
+     4
+    ]
+   ]
+  },
+  "volume": "72",
+  "issue": "3",
+  "page": "505-511",
+  "article-number": null,
+  "DOI": "10.1177/0846537120920530",
+  "type": "journal-article"
+ },
+ "10.1371/journal.pone.0146949": {
+  "title": [
+   "High-Pitch CT Pulmonary Angiography in Third Generation Dual-Source CT: Image Quality in an Unselected Patient Population"
+  ],
+  "author": [
+   {
+    "given": "Bastian O.",
+    "family": "Sabel",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kristijan",
+    "family": "Buric",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Nora",
+    "family": "Karara",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Kolja M.",
+    "family": "Thierfelder",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Julien",
+    "family": "Dinkel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Wieland H.",
+    "family": "Sommer",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Felix G.",
+    "family": "Meinel",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "PLOS ONE"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     12
+    ]
+   ]
+  },
+  "published-print": null,
+  "published-online": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     12
+    ]
+   ]
+  },
+  "volume": "11",
+  "issue": "2",
+  "page": "e0146949",
+  "article-number": null,
+  "DOI": "10.1371/journal.pone.0146949",
+  "type": "journal-article"
+ },
+ "10.1016/j.compmedimag.2003.09.001": {
+  "title": [
+   "Assessment of VIE image quality using helical CT angiography: in vitro phantom study"
+  ],
+  "author": [
+   {
+    "given": "Zhonghua",
+    "family": "Sun",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "John R.",
+    "family": "Winder",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Barry E.",
+    "family": "Kelly",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Peter K.",
+    "family": "Ellis",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Peter T.",
+    "family": "Kennedy",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "David G.",
+    "family": "Hirst",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "Computerized Medical Imaging and Graphics"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2004,
+     1
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2004,
+     1
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": "28",
+  "issue": "1-2",
+  "page": "3-12",
+  "article-number": null,
+  "DOI": "10.1016/j.compmedimag.2003.09.001",
+  "type": "journal-article"
+ },
+ "10.1109/CVPR52734.2025.02757": {
+  "title": [
+   "Vision-Language Models Do Not Understand Negation"
+  ],
+  "author": [
+   {
+    "given": "Kumail",
+    "family": "Alhamoud",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "MIT"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Shaden",
+    "family": "Alshammari",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "MIT"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yonglong",
+    "family": "Tian",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "OpenAI"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Guohao",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Oxford"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Philip H.S.",
+    "family": "Torr",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Oxford"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yoon",
+    "family": "Kim",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "MIT"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Marzyeh",
+    "family": "Ghassemi",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "MIT"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "container-title": [
+   "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)"
+  ],
+  "published": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     10
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     10
+    ]
+   ]
+  },
+  "published-online": null,
+  "volume": null,
+  "issue": null,
+  "page": "29612-29622",
+  "article-number": null,
+  "DOI": "10.1109/cvpr52734.2025.02757",
+  "type": "proceedings-article"
+ }
+}

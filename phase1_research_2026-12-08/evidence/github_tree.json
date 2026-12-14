@@ -1,0 +1,612 @@
+﻿{
+    "sha":  "4993e87360912277d6c6f2235b91031b85f363f1",
+    "url":  "https://api.github.com/repos/xcist/example/git/trees/4993e87360912277d6c6f2235b91031b85f363f1",
+    "tree":  [
+                 {
+                     "path":  "AAPM_datachallenge",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "71824e939eba73306100df1f1d7579d5ad3a94ed",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/71824e939eba73306100df1f1d7579d5ad3a94ed"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/Overview.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "424cc5246986d291382a23abf26be07f95ba8010",
+                     "size":  2602,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/424cc5246986d291382a23abf26be07f95ba8010"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/assets",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "db1a00262cc5539913c2007f4629f5586aae3c2b",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/db1a00262cc5539913c2007f4629f5586aae3c2b"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/assets/Eval_Table1.png",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8fd57ac5d2aa66888be7c7a9accc39a62a823736",
+                     "size":  78964,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8fd57ac5d2aa66888be7c7a9accc39a62a823736"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/assets/Figure1.png",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "1c9ebb8b6b9a6c15a7cd443c073a7ba24b50c9a4",
+                     "size":  62702,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/1c9ebb8b6b9a6c15a7cd443c073a7ba24b50c9a4"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/assets/Figure2-3.png",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "dee15f795efc4dbf6e016d8ed4eef2c963c155b7",
+                     "size":  568490,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/dee15f795efc4dbf6e016d8ed4eef2c963c155b7"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/assets/Figure4.png",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "669d0d4ffb589e7e92cddb21910fd4be0ca7ed73",
+                     "size":  1086534,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/669d0d4ffb589e7e92cddb21910fd4be0ca7ed73"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/data_generation.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "bc155562236dad18014597875f34a593d0777c69",
+                     "size":  7117,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/bc155562236dad18014597875f34a593d0777c69"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/obsolete",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "023024fe32155a3c53afa33c43143fbcd694f56c",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/023024fe32155a3c53afa33c43143fbcd694f56c"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/obsolete/metric",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "23f66def5edc90e403f0e4951d09b5bec982e87a",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/23f66def5edc90e403f0e4951d09b5bec982e87a"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/obsolete/metric/AAPMmetric.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "340f77734a83f7fe6f2624ba83feeeec7683f1ac",
+                     "size":  3004,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/340f77734a83f7fe6f2624ba83feeeec7683f1ac"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/obsolete/metric/readme.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "3becdf0c6b2f9d87b951f2265060e41e59abe5a6",
+                     "size":  1499,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/3becdf0c6b2f9d87b951f2265060e41e59abe5a6"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "b3a1fa75b1e5d7ea2316ab30b68a8704dd4e97f7",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/b3a1fa75b1e5d7ea2316ab30b68a8704dd4e97f7"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon/AAPMProj.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "d1ada1ab4d0b24421e0e89ca5e82e4eaae649b68",
+                     "size":  3352,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/d1ada1ab4d0b24421e0e89ca5e82e4eaae649b68"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon/AAPMRecon.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "2119a1791bd2d581272c6d353f86ad10ea65082f",
+                     "size":  13374,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/2119a1791bd2d581272c6d353f86ad10ea65082f"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon/out.prep",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "e3b6756a7478a7d8420e439193345eccafa0f405",
+                     "size":  3600000,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/e3b6756a7478a7d8420e439193345eccafa0f405"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon/out_512x512x1.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "bc4878b77d39b7bc99daa2fdd3d1539d36ef952f",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/bc4878b77d39b7bc99daa2fdd3d1539d36ef952f"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/proj_and_recon/readme.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "6c2b874124227f2ee5cfb5393c16ef77c9aef5bb",
+                     "size":  4485,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/6c2b874124227f2ee5cfb5393c16ef77c9aef5bb"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/readme.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "5b6cdf505f9df88ef9fd3d09f66478e7157b46b1",
+                     "size":  7339,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/5b6cdf505f9df88ef9fd3d09f66478e7157b46b1"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "1805360fbd911a3a777dc5c46750ec6e259a6ad8",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/1805360fbd911a3a777dc5c46750ec6e259a6ad8"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/1_data_dicts",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "0af74a4d459820078df2d3ab2b22aee45c52ee33",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/0af74a4d459820078df2d3ab2b22aee45c52ee33"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/1_data_dicts/base.pkl",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "6307fc2b0a32010512f26b74d746e8f9e0457fb7",
+                     "size":  31458931,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/6307fc2b0a32010512f26b74d746e8f9e0457fb7"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/1_data_dicts/parameters.pkl",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "b8e2dcb0c437ad4f8828d03f40147c4b9b9ddd5e",
+                     "size":  1582,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/b8e2dcb0c437ad4f8828d03f40147c4b9b9ddd5e"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/1_data_dicts/structures.pkl",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "4b2c180ac6b4b31f2a9eb60d641654504be9f539",
+                     "size":  63714659,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/4b2c180ac6b4b31f2a9eb60d641654504be9f539"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/1_data_dicts/wmetal.pkl",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8b77b9107e6dbf097bba1a114e2253916cf7ada2",
+                     "size":  31458931,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8b77b9107e6dbf097bba1a114e2253916cf7ada2"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/2_results",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "d564d0bc3dd917926892c55e3706cc116d5b165e",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/2_results/.gitkeep",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+                     "size":  0,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/3_scoring",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "d564d0bc3dd917926892c55e3706cc116d5b165e",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/3_scoring/.gitkeep",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+                     "size":  0,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/readme.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "c77cf6eb3d91b0ad6016bf3040440bc8af84f08d",
+                     "size":  585,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/c77cf6eb3d91b0ad6016bf3040440bc8af84f08d"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/score.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "5cfff0e7942f252634edad55421c328437d7ec74",
+                     "size":  15694,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/5cfff0e7942f252634edad55421c328437d7ec74"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "c4b82216854eabbfbd08fe79741732260a53a200",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/c4b82216854eabbfbd08fe79741732260a53a200"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/01.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "4618d46e63acbe3509917947cf3e8afa43123615",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/4618d46e63acbe3509917947cf3e8afa43123615"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/02.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "71e890b64d3cd02526fc81873deda9ce9e26cc04",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/71e890b64d3cd02526fc81873deda9ce9e26cc04"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/03.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "04d1bc03d64c16aba1b079883392643873a879f9",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/04d1bc03d64c16aba1b079883392643873a879f9"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/04.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "f50e557901c6ca526fa2291f0f553c3949cfaa0d",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/f50e557901c6ca526fa2291f0f553c3949cfaa0d"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/05.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "1e3e4f7874cf87d71f1757b2abf9c1a0f20647b0",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/1e3e4f7874cf87d71f1757b2abf9c1a0f20647b0"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/06.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "55fcc135479770d09bcd368efad3f88b32e2eba3",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/55fcc135479770d09bcd368efad3f88b32e2eba3"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/07.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "98522b6f6661e5088dc3983f7d2f17a3f08926e4",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/98522b6f6661e5088dc3983f7d2f17a3f08926e4"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/08.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "e392ab210495454f1d8ee7c9e105210294bad0d3",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/e392ab210495454f1d8ee7c9e105210294bad0d3"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/09.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "94fafcf267e40d7eabdca0e0a8df74480cefd55a",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/94fafcf267e40d7eabdca0e0a8df74480cefd55a"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/10.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8dce6c03e1f4dc0aa7e06d4a207ac979eb488eb6",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8dce6c03e1f4dc0aa7e06d4a207ac979eb488eb6"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/11.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "7e71bf589a9cccbe9db9364ba881efcd1dc302ec",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/7e71bf589a9cccbe9db9364ba881efcd1dc302ec"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/12.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8c32db547d63c34aadf80eff404b3c3982b54bcf",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8c32db547d63c34aadf80eff404b3c3982b54bcf"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/13.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "c2a73c726d44ad43cf6ca355eeb29a22fb2dbde4",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/c2a73c726d44ad43cf6ca355eeb29a22fb2dbde4"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/14.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "3bb21b28475edf07ebe96a465002a78161add969",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/3bb21b28475edf07ebe96a465002a78161add969"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/15.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "a80b5354a6b59dba84e16b3b4e4bd486b54b3a4e",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/a80b5354a6b59dba84e16b3b4e4bd486b54b3a4e"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/16.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "b4221ec19482db7ead64bfd3fd687a54436dc4de",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/b4221ec19482db7ead64bfd3fd687a54436dc4de"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/17.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "34baf6b306f5f8bed53c015dd6009074b09b3642",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/34baf6b306f5f8bed53c015dd6009074b09b3642"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/18.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "61c9c7193f83a6d6e2a66080010da954a960b190",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/61c9c7193f83a6d6e2a66080010da954a960b190"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/19.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "a0b4a259d13596518771ce034a8f5a0b9015f41a",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/a0b4a259d13596518771ce034a8f5a0b9015f41a"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/20.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "4290720fc869eff7b97570a2d62d471683224d9e",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/4290720fc869eff7b97570a2d62d471683224d9e"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/21.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8555091c8789abe73ee6e8c691e7b49c435169c6",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8555091c8789abe73ee6e8c691e7b49c435169c6"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/22.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8ebfdb7b08d44e8b4f49fd8a0842a18630e7f9de",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8ebfdb7b08d44e8b4f49fd8a0842a18630e7f9de"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/23.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "cb2b3fb0ce63a09bb9968a6489a14671ef675435",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/cb2b3fb0ce63a09bb9968a6489a14671ef675435"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/24.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "16f4fd4a9cc61d2a3a3573626dd1c0a9e2843544",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/16f4fd4a9cc61d2a3a3573626dd1c0a9e2843544"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/25.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "b7f337034fc4ff9abf2b74f852935435e59c3542",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/b7f337034fc4ff9abf2b74f852935435e59c3542"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/26.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "f68c76527667831ef4dd400b7d4be12665da2ec1",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/f68c76527667831ef4dd400b7d4be12665da2ec1"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/27.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "1a7a7e0240cf94d7a5ff66a9eece77e02417b910",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/1a7a7e0240cf94d7a5ff66a9eece77e02417b910"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/28.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "6bb096d21192a947b997c05d0c6bcd6fbdd2aa64",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/6bb096d21192a947b997c05d0c6bcd6fbdd2aa64"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/submission/29.raw",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "bbde0c77f264ef174afdea66233294e25e03a615",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/bbde0c77f264ef174afdea66233294e25e03a615"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring/utils.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "d4a05fd28189f69eccf806a58974b5c33b620b20",
+                     "size":  40547,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/d4a05fd28189f69eccf806a58974b5c33b620b20"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/scoring_metric.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "45df805a181ab591c8df6966e860eb9a549873a4",
+                     "size":  6743,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/45df805a181ab591c8df6966e860eb9a549873a4"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts",
+                     "mode":  "040000",
+                     "type":  "tree",
+                     "sha":  "4b714c21f431c04571095d33db3076651c97ea84",
+                     "url":  "https://api.github.com/repos/xcist/example/git/trees/4b714c21f431c04571095d33db3076651c97ea84"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_MAR_phantom.cfg",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "fbc89592b7dba5f5f2884745b35503b6fe9bb90c",
+                     "size":  387,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/fbc89592b7dba5f5f2884745b35503b6fe9bb90c"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_MAR_physics.cfg",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "8243a94137fcf23282044e89bb14340744d906cc",
+                     "size":  3277,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/8243a94137fcf23282044e89bb14340744d906cc"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_MAR_protocol.cfg",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "0bc66e0c390ae9de1872f605fc9b35be7b685a59",
+                     "size":  2557,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/0bc66e0c390ae9de1872f605fc9b35be7b685a59"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_MAR_recon.cfg",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "896a532e2da0630962f29be6390c93b5d73dc1b2",
+                     "size":  1938,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/896a532e2da0630962f29be6390c93b5d73dc1b2"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_MAR_scanner.cfg",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "093fa41979a6de41b9ac3f59c65fbd227867f7cf",
+                     "size":  2229,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/093fa41979a6de41b9ac3f59c65fbd227867f7cf"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/AAPM_freq_boost.docx",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "7f8aa48fcf631ce999eea739a4b92fd14627dcb5",
+                     "size":  803277,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/7f8aa48fcf631ce999eea739a4b92fd14627dcb5"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/metal_masks.mat",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "94b78ce788b66e05ee443cf459b77047ce101182",
+                     "size":  292577,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/94b78ce788b66e05ee443cf459b77047ce101182"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/phantom.vf",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "30a5eb8a764e5563abd4deca52420c410a3bfc87",
+                     "size":  1048576,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/30a5eb8a764e5563abd4deca52420c410a3bfc87"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/readme.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "6b8ce6f04d949fc0c2b4fdaeca291469b45ea8be",
+                     "size":  1148,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/6b8ce6f04d949fc0c2b4fdaeca291469b45ea8be"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/run.py",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "393b1618ae602120b06bfe489e71b586472c6e11",
+                     "size":  3721,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/393b1618ae602120b06bfe489e71b586472c6e11"
+                 },
+                 {
+                     "path":  "AAPM_datachallenge/simulation_scripts/sim_base.json",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "811c9cc0179cdc758ded88700c21aed345e1111c",
+                     "size":  375,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/811c9cc0179cdc758ded88700c21aed345e1111c"
+                 },
+                 {
+                     "path":  "LICENSE",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "fccf701e314049e204f0b9d4a5c2a7397988839b",
+                     "size":  1510,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/fccf701e314049e204f0b9d4a5c2a7397988839b"
+                 },
+                 {
+                     "path":  "README.md",
+                     "mode":  "100644",
+                     "type":  "blob",
+                     "sha":  "4beb378fabe00545dfd17a82ecffc102dff98d57",
+                     "size":  41,
+                     "url":  "https://api.github.com/repos/xcist/example/git/blobs/4beb378fabe00545dfd17a82ecffc102dff98d57"
+                 }
+             ],
+    "truncated":  false
+}

@@ -1,0 +1,32 @@
+﻿mar_lucency|7|图 2，A–D 同一螺钉的常规与校正重建对照|“新增”依赖校正前后配对，不能由校正图单独推出。|校正后是否新增钉周透亮带？|paired|钉周暗带的来源不能自动解释为硬件状态。
+同层配准后，螺钉下缘的窄暗弧只出现在金属校正重建中。|On registered images, a thin dark arc below the screw appears only on the metal artifact reduction reconstruction.
+常规图和校正图均显示同一暗弧，位置和范围一致，校正后未见其他暗带。|The same arc appears at the same site and extent on both views, with no additional band after correction.
+校正图有钉周透亮带，常规重建未提供，无法判断是否新增。|A rim is visible on the corrected image. The conventional reconstruction is unavailable, so it is unclear whether the rim is new.
+metal_dental|8|表 1，条纹评分列和整体质量评分列|条纹程度与整体质量分别评分，否定范围需落实到具体目标。|牙科条纹是否限制本次舌缘观察？|target_visibility|判断目标受限与否，三句均有牙科条纹。
+牙冠旁有交叉条纹，遮住左侧舌缘中段，该段无法连续追踪。|Crossing streaks from dental crowns obscure the middle of the left tongue margin and interrupt tracing.
+牙冠旁有交叉条纹，止于左侧舌缘之前，舌缘中段连续清楚。|Crossing streaks from dental crowns stop short of the left tongue margin. Its middle segment remains clear.
+牙冠旁有交叉条纹，但图像没有包含左侧舌缘中段，无法判断条纹是否影响该段。|Crossing streaks arise from dental crowns, but the middle of the left tongue margin is outside the image. Its impairment cannot be assessed.
+contrast_streak|36|方法中按起源记录条纹的项目 2–4|静脉强化、肩部高衰减路径和金属物均需区分。|有无从强化静脉向邻近组织延伸的条纹？|stack|血管亮度本身不能回答此问题。
+邻层可追踪高密度锁骨下静脉，细长条纹自管壁旁向外延伸。|Adjacent slices show a densely opacified subclavian vein with long narrow streaks extending from its margin.
+邻层可追踪高密度锁骨下静脉，外侧软组织均匀，未见自静脉伸出的条纹。|The densely opacified subclavian vein is traceable across slices. Lateral soft tissue is even, without streaks from the vein.
+锁骨区可见一条亮线，起点在画面外，无法确定与静脉的关系。|A bright line is visible near the clavicle. Its origin is outside the image and its relationship to the vein is unclear.
+motion_swallow|37|方法中吞咽表现判据及图 4、5|研究使用同层咽部与脊柱的相对运动作为线索。|是否可见咽壁局部重影且同层脊柱清楚？|same_level|仅判读局部模式，不确认发生过吞咽。
+咽后壁可见一条偏移的副本，同层椎体前缘单一锐利。|A displaced duplicate of the posterior pharyngeal wall is visible while the anterior vertebral margin is single and sharp at the same level.
+咽后壁与同层椎体前缘均向右重复，未见仅限咽壁的重影。|Both the posterior pharyngeal wall and the vertebral margin are duplicated to the right. Ghosting is not confined to the pharynx.
+咽后壁出现双边，同层椎体被裁掉，局部与整体运动难以区分。|The posterior pharyngeal wall has two outlines. The vertebra is cropped out, so local and global motion cannot be distinguished.
+ring_single|50|PDF 第 34 页，印刷页 18，图 11|水模体可用于观察环纹，保持体模与患者语料分离。|均匀水模体内有无一条完整窄环？|phantom|单环数量和反例是本项目构造的变化条件。
+完整水模截面内见一圈闭合窄亮线，其内外背景近似一致。|A closed narrow bright line lies inside the complete water phantom section, with similar backgrounds on both sides.
+完整水模截面由中心向外平滑变亮，内部未见离散闭合窄环。|The full water phantom section brightens smoothly outward without a discrete closed ring inside.
+水模图像只保留一个象限，可见一段亮弧，无法核对其余部分是否闭合。|Only one quadrant of the phantom is available. A bright arc is visible but closure cannot be checked.
+partial_volume|47|PDF 第 316 页，印刷页 289，11.6.4|较厚层面可使小而致密的结构表观更大、密度更低。|同一目标在厚层上是否出现该组表观变化？|paired|要求匹配位置与显示条件，只记录表现。
+同窗同位置对照薄层，厚层中的小骨片范围较宽，亮度较低。|With position and window matched, the small bone fragment appears broader and less bright on the thicker section.
+同窗同位置对照薄层，厚层中的小骨片轮廓宽度和亮度均无明显变化。|With position and window matched, the fragment shows no appreciable change in width or brightness on the thicker section.
+仅有厚层图，骨片边界偏宽，无法比较其相对薄层的变化。|The fragment looks broad on the only available thick section. No comparison with a thinner section is possible.
+metal_star|47|PDF 第 316 页，印刷页 289，图 11.25 及下方正文|髋部植入物周围可出现轴位条纹。|有无从髋部假体向外发出的条纹？|axial|假体存在不是条纹阳性，反例不排除其他质量问题。
+髋部假体外侧出现数条放射线，延伸至邻近肌群。|Several radial streaks extend from the lateral hip prosthesis into adjacent muscles.
+髋部假体外缘清晰，外侧肌群纹理连续，未见从假体伸出的条纹。|The hip prosthesis has a sharp lateral margin. The adjacent muscle texture is continuous without streaks from the prosthesis.
+图中仅见假体中央部分，周围组织未显示，无法判断外侧是否出现条纹。|Only the center of the prosthesis is shown. Surrounding tissue is absent from the view and lateral streaks cannot be assessed.
+motion_breath|39|PubMed 摘要，方法中的分级定义，尤其其他原因一项|研究单列非呼吸运动所致的质量受限。|肺底显示受限是否有呼吸运动样错位证据？|stack|不把质量差自动记为严重呼吸运动。
+连续层面膈缘重复偏移，右肺底血管在错位处无法连续追踪。|A duplicated, displaced diaphragm across slices interrupts tracing of the right basal vessels at the offset.
+连续层面膈缘平滑连贯，右肺底细节受粗颗粒遮挡，未见呼吸样错位。|The diaphragm is smooth across slices. Coarse grain obscures right basal detail without visible respiratory misregistration.
+右肺底细节模糊，仅有一层且未显示膈缘，运动因素无法核实。|Right basal detail is blurred on a single slice without the diaphragm. A motion contribution cannot be verified.

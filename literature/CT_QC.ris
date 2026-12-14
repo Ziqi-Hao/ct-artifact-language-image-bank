@@ -1,0 +1,977 @@
+TY  - JOUR
+TI  - Artifacts in CT: Recognition and Avoidance
+AU  - Barrett, Julia F.
+AU  - Keat, Nicholas
+PY  - 2004
+JO  - RadioGraphics
+VL  - 24
+IS  - 6
+DO  - 10.1148/rg.246045065
+UR  - https://pubmed.ncbi.nlm.nih.gov/15537976/
+SP  - 1679
+EP  - 1691
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 重点看图 28–30。阶梯描述轮廓断续，斑马纹描述重建区域内部的明暗起伏。对照编写两类样本，保留重建平面。
+ER  -
+
+TY  - JOUR
+TI  - CT artifacts: causes and reduction techniques
+AU  - Boas, F Edward
+AU  - Fleischmann, Dominik
+PY  - 2012
+JO  - Imaging in Medicine
+VL  - 4
+IS  - 2
+DO  - 10.2217/iim.12.13
+UR  - https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html
+SP  - 229
+EP  - 240
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 按噪声、硬化、散射、金属与运动分节阅读。先标起点、方向、条带宽度，再记录可能机制。在有植入物的图上也允许同时记录其他异常。
+ER  -
+
+TY  - JOUR
+TI  - A comprehensive review of CT artifact reduction: From traditional reduction techniques to deep learning methods
+AU  - Chen, Kai
+AU  - Wang, Yinuo
+AU  - Ji, Shuya
+AU  - Meng, Cai
+AU  - Pan, Chao
+AU  - Tang, Zhouping
+AU  - Chen, Diansheng
+PY  - 2026
+JO  - Computerized Medical Imaging and Graphics
+VL  - 129
+DO  - 10.1016/j.compmedimag.2026.102728
+UR  - https://pubmed.ncbi.nlm.nih.gov/41747447/
+SP  - 102728
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 摘要中的四类组织方式。把环、金属、运动、散射作为查漏目录。原文侧重校正，不能据此把检测标签压成四类。
+ER  -
+
+TY  - JOUR
+TI  - Recognizing and Minimizing Artifacts at Dual-Energy CT
+AU  - Parakh, Anushri
+AU  - An, Chansik
+AU  - Lennartz, Simon
+AU  - Rajiah, Prabhakar
+AU  - Yeh, Benjamin M.
+AU  - Simeone, Frank J.
+AU  - Sahani, Dushyant V.
+AU  - Kambadakone, Avinash R.
+PY  - 2021
+JO  - RadioGraphics
+VL  - 41
+IS  - 2
+DO  - 10.1148/rg.2021200049
+UR  - https://pubmed.ncbi.nlm.nih.gov/33606565/
+SP  - 509
+EP  - 523
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 对照不同能量与后处理图像。让语料显式携带图像类型。把双能后处理异常放在独立扩展集，避免暗示常规平扫有同一表现。
+ER  -
+
+TY  - JOUR
+TI  - Computed Tomography Imaging Artifacts in the Head and Neck Region
+AU  - Marshall, Emily L.
+AU  - Ginat, Daniel T.
+AU  - Sammet, Steffen
+PY  - 2022
+JO  - Neuroimaging Clinics of North America
+VL  - 32
+IS  - 2
+DO  - 10.1016/j.nic.2022.01.001
+UR  - https://pubmed.ncbi.nlm.nih.gov/35526955/
+SP  - 271
+EP  - 277
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 先读头颈部伪影来源与鉴别。按颅底、口腔、咽喉分别列出正常参照结构。将可能模拟真实异常的描述留给人工复核。
+ER  -
+
+TY  - JOUR
+TI  - Artifacts at Cardiac CT: Physics and Solutions
+AU  - Kalisz, Kevin
+AU  - Buethe, Ji
+AU  - Saboo, Sachin S.
+AU  - Abbara, Suhny
+AU  - Halliburton, Sandra
+AU  - Rajiah, Prabhakar
+PY  - 2016
+JO  - RadioGraphics
+VL  - 36
+IS  - 7
+DO  - 10.1148/rg.2016160079
+UR  - https://pubmed.ncbi.nlm.nih.gov/27768543/
+SP  - 2064
+EP  - 2083
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 按患者、心搏和呼吸三种运动阅读。用胸壁是否稳定、心缘是否局部重复、膈面是否跳变构造对照。单层双线不足以判定心搏成因。
+ER  -
+
+TY  - JOUR
+TI  - Unintended Consequences: Review of New Artifacts Introduced by Iterative Reconstruction CT Metal Artifact Reduction in Spine Imaging
+AU  - Wayer, D.R.
+AU  - Kim, N.Y.
+AU  - Otto, B.J.
+AU  - Grayev, A.M.
+AU  - Kuner, A.D.
+PY  - 2019
+JO  - American Journal of Neuroradiology
+DO  - 10.3174/ajnr.a6238
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 图 1–3，尤其图 2 的同层对照。同一钉周透亮带至少配三种文本。仅校正图出现、两套重建都出现、缺少配对图。第三种标证据不足。
+ER  -
+
+TY  - JOUR
+TI  - Comprehensive assessments of the open mouth dynamic maneuver and metal artifact reduction algorithm on computed tomography images of the oral cavity and oropharynx
+AU  - Bae, Yun Jung
+AU  - Kim, Tae Eun
+AU  - Choi, Byung Se
+AU  - Jeong, Woo-Jin
+AU  - Cho, Se Jin
+AU  - Baik, Sung Hyun
+AU  - Sunwoo, Leonard
+AU  - Kim, Jae Hyoung
+PY  - 2021
+JO  - PLOS ONE
+VL  - 16
+IS  - 3
+DO  - 10.1371/journal.pone.0248696
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC7971535/
+SP  - e0248696
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 表 1 与视觉评分方法。文中条纹量表为 4 档，整体质量为 5 档。条纹分越高伪影越少，转换到项目 0–3 前先统一方向并保留原分。
+ER  -
+
+TY  - JOUR
+TI  - A robust index for metal artifact quantification in computed tomography
+AU  - Cammin, Jochen
+PY  - 2024
+JO  - Journal of Applied Clinical Medical Physics
+VL  - 25
+IS  - 8
+DO  - 10.1002/acm2.14453
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC11302826/
+SP  - e14453
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 方法部分的剖面与背景区域选择。为条纹保留背景对照与测量区域来源。文本中的“明显”无法还原为论文的量化指数。
+ER  -
+
+TY  - JOUR
+TI  - CT metal artifact reduction algorithms: Toward a framework for objective performance assessment
+AU  - Vaishnav, J. Y.
+AU  - Ghammraoui, B.
+AU  - Leifer, M.
+AU  - Zeng, R.
+AU  - Jiang, L.
+AU  - Myers, K. J.
+PY  - 2020
+JO  - Medical Physics
+VL  - 47
+IS  - 8
+DO  - 10.1002/mp.14231
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC7496341/
+SP  - 3344
+EP  - 3355
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 客观评价框架及任务相关指标。同一幅图可同时出现条纹变浅、细节丢失。设计描述时分开写两种变化，不从单个校正指标推出可用性。
+ER  -
+
+TY  - JOUR
+TI  - Cardiac CT blooming artifacts: clinical significance, root causes and potential solutions
+AU  - Pack, Jed D.
+AU  - Xu, Mufeng
+AU  - Wang, Ge
+AU  - Baskaran, Lohendran
+AU  - Min, James
+AU  - De Man, Bruno
+PY  - 2022
+JO  - Visual Computing for Industry, Biomedicine, and Art
+VL  - 5
+IS  - 1
+DO  - 10.1186/s42492-022-00125-0
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9733770/
+SP  - 29
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 成因与临床图例部分。建立“亮缘表观变宽”和“只见管腔变窄”的对照。缺少可比较重建时，避免声称真实管径发生变化。
+ER  -
+
+TY  - JOUR
+TI  - Reduction of Contrast Material Dose and Artifacts by a Saline Flush Using a Double Power Injector in Helical CT of the Thorax
+AU  - Haage, Patrick
+AU  - Schmitz-Rode, Thomas
+AU  - Hübner, Dolores
+AU  - Piroth, Werner
+AU  - Günther, Rolf W.
+PY  - 2000
+JO  - American Journal of Roentgenology
+VL  - 174
+IS  - 4
+DO  - 10.2214/ajr.174.4.1741049
+UR  - https://pubmed.ncbi.nlm.nih.gov/10749248/
+SP  - 1049
+EP  - 1053
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 胸腔静脉强化与相关伪影的比较。加入高亮静脉但邻近组织清楚的反例。将强化线索和亮线外伸分开描述，避免亮点一律归为金属。
+ER  -
+
+TY  - JOUR
+TI  - Truncated-view artifacts: clinical importance on CT
+AU  - Lehr, JL
+PY  - 1983
+JO  - American Journal of Roentgenology
+VL  - 141
+IS  - 1
+DO  - 10.2214/ajr.141.1.183
+UR  - https://pubmed.ncbi.nlm.nih.gov/6602518/
+SP  - 183
+EP  - 191
+KW  - CT QC
+KW  - 采样与重建
+N1  - 项目阅读建议 · 摘要对截断条件的定义。区分投影覆盖不全与截图裁剪。只有截图时，保留采集视野未知，不能凭缺边确诊截断。
+ER  -
+
+TY  - JOUR
+TI  - Reducing windmill artifacts in clinical spiral CT using a deep learning‐based projection raw data upsampling: Method and robustness evaluation
+AU  - Magonov, Jan
+AU  - Maier, Joscha
+AU  - Erath, Julien
+AU  - Sunnegårdh, Johan
+AU  - Fournié, Eric
+AU  - Stierstorfer, Karl
+AU  - Kachelrieß, Marc
+PY  - 2024
+JO  - Medical Physics
+VL  - 51
+IS  - 3
+DO  - 10.1002/mp.16938
+UR  - https://pubmed.ncbi.nlm.nih.gov/38227833/
+SP  - 1597
+EP  - 1616
+KW  - CT QC
+KW  - 采样与重建
+N1  - 项目阅读建议 · 摘要的背景与评估设计。给跨层旋转的叶片和固定方向的星芒各写一条对照。校正论文提供机制背景，不提供项目严重度阈值。
+ER  -
+
+TY  - JOUR
+TI  - Partial ring artifact on cardiac CT: image presentation and clinical implication
+AU  - Tsai, Hsin-Yu
+AU  - Chen, Min-Chi
+AU  - Tsai, I-Chen
+AU  - Chen, Clayton Chi-Chang
+PY  - 2011
+JO  - The International Journal of Cardiovascular Imaging
+VL  - 27
+IS  - 5
+DO  - 10.1007/s10554-011-9862-x
+UR  - https://pubmed.ncbi.nlm.nih.gov/21503707/
+SP  - 689
+EP  - 693
+KW  - CT QC
+KW  - 采样与重建
+N1  - 项目阅读建议 · 心脏 CT 部分环病例。为残弧保留未知状态。结合旋转中心、邻层和显示范围复核，单个病例不能确定所有弧线的来源。
+ER  -
+
+TY  - JOUR
+TI  - Antialiasing backprojection for helical MDCT
+AU  - Mori, I.
+PY  - 2008
+JO  - Medical Physics
+VL  - 35
+IS  - 3
+DO  - 10.1118/1.2828403
+UR  - https://pubmed.ncbi.nlm.nih.gov/18404941/
+SP  - 1065
+EP  - 1077
+KW  - CT QC
+KW  - 采样与重建
+N1  - 项目阅读建议 · 纵向采样和反投影部分。将纵向采样不足的机制与轴位外围细线的形态分开。没有采样参数时只写形态。
+ER  -
+
+TY  - JOUR
+TI  - Cardiac CT motion artifact grading via semi-automatic labeling and vessel tracking using synthetic image-augmented training data
+AU  - Xu, Yongshun
+AU  - Sushmit, Asif
+AU  - Lyu, Qing
+AU  - Li, Ying
+AU  - Cao, Ximiao
+AU  - Maltz, Jonathan S.
+AU  - Wang, Ge
+AU  - Yu, Hengyong
+PY  - 2022
+JO  - Journal of X-Ray Science and Technology
+VL  - 30
+IS  - 3
+DO  - 10.3233/xst-211109
+UR  - https://pubmed.ncbi.nlm.nih.gov/35342075/
+SP  - 433
+EP  - 445
+KW  - CT QC
+KW  - 运动与分级
+N1  - 项目阅读建议 · 半自动标注、血管追踪与五档评分。用“哪一段、是否能连续追踪”表达程度。研究含合成数据，冠脉分数不直接移植到其他器官。
+ER  -
+
+TY  - JOUR
+TI  - Fast scanning in chest CT: Investigating clinical and technical image quality features
+AU  - Tormodsrud, Vera
+AU  - Glittum, Jan
+AU  - Goodenough, David J.
+AU  - Levy, Joshua
+AU  - Jensen, Kristin
+PY  - 2026
+JO  - Physica Medica
+VL  - 147
+DO  - 10.1016/j.ejmp.2026.105829
+UR  - https://pubmed.ncbi.nlm.nih.gov/42235416/
+SP  - 105829
+KW  - CT QC
+KW  - 运动与分级
+N1  - 项目阅读建议 · 临床阅片与 3D 分辨力体模两部分。作者按升主动脉等多个区域进行四档评分。可补充同一检查中心缘受限而肺组织仍清晰的实例。
+ER  -
+
+TY  - JOUR
+TI  - Automatic Detection of Multiple Artifacts in Computed Tomography Images by Self-Attention Guided Vision Transformer
+AU  - Meng, Xiaolin
+AU  - Cao, Heng
+AU  - Li, Cheng
+AU  - Wang, Yang
+AU  - Liu, Manhua
+PY  - 2026
+JO  - Journal of Imaging Informatics in Medicine
+DO  - 10.1007/s10278-026-01942-y
+UR  - https://pubmed.ncbi.nlm.nih.gov/41917243/
+KW  - CT QC
+KW  - 检测与定位
+N1  - 项目阅读建议 · 摘要中的自注意力、激活图与定位设计。适合作为 Track A 的论文对照。记录分类和定位的独立输出。摘要不能证明其标签与项目 8 组相同，也不证明激活图等同器官掩码。
+ER  -
+
+TY  - JOUR
+TI  - Graph-Based Motion Artifacts Detection Method from Head Computed Tomography Images
+AU  - Liu, Yiwen
+AU  - Wen, Tao
+AU  - Sun, Wei
+AU  - Liu, Zhenyu
+AU  - Song, Xiaoying
+AU  - He, Xuan
+AU  - Zhang, Shuo
+AU  - Wu, Zhenning
+PY  - 2022
+JO  - Sensors
+VL  - 22
+IS  - 15
+DO  - 10.3390/s22155666
+UR  - https://www.mdpi.com/1424-8220/22/15/5666
+SP  - 5666
+KW  - CT QC
+KW  - 检测与定位
+N1  - 项目阅读建议 · 头部轮廓表示与运动检测方法。把跨结构的轮廓异常和天然双层骨皮质配成难例。头颅专用方法不直接推广到胸腹部。
+ER  -
+
+TY  - CPAPER
+TI  - Computed Tomography Artefact Detection Using Deep Learning—Towards Automated Quality Assurance
+AU  - Inkinen, S. I.
+AU  - Kotiaho, A. O.
+AU  - Hanni, M.
+AU  - Nieminen, M. T.
+AU  - Brix, M. A. K.
+PY  - 2024
+T2  - Communications in Computer and Information Science
+DO  - 10.1007/978-3-031-59091-7_2
+UR  - https://link.springer.com/chapter/10.1007/978-3-031-59091-7_2
+SP  - 17
+EP  - 28
+KW  - CT QC
+KW  - 检测与定位
+N1  - 项目阅读建议 · 数据生成与受试者划分部分。把运动、硬化、环状与阴性作为小型基线。数据来自模拟头部图像，不能当真实多部位验证。
+ER  -
+
+TY  - JOUR
+TI  - IQAGPT: computed tomography image quality assessment with vision-language and ChatGPT models
+AU  - Chen, Zhihao
+AU  - Hu, Bin
+AU  - Niu, Chuang
+AU  - Chen, Tao
+AU  - Li, Yuxin
+AU  - Shan, Hongming
+AU  - Wang, Ge
+PY  - 2024
+JO  - Visual Computing for Industry, Biomedicine, and Art
+VL  - 7
+IS  - 1
+DO  - 10.1186/s42492-024-00171-w
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC11300764/
+SP  - 20
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · CT-IQA 数据集小节、图 3、表 1 和提示模板。分别写噪声与保真度、小结构显示、病灶显著性、诊断信心。没有对应病灶可填不适用。该研究的四维四档与本项目暂拟三维不同。
+ER  -
+
+TY  - JOUR
+TI  - Low-dose computed tomography perceptual image quality assessment
+AU  - Lee, Wonkyeong
+AU  - Wagner, Fabian
+AU  - Galdran, Adrian
+AU  - Shi, Yongyi
+AU  - Xia, Wenjun
+AU  - Wang, Ge
+AU  - Mou, Xuanqin
+AU  - Ahamed, Md. Atik
+AU  - Imran, Abdullah Al Zubaer
+AU  - Oh, Ji Eun
+AU  - Kim, Kyungsang
+AU  - Baek, Jong Tak
+AU  - Lee, Dongheon
+AU  - Hong, Boohwi
+AU  - Tempelman, Philip
+AU  - Lyu, Donghang
+AU  - Kuiper, Adrian
+AU  - van Blokland, Lars
+AU  - Calisto, Maria Baldeon
+AU  - Hsieh, Scott
+AU  - Han, Minah
+AU  - Baek, Jongduk
+AU  - Maier, Andreas
+AU  - Wang, Adam
+AU  - Gold, Garry Evan
+AU  - Choi, Jang-Hwan
+PY  - 2025
+JO  - Medical Image Analysis
+VL  - 99
+DO  - 10.1016/j.media.2024.103343
+UR  - https://pubmed.ncbi.nlm.nih.gov/39265362/
+SP  - 103343
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 数据标注与六种参赛方案的比较。研究包含 1,000 张有阅片评分的图像。借鉴读者评分的对齐方式，不能把总体分数拆成特定伪影真值。
+ER  -
+
+TY  - JOUR
+TI  - The ACR Medical Image Quality Assessment System (MIQAS): A Unified Approach to Image Quality Assessment in Radiology
+AU  - Larson, David B.
+AU  - Kazerooni, Ella A.
+AU  - Wandtke, Ben C.
+AU  - Amurao, Maxwell
+AU  - Davenport, Matthew S.
+AU  - Newell, Mary S.
+AU  - Pittman, Sarah M.
+AU  - Purysko, Andrei S.
+AU  - Scuderi, Anthony J.
+AU  - Bhargavan-Chatfield, Mythreyi
+PY  - 2026
+JO  - Journal of the American College of Radiology
+VL  - 23
+IS  - 4
+DO  - 10.1016/j.jacr.2025.11.002
+UR  - https://pubmed.ncbi.nlm.nih.gov/41379064/
+SP  - 623
+EP  - 633
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 框架中分项与综合评分的关系。先写检查目标，再写各项限制和综合判断。五级综合质量与单项伪影程度含义不同，保留原始量表。
+ER  -
+
+TY  - JOUR
+TI  - Improving the Safety of Computed Tomography Through Automated Quality Measurement
+AU  - Smith-Bindman, Rebecca
+AU  - Wang, Yifei
+AU  - Stewart, Carly
+AU  - Luong, Jason
+AU  - Chu, Philip W.
+AU  - Kohli, Marc
+AU  - Westphalen, Antonio C.
+AU  - Siegel, Eliot
+AU  - Ray, Monika
+AU  - Szczykutowicz, Timothy P.
+AU  - Bindman, Andrew B.
+AU  - Romano, Patrick S.
+PY  - 2024
+JO  - Investigative Radiology
+VL  - 59
+IS  - 8
+DO  - 10.1097/rli.0000000000001062
+UR  - https://pubmed.ncbi.nlm.nih.gov/38265058/
+SP  - 569
+EP  - 576
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 方法中的排除标准与四档评价。研究排除了明显运动或伪影等干扰。可借鉴按检查类别研究噪声，不能据此给混合伪影设统一阈值。
+ER  -
+
+TY  - JOUR
+TI  - Objective assessment of diagnostic image quality in CT scans: what radiologists and researchers need to know
+AU  - Hoeijmakers, Eva J. I.
+AU  - Martens, Bibi
+AU  - Wildberger, Joachim E.
+AU  - Flohr, Thomas G.
+AU  - Jeukens, Cécile R. L. P. N.
+PY  - 2025
+JO  - Insights into Imaging
+VL  - 16
+IS  - 1
+DO  - 10.1186/s13244-025-02037-y
+UR  - https://link.springer.com/article/10.1186/s13244-025-02037-y
+SP  - 154
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 按噪声、对比度、空间分辨率查找方法。把颗粒起伏、灰度分离和边缘锐度分别建字段。综述侧重进阶无参考方法，不支持从短句反推 SNR。
+ER  -
+
+TY  - JOUR
+TI  - Automated Technique to Measure Noise in Clinical CT Examinations
+AU  - Christianson, Olav
+AU  - Winslow, James
+AU  - Frush, Donald P.
+AU  - Samei, Ehsan
+PY  - 2015
+JO  - American Journal of Roentgenology
+VL  - 205
+IS  - 1
+DO  - 10.2214/ajr.14.13613
+UR  - https://pubmed.ncbi.nlm.nih.gov/26102424/
+SP  - W93
+EP  - W99
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 全局噪声计算及组织选择。在合适的文字中标注参考组织和比较条件。自动测量需要像素与区域信息，主观颗粒描述不能替代。
+ER  -
+
+TY  - JOUR
+TI  - A comparative evaluation of CT global noise calculation methods for clinical image quality assessment
+AU  - Weaver, Charles M
+AU  - Ge, Gary
+AU  - Alsalihi, Alexander
+AU  - Zhang, Jie
+PY  - 2025
+JO  - Journal of Applied Clinical Medical Physics
+VL  - 26
+IS  - 10
+DO  - 10.1002/acm2.70288
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC12521057/
+SP  - e70288
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 对比方法、重建与组织选择。把方法名、重建核、区域和是否用邻层作为测量元数据。缺少这些信息时不拼接数值标签。
+ER  -
+
+TY  - JOUR
+TI  - Automated image quality assessment for chest CT scans
+AU  - Reeves, Anthony P.
+AU  - Xie, Yiting
+AU  - Liu, Shuang
+PY  - 2018
+JO  - Medical Physics
+VL  - 45
+IS  - 2
+DO  - 10.1002/mp.12729
+UR  - https://pubmed.ncbi.nlm.nih.gov/29239005/
+SP  - 561
+EP  - 578
+KW  - CT QC
+KW  - 质量与可用性
+N1  - 项目阅读建议 · 胸外空气、气管和主动脉三个区域。将背景噪声、组织信号与强度校准分开，给每个参考区标注解剖来源，保留胸部筛查的研究背景。
+ER  -
+
+TY  - CPAPER
+TI  - Structured CT Imaging Artefact Assessment using Vision-Language Models
+AU  - Hoşavcı, Reyhan
+AU  - Kumrular, R. Kübra
+PY  - 2026
+T2  - 2026 34th Signal Processing and Communications Applications Conference (SIU)
+DO  - 10.1109/siu71813.2026.11636632
+UR  - https://ieeexplore.ieee.org/abstract/document/11636632/
+SP  - 1
+EP  - 4
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 与 31 号数据论文配套阅读。可借鉴表现、可能机制和建议的分栏输出。实验依赖 2DeteCT，不能用其准确率代表人体影像质控。
+ER  -
+
+TY  - JOUR
+TI  - 2DeteCT - A large 2D expandable, trainable, experimental Computed Tomography dataset for machine learning
+AU  - Kiss, Maximilian B.
+AU  - Coban, Sophia B.
+AU  - Batenburg, K. Joost
+AU  - van Leeuwen, Tristan
+AU  - Lucka, Felix
+PY  - 2023
+JO  - Scientific Data
+VL  - 10
+IS  - 1
+DO  - 10.1038/s41597-023-02484-6
+UR  - https://www.nature.com/articles/s41597-023-02484-6
+SP  - 576
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 样品选择和采集模式。这是实验室物体 CT 数据，涉及食物和石材等材料。用于了解低剂量与硬化的对照条件，不能提供器官可见性标签。
+ER  -
+
+TY  - JOUR
+TI  - Generalist foundation models from a multimodal dataset for 3D computed tomography
+AU  - Hamamci, Ibrahim Ethem
+AU  - Er, Sezgin
+AU  - Wang, Chenyu
+AU  - Almas, Furkan
+AU  - Simsek, Ayse Gulnihan
+AU  - Esirgun, Sevval Nil
+AU  - Dogan, Irem
+AU  - Durugol, Omer Faruk
+AU  - Hou, Benjamin
+AU  - Shit, Suprosanna
+AU  - Dai, Weicheng
+AU  - Xu, Murong
+AU  - Reynaud, Hadrien
+AU  - Dasdelen, Muhammed Furkan
+AU  - Wittmann, Bastian
+AU  - Amiranashvili, Tamaz
+AU  - Simsar, Enis
+AU  - Simsar, Mehmet
+AU  - Erdemir, Emine Bensu
+AU  - Alanbay, Abdullah
+AU  - Sekuboyina, Anjany
+AU  - Lafci, Berkan
+AU  - Kaplan, Ahmet
+AU  - Lu, Zhiyong
+AU  - Polacin, Malgorzata
+AU  - Kainz, Bernhard
+AU  - Bluethgen, Christian
+AU  - Batmanghelich, Kayhan
+AU  - Ozdemir, Mehmet Kemal
+AU  - Menze, Bjoern
+PY  - 2026
+JO  - Nature Biomedical Engineering
+VL  - 10
+IS  - 8
+DO  - 10.1038/s41551-025-01599-y
+UR  - https://www.nature.com/articles/s41551-025-01599-y
+SP  - 1610
+EP  - 1628
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 图文预训练和跨模态检索。借鉴一份报告与一个 CT 体积配对的粒度。不能把整份胸部报告逐句复制为每张切片的阳性证据。
+ER  -
+
+TY  - JOUR
+TI  - Development of a large-scale grounded vision language dataset for chest CT analysis
+AU  - Zhang, Xiaoman
+AU  - Wu, Chaoyi
+AU  - Zhao, Ziheng
+AU  - Lei, Jiayu
+AU  - Tian, Weiwei
+AU  - Zhang, Ya
+AU  - Xie, Weidi
+AU  - Wang, Yanfeng
+PY  - 2025
+JO  - Scientific Data
+VL  - 12
+IS  - 1
+DO  - 10.1038/s41597-025-05922-9
+UR  - https://www.nature.com/articles/s41597-025-05922-9
+SP  - 1636
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 图 1 的分割、分区域文本与问题生成。将“条纹在哪”和“遮挡了什么”分开编码。区域级文字不自动提供精确的伪影边界。
+ER  -
+
+TY  - CPAPER
+TI  - RadGraph-XL: A Large-Scale Expert-Annotated Dataset for Entity and Relation Extraction from Radiology Reports
+AU  - Delbrouck, Jean-Benoit
+AU  - Chambon, Pierre
+AU  - Chen, Zhihong
+AU  - Varma, Maya
+AU  - Johnston, Andrew
+AU  - Blankemeier, Louis
+AU  - Van Veen, Dave
+AU  - Bui, Tan
+AU  - Truong, Steven
+AU  - Langlotz, Curtis
+PY  - 2024
+T2  - Findings of the Association for Computational Linguistics ACL 2024
+DO  - 10.18653/v1/2024.findings-acl.765
+UR  - https://aclanthology.org/2024.findings-acl.765/
+SP  - 12902
+EP  - 12915
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 标注规则与模态构成。覆盖胸部及腹盆 CT 等报告。借鉴实体关系，明确否定究竟修饰植入物、条纹还是目标受限。
+ER  -
+
+TY  - CPAPER
+TI  - RaTEScore: A Metric for Radiology Report Generation
+AU  - Zhao, Weike
+AU  - Wu, Chaoyi
+AU  - Zhang, Xiaoman
+AU  - Zhang, Ya
+AU  - Wang, Yanfeng
+AU  - Xie, Weidi
+PY  - 2024
+T2  - Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+DO  - 10.18653/v1/2024.emnlp-main.836
+UR  - https://aclanthology.org/2024.emnlp-main.836/
+SP  - 15004
+EP  - 15019
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 实体感知评价与否定测试。为“未见条纹”和“条纹未影响目标”设置不同答案。报告评价还应单独核对部位、严重度和可用性槽位。
+ER  -
+
+TY  - JOUR
+TI  - Quality of Extracranial Carotid Evaluation with 256-Section CT
+AU  - Johnson, J.M.
+AU  - Reed, M.S.
+AU  - Burbank, H.N.
+AU  - Filippi, C.G.
+PY  - 2013
+JO  - American Journal of Neuroradiology
+VL  - 34
+IS  - 8
+DO  - 10.3174/ajnr.a3433
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/
+SP  - 1626
+EP  - 1631
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 方法中记录伪影的类别清单。按静脉内浓对比剂、双肩高衰减路径和金属物三种线索整理难例，再单独记录是否遮挡动脉。
+ER  -
+
+TY  - JOUR
+TI  - A Clinical Study Investigating Whether the Tongue-Out Position Improves the Quality of the Anatomical Appearance of the Pharynx on CT Imaging
+AU  - Wu, Jin-Long
+AU  - Ge, Rui-Gang
+AU  - Tang, Guang-Jian
+PY  - 2021
+JO  - Frontiers in Surgery
+VL  - 8
+DO  - 10.3389/fsurg.2021.732607
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC8511518/
+SP  - 732607
+KW  - CT QC
+KW  - 运动与分级
+N1  - 项目阅读建议 · 研究对吞咽的判定与图 4、5。构造咽壁局部重影且脊柱清楚、两者共同移位、缺少同层参照三种样本。该判据来自特定研究，不能单独确诊吞咽。
+ER  -
+
+TY  - JOUR
+TI  - Joint application of hybrid iterative reconstruction and adaptive filters on neck‐and‐shoulder CT imaging: A clinical evaluation
+AU  - Jin, Wenfeng
+AU  - Ma, Yifei
+AU  - Han, Dan
+AU  - Xie, Xiaojie
+AU  - Zhang, Weiyuan
+AU  - Wu, Yan
+AU  - Zhang, Guozhi
+PY  - 2022
+JO  - Journal of Applied Clinical Medical Physics
+VL  - 23
+IS  - 12
+DO  - 10.1002/acm2.13797
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC9797159/
+SP  - e13797
+KW  - CT QC
+KW  - 金属与条纹
+N1  - 项目阅读建议 · 重建处理前后的图像质量比较。区分条带粗糙度下降和目标边缘是否更清楚。条件不足时描述肩部条纹，保留光子不足为可能机制。
+ER  -
+
+TY  - JOUR
+TI  - Multiplatform, Non-Breath-Hold Fast Scanning Protocols: Should We Stop Giving Breath-Hold Instructions for Routine Chest CT?
+AU  - Doda Khera, Ruhani
+AU  - Nitiwarangkul, Chayanin
+AU  - Singh, Ramandeep
+AU  - Homayounieh, Fatemeh
+AU  - Digumarthy, Subba R.
+AU  - Kalra, Mannudeep K.
+PY  - 2021
+JO  - Canadian Association of Radiologists Journal
+VL  - 72
+IS  - 3
+DO  - 10.1177/0846537120920530
+UR  - https://pubmed.ncbi.nlm.nih.gov/32364406/
+SP  - 505
+EP  - 511
+KW  - CT QC
+KW  - 运动与分级
+N1  - 项目阅读建议 · 摘要方法中各分值的定义。量表的第 5 项表示其他质量问题，不能排序为比严重运动更严重。保留受累肺叶范围与其他原因两个字段。
+ER  -
+
+TY  - JOUR
+TI  - High-Pitch CT Pulmonary Angiography in Third Generation Dual-Source CT: Image Quality in an Unselected Patient Population
+AU  - Sabel, Bastian O.
+AU  - Buric, Kristijan
+AU  - Karara, Nora
+AU  - Thierfelder, Kolja M.
+AU  - Dinkel, Julien
+AU  - Sommer, Wieland H.
+AU  - Meinel, Felix G.
+PY  - 2016
+JO  - PLOS ONE
+VL  - 11
+IS  - 2
+DO  - 10.1371/journal.pone.0146949
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4752234/
+SP  - e0146949
+KW  - CT QC
+KW  - 运动与分级
+N1  - 项目阅读建议 · 图像质量分析部分的两套评分。总质量和运动程度分别评分。可为中央血管可辨而远端分支受限的情况编写按部位分层的报告。
+ER  -
+
+TY  - JOUR
+TI  - Assessment of VIE image quality using helical CT angiography: in vitro phantom study
+AU  - Sun, Zhonghua
+AU  - Winder, John R.
+AU  - Kelly, Barry E.
+AU  - Ellis, Peter K.
+AU  - Kennedy, Peter T.
+AU  - Hirst, David G.
+PY  - 2004
+JO  - Computerized Medical Imaging and Graphics
+VL  - 28
+IS  - 1-2
+DO  - 10.1016/j.compmedimag.2003.09.001
+UR  - https://pubmed.ncbi.nlm.nih.gov/15127744/
+SP  - 3
+EP  - 12
+KW  - CT QC
+KW  - 采样与重建
+N1  - 项目阅读建议 · 体模方法与三名阅片者的评估。把重建表面起伏与开口、支架形态能否辨认分开。体模结果不直接作为患者可用性阈值。
+ER  -
+
+TY  - CPAPER
+TI  - Vision-Language Models Do Not Understand Negation
+AU  - Alhamoud, Kumail
+AU  - Alshammari, Shaden
+AU  - Tian, Yonglong
+AU  - Li, Guohao
+AU  - Torr, Philip H.S.
+AU  - Kim, Yoon
+AU  - Ghassemi, Marzyeh
+PY  - 2025
+T2  - 2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+DO  - 10.1109/cvpr52734.2025.02757
+UR  - https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf
+SP  - 29612
+EP  - 29622
+KW  - CT QC
+KW  - 图文与检索
+N1  - 项目阅读建议 · 检索任务与医学影像子实验。只改一个否定作用域，测试检索排名是否正确变化。医学部分含胸片，迁移到 CT 是拟议实验。
+ER  -
+
+TY  - JOUR
+TI  - 医用CT图像常见伪影成因及矫正分析
+AU  - 王学礼
+PY  - 2004
+JO  - CT理论与应用研究
+VL  - 13
+IS  - 3
+UR  - https://www.cttacn.org.cn/cn/article/pdf/preview/22712.pdf
+SP  - 1
+EP  - 8
+KW  - CT QC
+KW  - 总览
+N1  - 项目阅读建议 · 全文第 1–8 页。用于核对中文术语与传统系统误差。论文基于当时的第三代设备，现代算法需补读新研究。
+ER  -
+
+TY  - BOOK
+TI  - 计算机断层成像技术：原理、设计、伪像和进展
+AU  - Hsieh, Jiang
+PY  - 2006
+PB  - 科学出版社
+SN  - 7030165470
+UR  - https://www.ecsponline.com/goods.php?id=1023
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 第 7 章，尤其 7.3、7.5、7.6，另看 9.4 和 10.4。按形态、系统因素、患者因素建立中文术语索引。检索旧书时同时使用“伪像”和“伪影”。
+ER  -
+
+TY  - BOOK
+TI  - 影像诊断质控要求与管理规范
+AU  - 许乙凯
+AU  - 乔文俊
+PY  - 2022
+PB  - 科学出版社
+SN  - 9787030726643
+UR  - https://www.ecsponline.com/goods.php?id=217488
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 第 4 章第 5 节第 29 页，第 7 章第 2 节第 173 页起。先核对常见伪影，再按检查部位整理目标结构。适合作为中文标注表的设计参考，未照录书内评分表。
+ER  -
+
+TY  - BOOK
+TI  - 医学CT成像技术学
+AU  - 雷子乔
+AU  - 郑君惠
+AU  - 吕发金
+PY  - 2024
+PB  - 科学出版社
+SN  - 9787030775931
+UR  - https://www.ecsponline.com/goods.php?id=225009
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 第 5 章第 66 页起，尤其第 81 页，第 7 章第 148 页起。先读噪声和伪影，再对照分部位的质量要求，补齐目标、协议和质量限制的中文说法。
+ER  -
+
+TY  - BOOK
+TI  - Diagnostic Radiology Physics: A Handbook for Teachers and Students
+AU  - International Atomic Energy Agency
+PY  - 2014
+PB  - IAEA
+UR  - https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 第 11 章第 257 页起，11.6.4 第 287 页。用来校对 CT 物理和伪影术语。页码为书内印刷页码，读图时区分原始物理量与显示效果。
+ER  -
+
+TY  - BOOK
+TI  - Computed Tomography: Physical Principles, Patient Care, Clinical Applications, and Quality Control, 5th Edition
+AU  - Seeram, Euclid
+PY  - 2022
+PB  - Elsevier
+SN  - 9780323790635
+UR  - https://shop.elsevier.com/books/computed-tomography/seeram/978-0-323-79063-5
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 第 5 版第 9 和 21 章。对照 Image Quality 与设备 Quality Control 的用语。建议将患者任务可用性、设备检测分开建词表。
+ER  -
+
+TY  - RPRT
+TI  - Performance Evaluation of Computed Tomography Systems: The Report of AAPM Task Group 233
+AU  - AAPM Task Group 233
+PY  - 2019
+PB  - AAPM
+UR  - https://www.aapm.org/pubs/reports/RPT_233.pdf
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 报告中噪声、任务传递函数及可检测性部分。用来区分噪声大小、纹理、分辨率和目标可检测性。仪器评测量不能直接赋给描述性短句。
+ER  -
+
+TY  - RPRT
+TI  - Quality Assurance Programme for Computed Tomography: Diagnostic and Therapy Applications
+AU  - International Atomic Energy Agency
+PY  - 2012
+PB  - IAEA Human Health Series No. 19
+UR  - https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · 3.2.5 图像伪影，第 16 页，另查均匀性测试。给均匀体模、设备漂移与患者运动分别加来源标签。设备测试结果与临床可用性分开存储。
+ER  -
+
+TY  - STAND
+TI  - X射线计算机体层摄影装置质量控制检测规范
+AU  - 中华人民共和国国家卫生健康委员会
+PY  - 2019
+PB  - WS 519—2019
+UR  - https://www.nhc.gov.cn/wjw/pcrb/201902/ca5eb37bd96c4909a24e4d978b2c082d/files/1739781009650_81445.pdf
+KW  - CT QC
+KW  - 书籍与规范
+N1  - 项目阅读建议 · WS 519—2019，第 3 章及 5.6、5.7。核对水模 CT 值、噪声、均匀性及高对比分辨力的定义。仅用作设备检测参考，不给患者图像套用该标准的限值。
+ER  -

@@ -1,0 +1,12 @@
+{
+  "review_type": "assistant technical overlay inspection; not radiologist severity annotation",
+  "accepted_cases": ["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29"],
+  "images_reviewed": ["mask_qa_01_10.png","mask_qa_11_20.png","mask_qa_21_29.png"],
+  "finding": "All displayed masks localize to the corresponding high-density implant regions without obvious transpose/flip mismatch. No registration transform applied. This does not establish exact physical contour accuracy or patient anatomical orientation.",
+  "cautions": [
+    "03 uses original hollow mask; lumen is outside M and may vary. This is not equivalent to the scoring code filled mask.",
+    "08 has high-density background in the mask and relatively weak contrast from virtual insertion; fixed metal does not imply severe baseline artifact.",
+    "06-10 and other dental cases have substantial >2000 HU pixels outside M, including natural dense structures.",
+    "Small masks such as 01/04/05 require numerical checks in addition to the full-field montage. All M pixels are kept invariant by construction."
+  ]
+}

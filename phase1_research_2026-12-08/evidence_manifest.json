@@ -1,0 +1,202 @@
+[
+  {
+    "path": "evidence\\29.metalart.img_512x512x1.raw",
+    "bytes": 1048576,
+    "sha256": "7f1a01895c0e2f65d1cb7b4796f8c592e5a8af9ee5a177f7bbbd3f6405bc1224"
+  },
+  {
+    "path": "evidence\\29.metalart.sino_900x1000.raw",
+    "bytes": 3600000,
+    "sha256": "47eeb6a1b9b20c3616ddf854c21d6fcd1da76a592a1605bfad421e885b1533fd"
+  },
+  {
+    "path": "evidence\\baseline_hashes.json",
+    "bytes": 261,
+    "sha256": "767059cb90ffcc1d05a1c20fe3e0e062389922db7bb8091f3ce6f60a830c5709"
+  },
+  {
+    "path": "evidence\\case29_overlay.png",
+    "bytes": 738586,
+    "sha256": "289ddd350afc309ebb9eeea7bf7f27f6a617d5322300780cb16eb4da8e4edb98"
+  },
+  {
+    "path": "evidence\\CT_artifact_handout.txt",
+    "bytes": 3680,
+    "sha256": "b6d2be8348bbcc2243e153e08f0a5a19d2deb15c93a27b5999ae5695c2ca5a61"
+  },
+  {
+    "path": "evidence\\CT_artifact_research_report.txt",
+    "bytes": 11094,
+    "sha256": "bf59015a69046564a817647da463dc0da9e0d68a15731b25431ff287b6d909b7"
+  },
+  {
+    "path": "evidence\\deeplesion_box.html",
+    "bytes": 70808,
+    "sha256": "d5f0140c3d0b7e92bc0e4974c8e4a476b21904d34d616ca7538c215ff0254cea"
+  },
+  {
+    "path": "evidence\\downloads.json",
+    "bytes": 2487,
+    "sha256": "77f9199de70b9333ed17d5e527b73884435645b75a2d5e0b034062749e245034"
+  },
+  {
+    "path": "evidence\\github_tree.json",
+    "bytes": 33434,
+    "sha256": "159d68cdbde0d265d7c31e5ba5ba689f0e36553ea9fa55281b68a3db3559f569"
+  },
+  {
+    "path": "evidence\\handoff_contact.png",
+    "bytes": 599593,
+    "sha256": "035e54b2aee8d56587fbeaa880d34cd3c9e103a3980b7daff71dafaa1d271146"
+  },
+  {
+    "path": "evidence\\LICENSE",
+    "bytes": 1510,
+    "sha256": "6d93d2fa55862e553758d4154008baec733299f745efe5df5585a2bfd27ffd30"
+  },
+  {
+    "path": "evidence\\metal_dia_larger_than_3cm_training.txt",
+    "bytes": 2849,
+    "sha256": "403f7fdfa2df04a1ead94401256424d0c095da9614923fa148788a069a0e42eb"
+  },
+  {
+    "path": "evidence\\sample_audit.json",
+    "bytes": 60853,
+    "sha256": "23d1a74797d6586b29f067dd757259224d054a3a5226aac54b16b6855e08bb27"
+  },
+  {
+    "path": "evidence\\scoring_box.html",
+    "bytes": 66136,
+    "sha256": "15658e39e4fa9f0658cab76bd3016f640ffc4fab3e6866bfaebcc0e2ea6f4d6b"
+  },
+  {
+    "path": "evidence\\scoring_listing.json",
+    "bytes": 49383,
+    "sha256": "4b3e760c28d1e014afc4b6c0fc0c14bb77f3c5b2ec762ade53c9fdeb2409b618"
+  },
+  {
+    "path": "evidence\\scoring_readme_response",
+    "bytes": 2156,
+    "sha256": "78e77831a91b3bdea79cba2c4164ff4230497068b72969b5e4648b962ba2b762"
+  },
+  {
+    "path": "evidence\\small_residual_metal_larger_than_5pix_body_training.txt",
+    "bytes": 4894,
+    "sha256": "4f1401cb90131504779ba2990661849b9aede40880f0c2a4904f4572a30ceac1"
+  },
+  {
+    "path": "evidence\\small_residual_metal_larger_than_5pix_head_training.txt",
+    "bytes": 270,
+    "sha256": "9863dc09e45e5a49aaeb1ca317fcc16b1d20d9719905e30243fe0dec615a9301"
+  },
+  {
+    "path": "evidence\\training_box.html",
+    "bytes": 61124,
+    "sha256": "3b7ee01092b788412d3d151196bec76c7de8088e394ccfcc88e881a71d613cf5"
+  },
+  {
+    "path": "evidence\\training_info.html",
+    "bytes": 41670,
+    "sha256": "e93ac65d99b15a854f1513e8393256b93aa6e5d07ceb53301c89e04c15a0ab1c"
+  },
+  {
+    "path": "evidence\\training_info_listing.json",
+    "bytes": 14379,
+    "sha256": "6b19d3d8e3201a007f9b0cc11bc516c2a1dbe2468a2ac870730f0b377f9701f6"
+  },
+  {
+    "path": "evidence\\training_listing.json",
+    "bytes": 42336,
+    "sha256": "05fec82ba738a4022ce5c3f996959ef4856ca2ebd2fc1df6ee502035130b4a6f"
+  },
+  {
+    "path": "evidence\\training_readme_response",
+    "bytes": 2351,
+    "sha256": "c5a177eea7cb6e9f3639898fceab48934974d4d3a1737cd00c8ccb3feebd5cc7"
+  },
+  {
+    "path": "evidence\\update_details.txt",
+    "bytes": 1516,
+    "sha256": "a443bc1018baaa952f919301221db95b9d18ca9c79f59fbec0b756b8dae49463"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\data_generation.md",
+    "bytes": 7117,
+    "sha256": "447ac7aafabdc46d35551d09821191454814d60fd755080c1b9aa0c3a44335a4"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\Overview.md",
+    "bytes": 2602,
+    "sha256": "db20ea960d282d0584b21ce174ca4295d788685bec22c656457387fb0a72bd09"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\proj_and_recon\\AAPMRecon.py",
+    "bytes": 13374,
+    "sha256": "815a6aa3543db34065bc1800e411953bb49171ee2b7fef967692146c7cd33f68"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\proj_and_recon\\readme.md",
+    "bytes": 4485,
+    "sha256": "acb6f82d4a3093fbc684a040ef4dfda995240064e285bb3e7822f24f66cf6d02"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\readme.md",
+    "bytes": 585,
+    "sha256": "d63571995dfba60244472daa22a664f7e3ccc7895dbf5c1feaf056e0f80165ef"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\score.py",
+    "bytes": 15694,
+    "sha256": "f5b59d93325b66f19422e9ed914017652a567ebc7a3e5e333b91961bd9cd6cea"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\utils.py",
+    "bytes": 40547,
+    "sha256": "ebed78c326c553e425935190bb67e6e3b8e15232d2d51c995b6252924f0636a6"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\simulation_scripts\\AAPM_MAR_recon.cfg",
+    "bytes": 1938,
+    "sha256": "ec5c81ee085c2327264edd48c3087a154a2df33303c0e5ceccddf79eb1d05098"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\simulation_scripts\\readme.md",
+    "bytes": 1148,
+    "sha256": "79a60c56cd492bcd208022b052d2a5f17605b1e9c0a49cf076d7540f4f96d3a6"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\simulation_scripts\\run.py",
+    "bytes": 3721,
+    "sha256": "a0ab8ef2dcb2149f7a00393fbf4aa6b2178c8a2b3639fca3d1e7477b47231602"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\simulation_scripts\\sim_base.json",
+    "bytes": 375,
+    "sha256": "c16fc2449cba5a0941be8a1585ad0c74a83fa94257765f52eb59535931bf598d"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\1_data_dicts\\base.pkl",
+    "bytes": 31458931,
+    "sha256": "746f126b013386e77755fe8951470dddf6cd883a19f7cc87f5e35bb90cf83a93"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\1_data_dicts\\parameters.pkl",
+    "bytes": 1582,
+    "sha256": "520d9f8f0f9811b6f637cafc7da414e41ae9d3dec8d1e63a2a83067e5de8280b"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\1_data_dicts\\structures.pkl",
+    "bytes": 63714659,
+    "sha256": "ba8171ee3082fc0298fcac4ee6c2792c8376135f020440f212c018264b9a94e3"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\1_data_dicts\\wmetal.pkl",
+    "bytes": 31458931,
+    "sha256": "b83b4e2dcebdddefa866255fbedea82c96cc820e224750c83d2a39c88bae373b"
+  },
+  {
+    "path": "evidence\\AAPM_datachallenge\\scoring\\submission\\01.raw",
+    "bytes": 1048576,
+    "sha256": "5c5d7e8892121dce32e9de123e9d7796c67f65ebce5f29cd55a0c2ebc678cc10"
+  }
+]

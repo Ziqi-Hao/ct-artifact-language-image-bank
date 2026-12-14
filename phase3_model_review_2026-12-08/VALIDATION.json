@@ -1,0 +1,9 @@
+﻿{
+    "date":  "2026-12-08",
+    "baseline_sha256_verified":  true,
+    "evaluation_source_verified":  true,
+    "tests_passed":  21,
+    "test_command":  "uv run --python 3.13 --with-requirements requirements.txt python -m unittest -v test_embedding test_embedding_v2",
+    "model_sha256":  "e919ab3cc6f108dbf50d4ab629d469b00a6f0bb9aebbdb23356863a34f9f6958",
+    "model_id":  "2.1.0-experimental:16908bf4844783c2"
+}

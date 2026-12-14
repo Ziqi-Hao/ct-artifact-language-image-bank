@@ -1,0 +1,46 @@
+{
+  "status": "proposal_only",
+  "groups": {
+    "metal": "金属相关",
+    "motion": "运动相关",
+    "beam_hardening": "束硬化样阴影",
+    "ring": "环状纹理",
+    "noise": "噪声与光子不足样条纹",
+    "boundary": "边缘与分辨率效应",
+    "sampling": "采样与视野异常",
+    "reformat": "重建平面异常"
+  },
+  "mapping": {
+    "metal_star": "metal",
+    "metal_bridge": "metal",
+    "mar_lucency": "metal",
+    "motion_double": "motion",
+    "motion_breath": "motion",
+    "motion_cardiac": "motion",
+    "bone_band": "beam_hardening",
+    "cupping": "beam_hardening",
+    "contrast_streak": "beam_hardening",
+    "ring_single": "ring",
+    "ring_multiple": "ring",
+    "quantum_mottle": "noise",
+    "photon_starvation": "noise",
+    "partial_volume": "boundary",
+    "blooming": "boundary",
+    "edge_blur": "boundary",
+    "aliasing": "sampling",
+    "truncation": "sampling",
+    "windmill": "sampling",
+    "stair_step": "reformat",
+    "zebra": "reformat",
+    "motion_swallow": "motion",
+    "metal_dental": "metal"
+  },
+  "evidence": {
+    "axial": "单层可描述形态",
+    "stack": "需连续层面",
+    "paired": "需配对重建",
+    "protocol": "需采集信息",
+    "mpr": "需重建视图",
+    "phantom": "限均匀体模"
+  }
+}

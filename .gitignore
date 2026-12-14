@@ -23,6 +23,10 @@ data/processed/
 /work_ledger/visual.mjs
 /work_ledger/trial.mjs
 /work_ledger/testweb.mjs
+/work_ledger/additional.psv
+/work_ledger/publish*.mjs
+/work_ledger/ids.json
+/ct_artifact/handoff/*.pdf
 /phase1*/evidence/*box.html
 /phase1*/evidence/training_info.html
 /phase1*/evidence/*listing.json

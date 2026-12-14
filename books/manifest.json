@@ -1,0 +1,58 @@
+[
+  {
+    "filename": "44_Hsieh_preview.pdf",
+    "source": "https://www.ecsponline.com/yz/BACBF7C257C014DE3A8411DC88CF8DA1D000.pdf",
+    "pages": 30,
+    "bytes": 2313544,
+    "sha256": "d2bd24ccf4eed73018193843acadce297f04cc003e6dd586b067363b47a6bee5",
+    "type": "sample"
+  },
+  {
+    "filename": "45_QC_preview.pdf",
+    "source": "https://www.ecsponline.com/book_2019/2022/yz/9787030726643-001001-curved-sam.pdf",
+    "pages": 14,
+    "bytes": 1226887,
+    "sha256": "276aee2bf889fe6d52a32223b3b21bb78cd41f9c65e6b26657b7d27a2e3c9058",
+    "type": "sample"
+  },
+  {
+    "filename": "46_CT_preview.pdf",
+    "source": "https://www.ecsponline.com/book_2019/2024/yz/9787030775931-001001-curved-sam.pdf",
+    "pages": 20,
+    "bytes": 2765826,
+    "sha256": "998db9cd44f4e862eb3583d5deec962fa3638b63fda7bea73a20c2ae1869042a",
+    "type": "sample"
+  },
+  {
+    "filename": "47_IAEA_Full.pdf",
+    "source": "https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf",
+    "pages": 710,
+    "bytes": 13345351,
+    "sha256": "648a78e360da383461820067b0b59777165a2c12459579172e7d2dc1edc43e1a",
+    "type": "full"
+  },
+  {
+    "filename": "49_TG233.pdf",
+    "source": "https://www.aapm.org/pubs/reports/RPT_233.pdf",
+    "pages": 71,
+    "bytes": 7018204,
+    "sha256": "9320e6543d0abeb0786b728e6d817a6fb06bd7e8738100c0bf89f38b755202f3",
+    "type": "full"
+  },
+  {
+    "filename": "50_IAEA_QA.pdf",
+    "source": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf",
+    "pages": 192,
+    "bytes": 2672819,
+    "sha256": "53cbb19ccf4e11125fc4d3a9e13d0bf49b2d1f6fcd86076e9258bd1eff0a1f95",
+    "type": "full"
+  },
+  {
+    "filename": "51_WS519.pdf",
+    "source": "https://www.nhc.gov.cn/wjw/pcrb/201902/ca5eb37bd96c4909a24e4d978b2c082d/files/1739781009650_81445.pdf",
+    "pages": 11,
+    "bytes": 345793,
+    "sha256": "272ef9caeb37f5e93816a3b7adfd25c2ee0f028c179ee09ea772eee84df9d6cf",
+    "type": "full"
+  }
+]

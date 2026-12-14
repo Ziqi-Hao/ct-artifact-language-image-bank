@@ -1,0 +1,98 @@
+[
+  {
+    "id": "E01",
+    "category": "mar_lucency",
+    "ref_id": 7,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/",
+    "locator": "图 2，A–D 同一螺钉的常规与校正重建对照",
+    "concept": "“新增”依赖校正前后配对，不能由校正图单独推出。",
+    "question": "校正后是否新增钉周透亮带？",
+    "condition": "paired",
+    "limit": "钉周暗带的来源不能自动解释为硬件状态。",
+    "review": "pending"
+  },
+  {
+    "id": "E02",
+    "category": "metal_dental",
+    "ref_id": 8,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7971535/",
+    "locator": "表 1，条纹评分列和整体质量评分列",
+    "concept": "条纹程度与整体质量分别评分，否定范围需落实到具体目标。",
+    "question": "牙科条纹是否限制本次舌缘观察？",
+    "condition": "target_visibility",
+    "limit": "判断目标受限与否，三句均有牙科条纹。",
+    "review": "pending"
+  },
+  {
+    "id": "E03",
+    "category": "contrast_streak",
+    "ref_id": 36,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/",
+    "locator": "方法中按起源记录条纹的项目 2–4",
+    "concept": "静脉强化、肩部高衰减路径和金属物均需区分。",
+    "question": "有无从强化静脉向邻近组织延伸的条纹？",
+    "condition": "stack",
+    "limit": "血管亮度本身不能回答此问题。",
+    "review": "pending"
+  },
+  {
+    "id": "E04",
+    "category": "motion_swallow",
+    "ref_id": 37,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511518/",
+    "locator": "方法中吞咽表现判据及图 4、5",
+    "concept": "研究使用同层咽部与脊柱的相对运动作为线索。",
+    "question": "是否可见咽壁局部重影且同层脊柱清楚？",
+    "condition": "same_level",
+    "limit": "仅判读局部模式，不确认发生过吞咽。",
+    "review": "pending"
+  },
+  {
+    "id": "E05",
+    "category": "ring_single",
+    "ref_id": 50,
+    "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf",
+    "locator": "PDF 第 34 页，印刷页 18，图 11",
+    "concept": "水模体可用于观察环纹，保持体模与患者语料分离。",
+    "question": "均匀水模体内有无一条完整窄环？",
+    "condition": "phantom",
+    "limit": "单环数量和反例是本项目构造的变化条件。",
+    "review": "pending"
+  },
+  {
+    "id": "E06",
+    "category": "partial_volume",
+    "ref_id": 47,
+    "url": "https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf",
+    "locator": "PDF 第 316 页，印刷页 289，11.6.4",
+    "concept": "较厚层面可使小而致密的结构表观更大、密度更低。",
+    "question": "同一目标在厚层上是否出现该组表观变化？",
+    "condition": "paired",
+    "limit": "要求匹配位置与显示条件，只记录表现。",
+    "review": "pending"
+  },
+  {
+    "id": "E07",
+    "category": "metal_star",
+    "ref_id": 47,
+    "url": "https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf",
+    "locator": "PDF 第 316 页，印刷页 289，图 11.25 及下方正文",
+    "concept": "髋部植入物周围可出现轴位条纹。",
+    "question": "有无从髋部假体向外发出的条纹？",
+    "condition": "axial",
+    "limit": "假体存在不是条纹阳性，反例不排除其他质量问题。",
+    "review": "pending"
+  },
+  {
+    "id": "E08",
+    "category": "motion_breath",
+    "ref_id": 39,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32364406/",
+    "locator": "PubMed 摘要，方法中的分级定义，尤其其他原因一项",
+    "concept": "研究单列非呼吸运动所致的质量受限。",
+    "question": "肺底显示受限是否有呼吸运动样错位证据？",
+    "condition": "stack",
+    "limit": "不把质量差自动记为严重呼吸运动。",
+    "review": "pending"
+  }
+]

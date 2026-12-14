@@ -1,0 +1,17 @@
+{
+  "auto_adaptive_matches_phase3": 290,
+  "official_matches_v2_external": 290,
+  "core_invariance": 29,
+  "erosion_emptied": [],
+  "n_images": 290,
+  "n_rows": 2320,
+  "n_clusters": 20,
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "v1_sha256": "dc85f80e13bcfff6f5743b7f27e267be396ae3ec643cbbc11082ad54cd08d316",
+  "v2_sha256": "e919ab3cc6f108dbf50d4ab629d469b00a6f0bb9aebbdb23356863a34f9f6958",
+  "script_sha256": "2491bb53feef7a9cf2e19d2a29124b23cedf11c0f0d6fed3ad97fefd5a48bf57",
+  "plan_sha256": "49a3f6fea7d7cfdc2eb61e59ef309a15506a1f6cfe3b4eab53ceb5a9ff048d55",
+  "runtime_s": 180
+}

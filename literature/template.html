@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CT 质控与图文检索 · 专题阅读库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f4;color:#18313e;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+header{background:#123144;color:#fff;border-bottom:4px solid #bc8d50;padding:29px 0 27px}
+.wrap{width:min(92%,1210px);margin:auto}.grid{display:grid;grid-template-columns:244px 1fr;gap:32px;margin-top:26px}
+header span{font-size:12px;letter-spacing:.2em;color:#bcd8d7}header p{color:#cce1e5;margin:0}h1{font:600 clamp(25px,4vw,36px)/1.55 Georgia,"Microsoft YaHei",sans-serif;margin:8px 0}
+aside{position:sticky;top:14px;align-self:start}button,select,input{font:inherit;color:inherit;background:#fff;border:1px solid #cfdbd8;border-radius:7px;padding:8px 11px}
+button,select{cursor:pointer}button:hover,a:hover{color:#ac521e}button.on{color:white;background:#126b66}
+nav button{display:flex;justify-content:space-between;width:100%;border:0;background:none;text-align:left;margin:1px 0}
+small,.hint,footer{font-size:13px;color:#57707b}nav span{font-size:13px;opacity:.83}
+aside h3{font-size:12px;color:#5a736f;letter-spacing:.12em;margin:15px 0 4px 10px}
+aside select{width:100%}#reset{width:100%;margin:12px 0;background:none}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px}
+input{flex:1;min-width:120px}section{min-width:0}#count{margin:14px 0;font-size:14px;color:#42605f}
+#question{border-left:4px solid #c4893b;padding:14px 17px;background:#fff6e5;margin-top:13px;line-height:1.8}
+article{background:white;border:1px solid #dde4df;border-radius:11px;margin-bottom:14px;padding:20px 23px;break-inside:avoid}
+h2{font-size:19px;line-height:1.55;margin:11px 0 4px}a{color:#01645f;text-decoration:none}
+.title{font-family:Georgia,"Microsoft YaHei",serif;font-size:16px;color:#315068;line-height:1.45;display:block;margin-bottom:6px}
+.tag{background:#e5f4ef;color:#126b66;padding:3px 9px;border-radius:5px;font-size:12px;margin-right:7px;display:inline-block}
+.pr{color:#8b4b0d;background:#fff1d8}p{margin:7px 0}strong{color:#00685e;font-weight:600}
+.note{background:#f6f8f7;padding:10px 14px;margin-top:13px;border-radius:5px}
+.links{margin-top:13px;justify-content:flex-start;font-weight:600;font-size:14px}footer{padding:8px 0 30px}
+main{padding-bottom:30px}.num{font:600 14px Consolas,monospace;color:#596e77}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:6px}aside{position:static}nav{display:flex;gap:5px;flex-wrap:wrap}nav button{font-size:14px;width:auto;gap:6px;padding:6px}article{padding:16px}aside h3{margin-top:7px}}
+@media print{aside,#bar,header span,#count{display:none}.grid{display:block}header,header p{color:black;background:white}article{box-shadow:none}}
+</style>
+<header><div class="wrap"><span>CT QC　 /　 READING ROOM　　 2026.12</span>
+<h1>CT 伪影、图像质量与图文检索</h1><p>43 篇论文　·　5 本书　·　3 份报告与规范　｜　按 23 个语料细类查阅</p></div></header>
+<main class="wrap grid">
+<aside><nav id="nav"></nav>
+<h3>从语料查文献</h3><select id="cls" aria-label="伪影细类"></select>
+<button id="reset">清空条件 · 查看全部</button></aside>
+<section>
+<div class="row" id="bar"><input id="q" type="search" placeholder="输入题名、作者、DOI 或关键词" aria-label="文献检索">
+<select id="type" aria-label="类型"><option value="">全部类型</option><option>论文</option><option>书籍</option><option>报告与规范</option></select>
+<select id="ord" aria-label="顺序"><option value="">推荐顺序</option><option value="new">年份从新到旧</option><option value="id">按编号</option></select></div>
+<div id="question"></div><div id="count" aria-live="polite"></div>
+<div id="results"></div>
+<footer>项目定向书目，含 v0.1 的 6 项参考资料。阅读建议为本项目编写。核查范围包括出版信息、摘要、部分正文和图表以及图书目录。仅提供书目与原文入口，部分全文需机构权限。页面离线可查，访问来源需联网。</footer>
+</section></main>
+<script>
+const {data,mapping}=/*DATA*/;
+const $=id=>document.getElementById(id), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const topics=['先读这 12 项','全部文献','中文资料','全文与 PDF 入口',...new Set(data.map(r=>r.topic))];
+const sel=(r,i)=>i===0?r.priority:i===1?true:i===2?r.language==='中文':i===3?/全文|PDF/.test(r.entry):r.topic===topics[i];
+const href=(url,label,cls='')=>'<a class="'+cls+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
+let active=0;
+$('cls').innerHTML='<option value="">选择一个细类</option>'+Object.entries(mapping).map(([k,v])=>'<option value="'+k+'">'+v.name+'</option>').join('');
+function clear(){for(const k of ['q','type','cls','ord'])$(k).value=''}
+function choose(i){clear();active=i;render()}
+function render(){
+ const t=$('type').value,s=$('q').value.trim().toLowerCase(),c=mapping[$('cls').value],o=$('ord').value;
+ $('nav').innerHTML=topics.map((x,i)=>'<button class="'+(active===i?'on':'')+'" onclick="choose('+i+')">'+x+'<span>'+data.filter(r=>sel(r,i)).length+'</span></button>').join('');
+ const a=data.filter(r=>sel(r,active)&&(!t||(t==='报告与规范'?/报告|标准/.test(r.type):r.type.includes(t)))&&(!c||c.refs.includes(r.id))&&(!s||JSON.stringify(r).toLowerCase().includes(s)));
+ const score=r=>c?c.refs.indexOf(r.id):r.priority||100+r.id;
+ a.sort((x,y)=>o==='new'?y.year-x.year:o==='id'?x.id-y.id:score(x)-score(y));
+ $('question').textContent=c?c.name+'　·　'+c.question:active===0?'先看 22 号的评分转文本方法，再对照 8 号表 1。为同一条伪影分别回答“有多明显”和“是否影响本次目标”。':'';
+ $('question').hidden=!$('question').textContent;
+ $('count').textContent=a.length+' 项匹配　 /　 '+(c?c.name:topics[active])+'　·　编号与阅读指南一致';
+ $('results').innerHTML=a.map(r=>{
+ const authors=r.authors[0].split(',')[0]+(r.authors.length>1?' 等':'');
+ return '<article><div class="row"><div><span class="tag">'+r.topic+'</span>'+(r.priority?'<span class="tag pr">优先 '+r.priority+'</span>':'')+'<small>'+r.type+'　'+r.year+'</small></div><span class="num"># '+String(r.id).padStart(2,'0')+'</span></div><h2>'+esc(r.label)+'</h2>'+href(r.url,r.title,'title')+'<small>'+esc(authors)+'　·　'+esc(r.venue)+(r.isbn?'　·　ISBN '+r.isbn:'')+'</small><div class="note"><strong>定位　</strong>'+esc(r.read_at)+'</div><p>'+esc(r.application)+'</p><div class="row links">'+href(r.url,r.entry+' ↗')+(r.doi?href('https://doi.org/'+r.doi,'DOI ↗'):'')+(r.corpus_v01?'<small>v0.1 已有</small>':'')+'</div></article>'
+ }).join('')||'<article>未找到匹配项。可清空条件或换用同义词。</article>'
+}
+$('cls').onchange=()=>{active=1;$('q').value='';$('type').value='';$('ord').value='';render()};
+$('q').oninput=()=>{if(active===0)active=1;render()};
+$('type').onchange=()=>{if(active===0)active=1;render()};
+$('ord').onchange=render;$('reset').onclick=()=>choose(1);render()
+</script></html>

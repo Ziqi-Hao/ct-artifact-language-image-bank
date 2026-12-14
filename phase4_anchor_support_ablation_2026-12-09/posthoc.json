@@ -1,0 +1,310 @@
+{
+  "note": "POST-HOC exploratory; defined after results",
+  "rows": [
+    {
+      "variant": "hard",
+      "anchor": "auto",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 9,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "06",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "auto",
+      "support": "frozen",
+      "saturated_images": 3,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 3,
+      "material_reversal_cases": [
+        "06",
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "frozen",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 9,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "06",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "frozen",
+      "support": "frozen",
+      "saturated_images": 3,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 3,
+      "material_reversal_cases": [
+        "06",
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "official",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 8,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "official",
+      "support": "frozen",
+      "saturated_images": 3,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 2,
+      "material_reversal_cases": [
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "official_dilate1px",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 8,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "hard",
+      "anchor": "official_erode1px",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 8,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "auto",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 9,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "06",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "auto",
+      "support": "frozen",
+      "saturated_images": 4,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 4,
+      "material_reversal_cases": [
+        "05",
+        "06",
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "frozen",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 9,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "06",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "frozen",
+      "support": "frozen",
+      "saturated_images": 4,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 4,
+      "material_reversal_cases": [
+        "05",
+        "06",
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "official",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 8,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "official",
+      "support": "frozen",
+      "saturated_images": 4,
+      "saturated_cases": [
+        "17"
+      ],
+      "material_reversal_count": 4,
+      "material_reversal_cases": [
+        "04",
+        "05",
+        "14",
+        "26"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "official_dilate1px",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 8,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "05",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "variant": "feather2mm",
+      "anchor": "official_erode1px",
+      "support": "adaptive",
+      "saturated_images": 0,
+      "saturated_cases": [],
+      "material_reversal_count": 7,
+      "material_reversal_cases": [
+        "01",
+        "03",
+        "11",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    }
+  ],
+  "claim_checks": {
+    "hard_frozen_anchor_equals_auto_all_features": true,
+    "feather2mm_frozen_anchor_equals_auto_all_features": false,
+    "hard_default_failures": [
+      "01",
+      "03",
+      "05",
+      "06",
+      "11",
+      "17",
+      "18",
+      "19",
+      "20",
+      "29"
+    ],
+    "hard_official_frozen_failures": [
+      "04",
+      "05",
+      "14",
+      "17",
+      "19",
+      "22",
+      "26"
+    ],
+    "overlap": [
+      "05",
+      "17",
+      "19"
+    ]
+  }
+}

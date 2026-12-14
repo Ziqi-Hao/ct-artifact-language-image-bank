@@ -1,0 +1,74 @@
+hard 01 3s
+hard 02 5s
+hard 03 8s
+hard 04 11s
+hard 05 14s
+hard 06 17s
+hard 07 21s
+hard 08 24s
+hard 09 28s
+hard 10 31s
+hard 11 34s
+hard 12 37s
+hard 13 41s
+hard 14 44s
+hard 15 47s
+hard 16 49s
+hard 17 52s
+hard 18 54s
+hard 19 57s
+hard 20 60s
+hard 21 63s
+hard 22 67s
+hard 23 71s
+hard 24 76s
+hard 25 79s
+hard 26 82s
+hard 27 86s
+hard 28 90s
+hard 29 93s
+feather2mm 01 95s
+feather2mm 02 97s
+feather2mm 03 100s
+feather2mm 04 103s
+feather2mm 05 105s
+feather2mm 06 109s
+feather2mm 07 112s
+feather2mm 08 115s
+feather2mm 09 119s
+feather2mm 10 123s
+feather2mm 11 126s
+feather2mm 12 128s
+feather2mm 13 132s
+feather2mm 14 135s
+feather2mm 15 137s
+feather2mm 16 140s
+feather2mm 17 142s
+feather2mm 18 145s
+feather2mm 19 148s
+feather2mm 20 150s
+feather2mm 21 154s
+feather2mm 22 157s
+feather2mm 23 161s
+feather2mm 24 166s
+feather2mm 25 169s
+feather2mm 26 172s
+feather2mm 27 176s
+feather2mm 28 179s
+feather2mm 29 182s
+hard auto adaptive complete 29 up 27 nondecr 19
+hard auto frozen complete 29 up 28 nondecr 21
+hard frozen adaptive complete 29 up 27 nondecr 19
+hard frozen frozen complete 29 up 28 nondecr 21
+hard official adaptive complete 29 up 28 nondecr 20
+hard official frozen complete 29 up 29 nondecr 22
+hard official_dilate1px adaptive complete 29 up 29 nondecr 19
+hard official_erode1px adaptive complete 29 up 29 nondecr 19
+feather2mm auto adaptive complete 29 up 27 nondecr 18
+feather2mm auto frozen complete 29 up 28 nondecr 22
+feather2mm frozen adaptive complete 29 up 27 nondecr 18
+feather2mm frozen frozen complete 29 up 28 nondecr 22
+feather2mm official adaptive complete 29 up 28 nondecr 19
+feather2mm official frozen complete 29 up 29 nondecr 23
+feather2mm official_dilate1px adaptive complete 29 up 28 nondecr 19
+feather2mm official_erode1px adaptive complete 29 up 29 nondecr 19

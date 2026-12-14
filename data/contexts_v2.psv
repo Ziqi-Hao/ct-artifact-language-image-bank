@@ -1,0 +1,77 @@
+﻿metal_star metal_bridge|骨科内固定/Orthopedic hardware
+metal_star mar_lucency|螺钉校正重建/Spinal screw reconstruction
+metal_star quantum_mottle|含植入物的软组织/Soft tissue around hardware
+metal_star ring_single|内固定复查/Hardware follow-up
+metal_star motion_double|术后骨性结构/Postoperative bone
+metal_star edge_blur|植入物周围细节/Peri-implant detail
+metal_bridge quantum_mottle|盆腔软组织/Pelvic soft tissue
+metal_bridge ring_multiple|双侧髋关节重建/Bilateral hip reconstruction
+metal_bridge truncation|骨盆视野/Pelvic field of view
+metal_bridge edge_blur|髋关节周围细节/Periarticular hip detail
+mar_lucency quantum_mottle|内固定配对重建/Paired hardware images
+mar_lucency ring_single|脊柱配对图像/Paired spine images
+mar_lucency edge_blur|钉周边缘/Screw margins
+motion_double ring_single|头颅连续图像/Serial head images
+motion_double quantum_mottle|头部软组织/Head soft tissue
+motion_double bone_band|颅底观察/Skull base review
+motion_double aliasing|颅骨边缘/Calvarial margin
+motion_breath motion_cardiac|心膈区/Cardiophrenic region
+motion_breath contrast_streak|增强胸部/Contrast-enhanced chest
+motion_breath ring_multiple|膈顶邻层/Diaphragm stack
+motion_breath quantum_mottle|呼吸相关胸腹交界/Thoracoabdominal junction
+motion_breath photon_starvation|全胸覆盖/Whole chest coverage
+motion_breath truncation|肺底与外侧胸壁/Lung bases and lateral chest wall
+motion_breath stair_step|胸部轴位与重建/Chest source slices and reformations
+motion_cardiac contrast_streak|增强纵隔/Enhanced mediastinum
+motion_cardiac quantum_mottle|心脏周围背景/Pericardiac background
+motion_cardiac ring_single|心脏邻层/Adjacent cardiac slices
+motion_cardiac blooming|主动脉及钙化/Aorta and calcium
+bone_band ring_multiple|后颅窝/Posterior fossa
+bone_band quantum_mottle|颅底软组织/Skull base soft tissue
+bone_band edge_blur|岩骨附近/Petrous region
+bone_band aliasing|颅底高反差界面/High-contrast skull base
+contrast_streak photon_starvation|上胸部静脉/Upper thoracic veins
+contrast_streak quantum_mottle|静脉旁软组织/Perivenous soft tissue
+contrast_streak ring_single|增强扫描序列/Contrast-enhanced series
+contrast_streak truncation|增强胸部外周/Peripheral enhanced chest
+ring_single quantum_mottle|均质组织与环线/Uniform tissue and a ring
+ring_single edge_blur|环线与细小结构/Ring and small structures
+ring_multiple quantum_mottle|同心纹理与背景/Concentric pattern and background
+ring_multiple truncation|外周视野/Peripheral field
+quantum_mottle partial_volume|薄壁结构/Thin-walled structure
+quantum_mottle blooming|钙化血管/Calcified vessel
+quantum_mottle edge_blur|低对比细节/Low-contrast detail
+quantum_mottle aliasing|高反差边界/High-contrast interface
+quantum_mottle truncation|体壁/Body wall
+quantum_mottle windmill|螺旋扫描邻层/Helical stack
+photon_starvation truncation|宽肩部覆盖/Wide shoulder coverage
+photon_starvation aliasing|肩带骨缘/Shoulder bone margins
+photon_starvation motion_swallow|颈胸交界/Cervicothoracic junction
+partial_volume stair_step|斜行结构重建/Oblique structure reformation
+blooming ring_multiple|钙化邻近组织/Tissue beside calcium
+aliasing ring_single|视野周边细纹/Fine peripheral lines
+windmill ring_multiple|连续轴位纹理/Serial axial patterns
+stair_step zebra|多平面重建/Multiplanar review
+motion_swallow metal_dental|口咽部/Oropharynx
+motion_swallow quantum_mottle|咽喉软组织/Pharyngeal soft tissue
+motion_swallow ring_single|颈部连续层面/Serial neck slices
+metal_dental quantum_mottle|牙科修复体附近/Dental restorations
+metal_dental ring_multiple|颌面部/Maxillofacial region
+metal_dental edge_blur|口腔软组织/Oral soft tissue
+---
+肝实质与肝内小血管/liver parenchyma and small hepatic vessels
+胰腺与周围脂肪/pancreas and surrounding fat
+肾皮质与髓质/renal cortex and medulla
+脾实质与邻近血管/splenic tissue and adjacent vessels
+腹壁肌肉与皮下脂肪/abdominal muscle and subcutaneous fat
+灰质与白质/gray and white matter
+脑室与邻近脑实质/ventricles and surrounding brain tissue
+腮腺与邻近肌肉/parotid gland and adjacent muscle
+咽腔与咽壁/pharyngeal air column and wall
+气管与周围组织/trachea and nearby tissue
+肺内小血管与肺野/small pulmonary vessels and lung background
+纵隔血管与周围脂肪/mediastinal vessels and surrounding fat
+心腔与心肌/cardiac chambers and myocardium
+膀胱壁与腔内液体/bladder wall and luminal fluid
+髋周肌群与肌间脂肪/hip muscles and intermuscular fat
+腰椎旁肌肉与筋膜/lumbar paraspinal muscles and fascia

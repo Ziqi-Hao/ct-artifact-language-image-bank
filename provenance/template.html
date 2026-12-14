@@ -1,0 +1,28 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CT 语料来源查询</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#142f41;font:15px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}main,header div{width:min(94%,1150px);margin:auto}header{background:#123144;color:white;padding:24px 0;border-bottom:4px solid #bc8d50}header b{letter-spacing:.13em;color:#88d3c8}h1{margin:5px 0;font-size:28px}input,select,button{font:inherit;color:inherit;background:white;padding:9px;border-radius:6px;border:1px solid #cadad8}button{cursor:pointer}button:hover{border-color:#117869;color:#117869}#bar{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}input{flex:auto;min-width:155px}select{max-width:100%}a,b{color:#006657}article,aside{border:1px solid #dae3e2;background:white;border-radius:10px;padding:19px;min-width:0}article{overflow-wrap:anywhere}aside{max-height:72vh;overflow:auto;padding:8px}aside button{text-align:left;width:100%;display:block;border:0;border-bottom:1px solid #e0e6e6;font-size:14px}aside button.on{background:#def2ed}#grid{display:grid;grid-template-columns:32% 1fr;gap:14px;margin-bottom:25px}small,code{font-size:13px;color:#426273}p{margin:8px 0}h3{font-size:16px;margin:14px 0 5px}h2{font-size:20px;margin:6px 0}.tip{background:#fff2d9;padding:10px 15px;border-radius:6px}hr{border:0;border-top:1px solid #dde5e4}summary{cursor:pointer}a{margin-right:12px}@media(max-width:770px){#grid{grid-template-columns:1fr}aside{max-height:25vh}}</style>
+<header><div><b>CT QC　 /　 PROVENANCE</b><h1>这句语料是怎么生成的？</h1>1,377 条双语模拟文本　·　230 条 AI 逐条编写　·　1,147 条程序组合</div></header>
+<main><p class="tip">旧版只有 6 项类别级主题参考。下方“复核候选”是后来补充的文献，不能当作逐句引文。旧版没有经过临床专家逐条确认。</p>
+<div id="bar"><input id="q" type="search" placeholder="搜索语料 ID、中文、英文或底稿文件" aria-label="搜索"><select id="category" aria-label="细类"><option value="">所有细类</option></select><select id="kind" aria-label="生成方法"><option value="">所有生成方法</option></select><button id="reset">重置</button></div>
+<div id="grid"><aside id="results"></aside><article id="detail"></article></div></main><script>
+const {rows,refs,names}=/*DATA*/;
+const $=id=>document.getElementById(id),kinds={observation:'观察句',negative:'定向阴性',uncertain:'证据不足',specific:'单独分级',graded:'模板分级',mixed:'多伪影',normal:'正常显示',quality:'噪声与对比',reference:'双例原型',query:'查询句'};
+for(const [id,options] of [['category',names],['kind',kinds]])for(const [k,v] of Object.entries(options))$(id).add(new Option(v,k));
+const E=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const links=a=>a.map(i=>'<p><a target="_blank" rel="noopener" href="'+refs[i-1].url+'">#'+i+'　'+E(refs[i-1].label)+' ↗</a></p>').join('')||'没有关联的原型参考';
+let filtered=[];
+function show(n){
+const r=rows[n-1],d=rows.filter(t=>t.parent_text_ids.includes(r.id));
+document.querySelectorAll('aside button').forEach(el=>el.classList.toggle('on',el.dataset.n==n));
+const btn=id=>'<button onclick="go('+rows.find(t=>t.id===id).row+')">'+id+'</button> ';
+$('detail').innerHTML='<small>全量 JSONL 第 '+n+' 行 · '+kinds[r.kind]+' · '+(r.origin==='authored'?'AI 逐条编写':'程序组合')+'</small><h2>'+r.id+'</h2><b>'+E(r.zh)+'</b><p>'+E(r.en)+'</p><hr><h3>生成方式</h3>'+r.method+'<h3>直接输入与代码</h3><code>'+[...r.inputs,...r.rules].map(E).join('<br>')+'</code><p><small>路径相对项目根目录，L 表示从 1 开始的行号。</small></p>'+(r.parent_text_ids.length?'<h3>回到原观察句</h3>'+r.parent_text_ids.map(btn).join(''):'')+(d.length?'<details><summary>该句被 '+d.length+' 条变体复用</summary>'+d.map(t=>btn(t.id)).join('')+'</details>':'')+'<h3>原型主题参考</h3>'+links(r.prototype_topic_refs)+'<details><summary>后补复核候选 · '+r.suggested_review_refs.length+' 项</summary>'+links(r.suggested_review_refs)+'</details>'
+}
+function filter(focus=0){
+let s=$('q').value.trim().toLowerCase(),c=$('category').value,k=$('kind').value;
+filtered=rows.filter(r=>(!k||k===r.kind)&&(!c||r.class_ids.includes(c))&&[r.id,r.zh,r.en,...r.inputs].join(' ').toLowerCase().includes(s));
+$('results').innerHTML='<small>　匹配 '+filtered.length+' 条</small>'+filtered.map(t=>'<button data-n="'+t.row+'" onclick="show('+t.row+')"><code>'+t.id+'</code><br>'+E(t.zh.slice(0,31))+(t.zh.length>31?'…':'')+'</button>').join('');
+if(filtered.length)show(focus||filtered[0].row);else $('detail').textContent='没有匹配项。请调整筛选条件。'
+}
+function go(n){$('category').value=$('kind').value='';$('q').value=rows[n-1].id;filter(n)}
+$('bar').oninput=()=>filter();$('reset').onclick=()=>{$('q').value=$('category').value=$('kind').value='';filter()};
+filter(3)
+</script></html>

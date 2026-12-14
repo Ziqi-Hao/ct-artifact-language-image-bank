@@ -1,0 +1,94 @@
+﻿<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CT 质控 · 双语文本库</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1a3140;background:#f4f7f7;font:15px/1.68 "Segoe UI","Microsoft YaHei",sans-serif}
+header{background:#112f40;color:white;padding:26px max(4vw,calc((100vw - 1240px)/2)) 0}
+main{width:min(92%,1240px);margin:auto;padding:20px 0 60px}
+h1,h2,h3,p{margin:0 0 10px}h1{letter-spacing:.03em;font-size:clamp(25px,3vw,35px);font-weight:600}
+header p{color:#cfdee2}header small{color:#83dcca;letter-spacing:.16em}
+nav,.bar,.flow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}nav{margin-top:18px;gap:18px}
+button,select,input{font:inherit;color:inherit;border:1px solid #c6d4d8;background:white;border-radius:7px;padding:7px 12px;max-width:100%}
+button,select,summary{cursor:pointer}button:hover,select:hover{border-color:#007569;color:#007569}
+nav button{border:none;border-bottom:3px solid transparent;border-radius:0;background:none;color:#bed2db;padding:9px 1px}
+nav button:hover,nav button.on{color:white;border-color:#5ad6ba}
+input{min-width:170px;flex:2}select{flex:1;min-width:140px}#filter{padding:17px;border:1px solid #dfe9e9;background:white;border-radius:12px}
+.bar{justify-content:space-between;margin:16px 0}button.primary{background:#006f65;color:white;border-color:#006f65}
+article,details{border:1px solid #dce6e7;background:white;border-radius:10px;padding:18px 21px;margin:12px 0;break-inside:avoid}
+small,.muted,footer{font-size:13px;color:#536b78}b,a,summary{color:#00685e}h3{font-size:17px;font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}.en{color:#415a69}
+.tag{display:inline-block;padding:2px 9px;border-radius:5px;background:#e6f4f0;color:#00675e;font-size:13px;margin-right:7px}
+.moderate{background:#fff3dc;color:#995100}.severe{background:#fde7e4;color:#9a362b}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trio section{border-top:1px solid #e4ebeb;padding-top:14px}
+article .bar{margin:0 0 12px}footer{padding:18px 0}code{font-size:12px;overflow-wrap:anywhere}
+[hidden]{display:none!important}#pages{justify-content:center}button:disabled{opacity:.45;cursor:default}
+@media(max-width:780px){.pair,.trio{grid-template-columns:1fr;gap:6px}nav{gap:12px}select{min-width:120px}input{flex-basis:100%}article{padding:14px}main{width:94%}}
+@media print{nav,#filter,button,#pages{display:none}header{color:black;background:white}}
+</style>
+<header><small>CT QC　 /　 TEXT LIBRARY　　 0.2</small>
+<h1>CT 质控双语文本库</h1>
+<p>23 个细类　·　ROW_COUNT 条中英对照　·　60 组多伪影场景　·　16 个质量观察目标</p>
+<nav id="nav"></nav></header>
+<main>
+<div id="filter">
+<div class="flow"><input type="search" id="q" aria-label="检索" placeholder="查找表现、英文或 ID">
+<select id="group" aria-label="分组"></select><select id="cls" aria-label="细类"></select>
+<select id="kind" aria-label="文本任务"></select></div>
+<div class="flow" style="margin-top:10px"><select id="grade" aria-label="程度"></select><select id="evidence" aria-label="证据"></select>
+<select id="source" aria-label="编写方式"></select><select id="lang" aria-label="显示语言"><option value="">中英对照</option><option value="zh">只看中文</option><option value="en">只看英文</option></select>
+<button id="reset">重置</button></div></div>
+<div class="bar"><b id="stat" aria-live="polite"></b><button id="save" class="primary">导出筛选结果 ↓ JSONL</button></div>
+<div id="list"></div><div id="pages" class="flow"></div>
+<footer>新编模拟语料 · 8 组映射与分级仅供讨论 · 未经临床验证。阴性仅针对指定表现，证据不足不等于阴性。导出始终保留中英文。浏览与检索在本地完成。</footer>
+</main>
+<script>
+const D=/*PAYLOAD*/;
+const $=s=>document.getElementById(s),P=D.proto,G=D.meta.groups,V=D.meta.evidence,K=D.kinds;
+const levels={none:'无明显伪影',mild:'轻度',moderate:'中度',severe:'重度'},orig={authored:'逐条编写',composed:'组合生成'};
+const names=Object.fromEntries(Object.entries(P).map(([k,v])=>[k,v.name_zh]));
+const option=(id,title,obj)=>$(id).innerHTML='<option value="">'+title+'</option>'+Object.entries(obj).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+option('group','全部 8 组',G);option('cls','全部 23 类',names);option('kind','全部文本任务',K);option('grade','全部程度',levels);option('evidence','全部证据条件',V);option('source','全部编写方式',orig);
+const text=(z,e)=>'<div class="'+($('lang').value?'':'pair')+'">'+($('lang').value==='en'?'':'<p>'+z+'</p>')+($('lang').value==='zh'?'':'<p class="en">'+e+'</p>')+'</div>';
+const tags=r=>[...r.positive_ids,...r.negative_ids,...r.uncertain_ids,...(r.retrieve_ids||[])];
+const badge=(s,c='')=>'<span class="tag '+c+'">'+s+'</span>';
+let mode=0,page=0,filtered=[],size=12;
+const tabs=['双语语料','分级对照','原型与反例','报告与文献'];
+function nav(i){
+ mode=i;page=0;
+ $('nav').innerHTML=tabs.map((s,j)=>'<button class="'+(j===i?'on':'')+'" onclick="nav('+j+')">'+s+'</button>').join('');
+ $('filter').hidden=i===3;$('save').hidden=i>1;
+ for(const k of ['source','kind','grade']){$(k).hidden=i!==0;$(k).value=''}
+ render()
+}
+function render(){
+ const val=k=>$(k).value, q=val('q').trim().toLowerCase(),cls=val('cls'),group=val('group'),ev=val('evidence');
+ let content=[], count='';
+ if(mode<2){
+ filtered=D.rows.filter(r=>(mode!==1||r.kind==='specific')&&(!cls||tags(r).includes(cls))&&(!group||r.group_ids.includes(group))&&(!ev||r.required_evidence.includes(ev))&&(!val('kind')||r.kind===val('kind'))&&(!val('grade')||r.severity===val('grade'))&&(!val('source')||r.origin===val('source')));
+ const hit=r=>[r.zh,r.en,r.id,K[r.kind],...tags(r).flatMap(k=>[names[k],P[k].name_en])].join(' ').toLowerCase().includes(q);
+ if(mode===1){
+ let ids=[...new Set(filtered.filter(hit).map(r=>r.positive_ids[0]))];filtered=filtered.filter(r=>ids.includes(r.positive_ids[0]));
+ content=ids.map(k=>'<article><h3>'+names[k]+'　<small>'+P[k].name_en+'</small></h3><div class="trio">'+filtered.filter(r=>r.positive_ids[0]===k).map(r=>'<section>'+badge(levels[r.severity],r.severity)+'<p></p>'+text(r.zh,r.en).replace('class="pair"','')+'</section>').join('')+'</div></article>');
+ count=ids.length+' 组 · '+filtered.length+' 条逐类分级'
+ }else{
+ filtered=filtered.filter(hit);
+ content=filtered.map(r=>'<article><div class="bar"><div>'+badge(K[r.kind])+(r.severity?badge(levels[r.severity],r.severity):'')+'<strong>'+tags(r).map(k=>names[k]).join(' ＋ ')+(r.kind==='quality'?'噪声影响 '+r.noise_impact+'　对比受限 '+r.contrast_limitation:'')+'</strong></div><small>'+orig[r.origin]+'　'+r.required_evidence.map(x=>V[x]).join(' · ')+'</small></div>'+text(r.zh,r.en)+'<small><code>'+r.id+'</code></small></article>');
+ count=filtered.length+' 条匹配 · '+filtered.filter(r=>r.origin==='authored').length+' 条逐条编写'
+ }
+ }else if(mode===2){
+ content=Object.values(P).filter(p=>(!cls||p.id===cls)&&(!group||p.group_draft===group)&&(!ev||p.evidence===ev)&&JSON.stringify(p).toLowerCase().includes(q)).map(p=>'<article>'+badge(G[p.group_draft])+badge(V[p.evidence])+'<h3>'+p.name_zh+' · '+p.name_en+'</h3>'+text(p.visual_zh,p.visual_en)+'<p><b>反例或疑点　</b>'+p.hard_negative_zh+'</p><p><b>核对　</b>'+p.review_zh+'</p><small>易混　'+names[p.confusable_id]+'　 /　 文献　'+p.source_ids.join(' · ')+'</small></article>');count=content.length+' 个原型'
+ }else{
+ content=[...new Set(D.scales.map(x=>x.axis))].map(k=>{let ss=D.scales.filter(x=>x.axis===k);return '<article><h3>'+ss[0].axis_zh+'</h3>'+ss.map(s=>'<div>'+badge(s.level)+s.text_zh+'</div>').join('')+'</article>'});
+ content.push(...D.cases.map(r=>'<article>'+badge(r.example_id)+r.task+'<h3>'+r.title+'</h3>'+r.summary+'<p><b>示例可用性　'+r.slots.overall_usable+'</b></p></article>'),'<article><h3>主题文献</h3>'+Object.entries(D.refs).map(([k,[title,url]])=>'<p>'+k+'　<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+title+'</a></p>').join('')+'</article>');
+ count='4 组显示用语与 6 个虚构报告 · 主观描述不等于 SNR 测量'
+ }
+ $('stat').textContent=count;$('save').disabled=!filtered.length;
+ $('list').innerHTML=content.slice(page*size,(page+1)*size).join('')||'<article>没有符合条件的条目。请调整条件或重置筛选。</article>';
+ $('pages').innerHTML=content.length<=size?'':'<button onclick="jump(-1)" '+(page?'':'disabled')+'>上一页</button> '+(page+1)+' / '+Math.ceil(content.length/size)+' <button onclick="jump(1)" '+((page+1)*size>=content.length?'disabled':'')+'>下一页</button>'
+}
+function jump(d){page+=d;render();$('filter').scrollIntoView()}
+$('filter').oninput=()=>{page=0;render()};
+$('reset').onclick=()=>{document.querySelectorAll('#filter input,#filter select').forEach(el=>el.value='');page=0;render()};
+$('save').onclick=()=>{const a=document.createElement('a');const url=URL.createObjectURL(new Blob([filtered.map(r=>JSON.stringify(r)).join('\n')+'\n'],{type:'application/x-ndjson;charset=utf-8'}));a.href=url;a.download='ct_qc_'+filtered.length+'.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)};
+nav(0)
+</script></html>

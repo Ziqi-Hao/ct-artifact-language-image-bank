@@ -1,0 +1,16 @@
+{"axis": "severity", "axis_zh": "伪影程度", "level": 0, "text_zh": "未见明确伪影。"}
+{"axis": "severity", "axis_zh": "伪影程度", "level": 1, "text_zh": "可见伪影，目标边界和内部细节仍清楚。"}
+{"axis": "severity", "axis_zh": "伪影程度", "level": 2, "text_zh": "部分目标细节被遮挡，轮廓仍可追踪。"}
+{"axis": "severity", "axis_zh": "伪影程度", "level": 3, "text_zh": "目标关键区域被遮挡，相关细节无法可靠辨认。"}
+{"axis": "noise_visibility", "axis_zh": "噪声对目标显示的影响", "level": 0, "text_zh": "背景颗粒不明显。"}
+{"axis": "noise_visibility", "axis_zh": "噪声对目标显示的影响", "level": 1, "text_zh": "可见颗粒，细小目标仍易辨认。"}
+{"axis": "noise_visibility", "axis_zh": "噪声对目标显示的影响", "level": 2, "text_zh": "颗粒与部分目标纹理接近，细节辨认受限。"}
+{"axis": "noise_visibility", "axis_zh": "噪声对目标显示的影响", "level": 3, "text_zh": "颗粒淹没目标细节，难以分辨目标与背景。"}
+{"axis": "contrast_visibility", "axis_zh": "目标与背景对比", "level": 0, "text_zh": "目标和背景层次分明。"}
+{"axis": "contrast_visibility", "axis_zh": "目标与背景对比", "level": 1, "text_zh": "灰度差较小，目标边缘仍连续可辨。"}
+{"axis": "contrast_visibility", "axis_zh": "目标与背景对比", "level": 2, "text_zh": "部分边界与背景融合，仅能辨认部分轮廓。"}
+{"axis": "contrast_visibility", "axis_zh": "目标与背景对比", "level": 3, "text_zh": "在指定显示条件下无法区分目标与背景。"}
+{"axis": "edge_visibility", "axis_zh": "目标轮廓清晰度", "level": 0, "text_zh": "轮廓锐利连续。"}
+{"axis": "edge_visibility", "axis_zh": "目标轮廓清晰度", "level": 1, "text_zh": "边缘略宽，轮廓仍可连续追踪。"}
+{"axis": "edge_visibility", "axis_zh": "目标轮廓清晰度", "level": 2, "text_zh": "部分边缘模糊或重叠，轮廓间断。"}
+{"axis": "edge_visibility", "axis_zh": "目标轮廓清晰度", "level": 3, "text_zh": "关键边缘无法定位。"}

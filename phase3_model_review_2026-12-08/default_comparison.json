@@ -1,0 +1,153 @@
+{
+  "coverage": {
+    "hard": {
+      "n": 145,
+      "full": 114,
+      "any": 145,
+      "groups": {
+        "noise": 145,
+        "streak": 145,
+        "ring": 114,
+        "metal": 145,
+        "motion": 145
+      }
+    },
+    "feather2mm": {
+      "n": 145,
+      "full": 114,
+      "any": 145,
+      "groups": {
+        "noise": 145,
+        "streak": 145,
+        "ring": 114,
+        "metal": 145,
+        "motion": 145
+      }
+    }
+  },
+  "metal_trends": [
+    {
+      "variant": "hard",
+      "feature": "metal_line_peak",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 19,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 14,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.64
+    },
+    {
+      "variant": "hard",
+      "feature": "metal_line_top3",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 18,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 12,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.615
+    },
+    {
+      "variant": "hard",
+      "feature": "metal_line_prominence",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 16,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 13,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.5650000000000001
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_line_peak",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 18,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 13,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.5900000000000001
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_line_top3",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 18,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 12,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.615
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_line_prominence",
+      "complete": 29,
+      "endpoint_up": 27,
+      "monotone": 16,
+      "common_v1_v2": 22,
+      "common_up": 20,
+      "common_monotone": 13,
+      "cluster_up": 0.9400000000000001,
+      "cluster_monotone": 0.5650000000000001
+    }
+  ],
+  "toy": {
+    "noise": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "streak": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "ring": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "metal": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "motion": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    }
+  },
+  "unchanged_prefix_dimensions": 12,
+  "unchanged_prefix_match": true,
+  "mode": "default",
+  "model_sha256": "e919ab3cc6f108dbf50d4ab629d469b00a6f0bb9aebbdb23356863a34f9f6958",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "model_id": "2.1.0-experimental:16908bf4844783c2",
+  "config": {
+    "metal_descriptor": "legacy",
+    "metal_seed_hu": 4500.0,
+    "metal_grow_hu": 2500.0,
+    "metal_min_area_mm2": 1.0,
+    "metal_near_mm": 3.0,
+    "metal_far_mm": 60.0,
+    "fine_sigma_mm": 1.0,
+    "coarse_sigma_mm": 8.0,
+    "min_context_area_mm2": 100.0
+  }
+}

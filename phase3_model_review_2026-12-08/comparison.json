@@ -1,0 +1,150 @@
+{
+  "coverage": {
+    "hard": {
+      "n": 145,
+      "full": 114,
+      "any": 145,
+      "groups": {
+        "noise": 145,
+        "streak": 145,
+        "ring": 114,
+        "metal": 145,
+        "motion": 145
+      }
+    },
+    "feather2mm": {
+      "n": 145,
+      "full": 114,
+      "any": 145,
+      "groups": {
+        "noise": 145,
+        "streak": 145,
+        "ring": 114,
+        "metal": 145,
+        "motion": 145
+      }
+    }
+  },
+  "metal_trends": [
+    {
+      "variant": "hard",
+      "feature": "metal_context_rms",
+      "complete": 29,
+      "endpoint_up": 20,
+      "monotone": 14,
+      "common_v1_v2": 22,
+      "common_up": 13,
+      "common_monotone": 10,
+      "cluster_up": 0.8,
+      "cluster_monotone": 0.575
+    },
+    {
+      "variant": "hard",
+      "feature": "metal_bright_q95",
+      "complete": 29,
+      "endpoint_up": 19,
+      "monotone": 11,
+      "common_v1_v2": 22,
+      "common_up": 12,
+      "common_monotone": 7,
+      "cluster_up": 0.75,
+      "cluster_monotone": 0.4
+    },
+    {
+      "variant": "hard",
+      "feature": "metal_dark_q95",
+      "complete": 29,
+      "endpoint_up": 23,
+      "monotone": 17,
+      "common_v1_v2": 22,
+      "common_up": 16,
+      "common_monotone": 11,
+      "cluster_up": 0.9,
+      "cluster_monotone": 0.6
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_context_rms",
+      "complete": 29,
+      "endpoint_up": 21,
+      "monotone": 14,
+      "common_v1_v2": 22,
+      "common_up": 14,
+      "common_monotone": 10,
+      "cluster_up": 0.825,
+      "cluster_monotone": 0.55
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_bright_q95",
+      "complete": 29,
+      "endpoint_up": 19,
+      "monotone": 12,
+      "common_v1_v2": 22,
+      "common_up": 12,
+      "common_monotone": 7,
+      "cluster_up": 0.75,
+      "cluster_monotone": 0.45
+    },
+    {
+      "variant": "feather2mm",
+      "feature": "metal_dark_q95",
+      "complete": 29,
+      "endpoint_up": 23,
+      "monotone": 17,
+      "common_v1_v2": 22,
+      "common_up": 16,
+      "common_monotone": 11,
+      "cluster_up": 0.9,
+      "cluster_monotone": 0.6
+    }
+  ],
+  "toy": {
+    "noise": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "streak": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "ring": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    },
+    "metal": {
+      "n": 12,
+      "v2_available": 0,
+      "v2_up": 0,
+      "v1_up": 12
+    },
+    "motion": {
+      "n": 12,
+      "v2_available": 12,
+      "v2_up": 12,
+      "v1_up": 12
+    }
+  },
+  "unchanged_first9_match": true,
+  "model_sha256": "de257f1c0854e0e9d49900a13c5dc843aabba6a85c41e796df6a55694c61638e",
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "model_id": "2.0.0-experimental:7ade98618422388f",
+  "config": {
+    "metal_seed_hu": 4500.0,
+    "metal_grow_hu": 2500.0,
+    "metal_min_area_mm2": 1.0,
+    "metal_near_mm": 3.0,
+    "metal_far_mm": 60.0,
+    "fine_sigma_mm": 1.0,
+    "coarse_sigma_mm": 8.0,
+    "min_context_area_mm2": 100.0
+  }
+}

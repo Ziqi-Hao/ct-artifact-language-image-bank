@@ -1,0 +1,26 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "variants": [
+    "hard",
+    "feather2mm"
+  ],
+  "encoder_sha256": "dc85f80e13bcfff6f5743b7f27e267be396ae3ec643cbbc11082ad54cd08d316",
+  "script_sha256": "bfc270261e17182c54a2851a737264d28da05f42897b2cc9bebfbd0d4543f96c",
+  "plan_sha256": "b687fe7484d95cd570a7818efe44a847b79ba7223f2a5b24384d942163265495",
+  "data_sha256": {
+    "base": "746f126b013386e77755fe8951470dddf6cd883a19f7cc87f5e35bb90cf83a93",
+    "wmetal": "b83b4e2dcebdddefa866255fbedea82c96cc820e224750c83d2a39c88bae373b",
+    "structures": "ba8171ee3082fc0298fcac4ee6c2792c8376135f020440f212c018264b9a94e3",
+    "parameters": "520d9f8f0f9811b6f637cafc7da414e41ae9d3dec8d1e63a2a83067e5de8280b"
+  }
+}

@@ -1,0 +1,5 @@
+numpy==2.5.5
+scipy==1.18.1
+pydicom==3.0.2
+# Only the synthetic benchmark and its tests use scikit-image.
+scikit-image==0.26.0

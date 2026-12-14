@@ -1,0 +1,45 @@
+R008-F04|A|牙科条纹|活动舌|常规 CT|明显受限|牙科金属伪影遮挡活动舌，舌体几乎无法辨认。|Dental metal artifacts nearly obscure the mobile tongue.|目标可见性
+R008-F04|B|牙科条纹|活动舌|张口 CT|清楚|张口位下牙修复体与活动舌不再重叠于同一层面，舌体显示清楚。|The open-mouth view separates the dental prosthesis from the mobile tongue in this plane. The tongue is clearly visible.|目标可见性
+R008-F04|C|牙科条纹|活动舌|常规 CT ＋ O-MAR|残余条纹|与图 A 对照，校正后条纹范围明显缩小，仍有部分条纹残留。|Compared with A, O-MAR reduces the extent of streaking on the conventional scan, with residual streaks still visible.|残余伪影
+R008-F04|D|牙科条纹|活动舌|张口 CT ＋ O-MAR|增益不明显|张口位已使条纹移开，和图 B 比较，附加校正带来的变化不明显。|The streaks have already shifted away in the open-mouth view. Additional correction shows little visible change from B.|校正增益
+R008-F05|A|牙科条纹|双侧腭扁桃体|常规 CT|明显受限|邻近牙修复体产生的金属伪影完全遮住双侧腭扁桃体。|Metal artifacts from a nearby dental prosthesis obscure both palatine tonsils on the conventional scan.|目标可见性
+R008-F05|B|牙科条纹|双侧腭扁桃体|张口 CT|未遮挡目标|张口位改变了条纹的方向，双侧腭扁桃体未被条纹遮住。|With the mouth open, streaks change direction and no longer obscure either palatine tonsil.|局部阴性
+R008-F05|C|牙科条纹|双侧腭扁桃体|常规 CT ＋ O-MAR|部分可见|校正后伪影减少，双侧腭扁桃体部分可辨，图像纹理仍较模糊。|Correction reduces artifacts and partly reveals both palatine tonsils, although image texture appears blurred.|可见性与纹理
+R008-F05|D|牙科条纹|双侧腭扁桃体|张口 CT ＋ O-MAR|增益不明显|对比图 B，张口位再加 O-MAR 后未见明显额外改善。|Relative to B, adding O-MAR to the open-mouth scan provides little apparent additional benefit.|校正增益
+R008-F06|A|牙科条纹|口底及舌外肌|闭口常规 CT|清楚|闭口位口底和舌外肌显示清楚，目标区未见明显伪影。|The floor of the mouth and extrinsic tongue muscles are clearly seen without apparent artifacts in the closed-mouth view.|局部阴性
+R008-F06|B|牙科条纹|口底及舌外肌|常规 CT ＋ O-MAR|清楚|常规扫描加校正后，口底及舌外肌仍清楚可辨。|The floor of the mouth and extrinsic tongue muscles remain well depicted after correction of the conventional scan.|目标可见性
+R008-F06|C|牙科条纹|口底及舌外肌|张口 CT|显示受限|张口位可见来自下磨牙修复体的金属伪影，口底显示受影响。|In the open-mouth view, artifact from a lower molar prosthesis degrades visualization of the floor of the mouth.|体位反例
+R008-F06|D|牙科条纹|口底及舌外肌|张口 CT ＋ O-MAR|残余条纹|张口位加校正后，口底区域仍可见明显条纹。|Substantial streaking persists across the floor of the mouth on the corrected open-mouth image.|残余伪影
+R009-F03|a、b|牙科条纹|口腔|患者图例|有伪影|两幅口腔图像展示了牙齿充填物引起的金属伪影。|These two oral CT views show metal artifacts from dental fillings.|条纹来源
+R009-F03|c|髋部金属|双侧髋关节|患者图例|有伪影|双侧髋部植入物周围可见金属伪影，图中另标出测量区域。|The bilateral hip implants are associated with metal artifacts. Marked regions indicate measurement sites.|条纹来源
+R009-F03|d|支架金属|腹部支架|患者图例|有伪影|腹部支架附近可见金属伪影。|Metal artifact is visible near an abdominal stent.|条纹来源
+R011-F01|整图|钙化膨胀|冠脉钙化段|CT 与血管造影对照|管腔显示受限|钙化在 CT 上显得膨大，邻近管腔看起来比对照造影更窄。|Calcium blooming on CT makes the adjacent lumen appear narrower than on the comparison angiogram.|形态与误判
+R011-F06|整图|钙化条纹|冠状动脉|多种校正对照|有条纹|钙化旁可见明暗条纹，图中并列展示不同的运动与束硬化校正组合。|Bright and dark streaks occur near calcium in these coronary images comparing motion and beam hardening corrections.|校正条件
+R011-F07|左、右列|钙化与运动|冠状动脉|有无运动校正|条件对照|同一对钙化在校正前后并列显示，上下两排使用不同窗设置。|Two calcifications are shown before and after motion correction, with different window settings across rows.|窗设置控制
+R020-F01|A–E|运动|头颅|原始切片组|有运动伪影|上排 A 至 E 是论文标注的头颅运动伪影示例。|Panels A through E illustrate head CT slices labeled as motion affected.|运动识别
+R020-F01|F–J|运动|头颅|原始切片组|无运动伪影|下排 F 至 J 为该文的无运动伪影对照切片。|Panels F through J are the reference slices labeled as free of motion artifacts.|定向阴性
+R021-F03|a–d|模拟伪影|头部图像|模拟与热图|类别对照|四组依次展示无伪影、环纹、束硬化与运动的示例，并标出模型关注区域。|Examples progress from the reference to rings, beam hardening and motion, with maps of model attention.|热图与真值区分
+R023-F01|整图|噪声与条纹|腹部|失真组合|多因素对照|同一展示区域组合不同噪声与条纹水平，形成十二种失真示例。|Twelve distortion examples combine different noise and streak levels in an abdominal display region.|多因素质控
+R023-F05|a–g|噪声|头部|逐级加噪|噪声递增|从左到右七幅头颅图的噪声逐渐增大。|Noise increases from left to right across seven versions of the head image.|程度排序
+R037-F04|整图|吞咽运动|舌根与颈椎|伸舌组|局部受累|舌根区域可见吞咽相关伪影，同层颈椎未见相应伪影。|Swallowing artifact affects the tongue base while the cervical spine is spared in the same image.|同层对照
+R037-F05|整图|吞咽运动|腭扁桃体与舌根|未伸舌组|局部受累|双侧腭扁桃体及舌根可见吞咽相关伪影，颈椎未见相应伪影。|Swallowing artifact involves the palatine tonsils and tongue base but spares the cervical spine.|同层对照
+R047-F01|左图|环纹|轴位图像|教材示例|有环纹|左图均匀组织背景上可见弧形环纹，教材将其归为环状伪影。|A curved ring pattern crosses the tissue background in the left example, labeled a ring artifact in the textbook.|环纹识别
+R047-F01|右图|髋部金属|髋关节假体|教材示例|有条纹|髋部金属假体周围可见向多个方向延伸的明暗条纹。|Bright and dark streaks radiate in several directions around the metal hip prosthesis.|放射条纹
+R050-F01|整图|环纹|水模体|设备质控|有环纹|水模体内部可见近似同心的细环纹。|Fine circular bands are visible inside the water phantom.|体模质控
+R050-F02|整图|混叠|模体|设备质控|有混叠|箭头所指处为手册给出的混叠伪影示例。|The arrow points to the example of aliasing shown in the quality assurance manual.|体模质控
+R059-F06|B、F 与 D、H|校正引入伪影|颈椎植入物|矢状位与轴位重建|白区伪影|钛笼后方可见白区伪影，矢状位上的外观类似局部骨桥。|A bright artifact behind the titanium cage resembles a partial bone bridge on sagittal views.|校正误判
+R061-F04|整图|髋部金属|髋关节假体|不同能量重建|有低密度伪影|髋关节置换术后的示例以低密度伪影为主，并列显示不同重建结果。|This hip replacement example shows predominantly low-attenuation artifacts across reconstruction views.|低密度伪影
+R068-F01|左列|心脏运动|冠脉体模|体积与矢状位重建|无运动伪影|左列体模重建为无运动伪影对照。|The left column shows phantom reconstructions without motion artifacts.|体模阴性
+R068-F01|右列|心脏运动|冠脉体模|体积与矢状位重建|有运动伪影|右列为同一体模出现运动伪影时的重建示例。|The right column shows reconstructions of the phantom with motion artifacts.|体模运动
+R071-F08|A|运动与错位|管状体模|动态体模|未变形|图 A 中各管道边缘清楚，未见明显变形。|In A, the phantom tubes have clear margins and no apparent distortion.|形态对照
+R071-F08|B|运动与错位|管状体模|动态体模|错位|对比 A 的同一位置，B 中最上方管道的表观直径变小。|Compared with the corresponding tube in A, the uppermost tube in B appears narrower.|形态对照
+R072-F02|A|运动|肺动脉 CTA|冠状位重建|明显运动伪影|图 A 为论文标记的明显运动伪影示例。|Image A illustrates substantial motion artifact on a coronal pulmonary angiographic reformation.|运动识别
+R072-F02|B|运动|肺动脉 CTA|冠状位重建|无明显运动伪影|图 B 未见论文所定义的显著运动伪影。|Image B lacks substantial motion artifact under the study definition.|定向阴性
+R087-F01|整图|合成环纹|头颅图像|合成环纹与差分图|模拟伪影|头颅图像中加入合成环纹，差分图突出环形变化。|Synthetic rings are added to head images, and the difference views highlight the circular pattern.|模拟与实采区分
+R087-F02|整图|环纹叠加|光子计数 CT|实采上叠加模拟|混合来源|在已有环纹的图像上再叠加模拟环纹，对照展示两种输入。|The paired inputs show images with existing rings and versions with additional simulated rings.|模拟与实采区分
+R088-F04|A|阶梯|右冠状动脉|曲面重建|阶梯减轻|图 A 的常规重建出现右冠脉阶梯样错位，校正重建中该错位消失。|In A, a stair-step discontinuity along the right coronary artery resolves on the corrected reconstruction.|重建对照
+R088-F05|A 与 B|阶梯|冠脉与心尖|曲面与三维显示|重建对照|图中并列展示常规与校正重建，标出冠脉和心尖附近的阶梯样改变。|Standard and corrected views are juxtaposed to show stair-step changes along coronary vessels and at the apex.|重建对照
+R097-F08|左、右列|扩展视野|身体边缘|不同扩展算法|视野边界|两列为不同扩展视野重建结果，红圈标出原扫描视野的边界。|The two columns compare extended-field reconstructions. Red circles mark the original scan field boundaries.|视野定位
+R105-F02|a、c、e 与 b、d、f|牙科条纹|舌部软组织|wFBP 与 IMAR|条纹减轻|右列 IMAR 图像的金属伪影少于左列，舌部软组织显示改善。|Compared with the left column, the IMAR views on the right show less metal artifact and improved tongue visualization.|重建对照
+R105-F03|a、c 与 b、d|校正引入伪影|牙齿与邻近骨质|骨窗对照|新增假性缺损|右列校正图沿牙齿和邻近骨质出现左列对照图中没有的假性缺损。|The corrected views on the right introduce apparent defects along teeth and adjacent bone compared with the left column.|校正误判
+R118-F01|左、右图|低对比度|均匀与解剖体模|背景对照|背景不同|均匀体模与解剖体模并列展示，黄色圆圈标出目标位置。|Uniform and anatomical phantom views are paired, with yellow circles marking target locations.|任务可检测性

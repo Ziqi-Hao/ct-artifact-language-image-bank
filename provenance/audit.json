@@ -1,0 +1,56 @@
+{
+  "rebuilt_sha256": {
+    "data/v2/ct_qc_bilingual.jsonl": "eaaf7f78c3b65b2975e43d20174215214fad80b78c9da175bcd48def987aebd9",
+    "data/v2/authored.jsonl": "e1d2dfd6504814acad5fe368c5947dd040b3815cd092e9f0e112e1bdf661c1b7",
+    "data/v2/retrieval_sets.jsonl": "cd8fabcf63f5d359124bf2461c84f361fa9c30be3aa128cf4a03de1f7d280b54"
+  },
+  "input_sha256": {
+    "src/build_v2.py": "24f0e2991381da78fc19ec0402091cb20f64d14009672cf55908bded7375930c",
+    "data/observations_v2.psv": "cb835e7fcd58d9039584e29d7b18077c55a1310df4dde520c8713f980a6628fe",
+    "data/grades_v2.psv": "0a0459bd8a61af2fa5814acd8115119cfb852c95e9e413fdcf6177ce1913bdb1",
+    "data/contexts_v2.psv": "dc1b205d161138fdb9cb7e857746e25d0c3af13ca4e37a138c25d0fefb50358f",
+    "data/normal_v2.psv": "0d7d5ddb5e5e03fa3a5a9f6ce36a7880952b1f2f5f92807ca7491e8a10586d1b",
+    "data/ct_artifacts_vlm_corpus.jsonl": "16b05cf69e798a197068ec1a29690cb8edcce536bc6dadba12bc24c560846202",
+    "src/text_browser.html": "efba9299838ac54ec681200c3cbcf853584de1cfa9e83557b312a34d46112bdc",
+    "configs/artifact_23_to_8.json": "1e7c5f15f10ea1603ea617b3d8e4dea50569d079d253f3de2beb234b116c09da",
+    "data/qc_examples_zh.jsonl": "ce8f705444b62097454156e64b2935f8688467120c79d8d09fe8bfad8f42b023",
+    "data/quality_anchors_zh.jsonl": "fee445245d926af8e19d49fc017362400c541acf62933a7e1eccd13b3d2dd82a",
+    "data/references.json": "da9c5ce72e72fe5a44e651171879bcbfc491f983dbd946d32e7646a0b3a523f0",
+    "data/contrast_pairs_zh.jsonl": "d6f68d771b80d9bdc45d6fdc64405851fd2a1f7d1928701f382d505a8d95e7d7",
+    "TEXT_V2.md": "ebcb1af88d01ae235ce768a77ca9dbf395dfe0576fcff9a543b60a40508042ce"
+  },
+  "count": 1377,
+  "kinds": {
+    "observation": 115,
+    "graded": 345,
+    "query": 115,
+    "negative": 23,
+    "uncertain": 23,
+    "reference": 115,
+    "specific": 69,
+    "mixed": 300,
+    "normal": 16,
+    "quality": 256
+  },
+  "origin": {
+    "authored": 230,
+    "composed": 1147
+  },
+  "topic_ref_counts": {
+    "1": 17,
+    "2": 18,
+    "7": 1,
+    "11": 2,
+    "49": 2,
+    "13": 1
+  },
+  "direct_sentence_evidence": 0,
+  "original_obs": 115,
+  "parent_links": 1290,
+  "derivatives_per_observation": {
+    "min": 6,
+    "max": 24
+  },
+  "components": 87,
+  "largest_component": 960
+}

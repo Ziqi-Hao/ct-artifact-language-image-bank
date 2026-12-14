@@ -1,0 +1,2755 @@
+{
+  "keys": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+  ],
+  "parameters": {
+    "01": {
+      "bonetrs": 1600,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        1.25
+      ],
+      "beamangle": 135
+    },
+    "02": {
+      "bonetrs": 1650,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        1.25
+      ],
+      "beamangle": -135
+    },
+    "03": {
+      "bonetrs": 550,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": -80
+    },
+    "04": {
+      "bonetrs": 100,
+      "voxelsize": [
+        1.269531,
+        1.269531,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "05": {
+      "bonetrs": 100,
+      "voxelsize": [
+        1.269531,
+        1.269531,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "06": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.703125,
+        0.703125,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "07": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.703125,
+        0.703125,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "08": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.703125,
+        0.703125,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "09": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.703125,
+        0.703125,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "10": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.703125,
+        0.703125,
+        1.25
+      ],
+      "beamangle": 0
+    },
+    "11": {
+      "bonetrs": 100,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        1.25
+      ],
+      "beamangle": 135
+    },
+    "12": {
+      "bonetrs": 100,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        1.25
+      ],
+      "beamangle": 135
+    },
+    "13": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 30
+    },
+    "14": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 10
+    },
+    "15": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 180
+    },
+    "16": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 180
+    },
+    "17": {
+      "bonetrs": 2500,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 180
+    },
+    "18": {
+      "bonetrs": 1900,
+      "voxelsize": [
+        0.693359,
+        0.693359,
+        2.5
+      ],
+      "beamangle": 5
+    },
+    "19": {
+      "bonetrs": 1900,
+      "voxelsize": [
+        0.693359,
+        0.693359,
+        2.5
+      ],
+      "beamangle": 5
+    },
+    "20": {
+      "bonetrs": 1900,
+      "voxelsize": [
+        0.693359,
+        0.693359,
+        2.5
+      ],
+      "beamangle": 5
+    },
+    "21": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 30
+    },
+    "22": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 10
+    },
+    "23": {
+      "bonetrs": 600,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 200
+    },
+    "24": {
+      "bonetrs": 1000,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 200
+    },
+    "25": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 30
+    },
+    "26": {
+      "bonetrs": 1400,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 10
+    },
+    "27": {
+      "bonetrs": 1050,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 0
+    },
+    "28": {
+      "bonetrs": 1050,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": -80
+    },
+    "29": {
+      "bonetrs": 1050,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": -80
+    },
+    "30": {
+      "bonetrs": 1050,
+      "voxelsize": [
+        0.976562,
+        0.976562,
+        2.5
+      ],
+      "beamangle": 0
+    }
+  },
+  "cases": {
+    "01": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1099.1907958984375,
+        "max": 1637.94580078125,
+        "quantiles": [
+          -1099.1907958984375,
+          -1014.2648626708984,
+          -993.8998413085938,
+          880.5354833984387,
+          1637.94580078125
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1218.371337890625,
+        "max": 25555.0859375,
+        "quantiles": [
+          -1218.371337890625,
+          -1129.4959704589844,
+          -993.4126586914062,
+          889.5565747070317,
+          25555.0859375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 19,
+      "mask_bbox_row_col_inclusive": [
+        207,
+        211,
+        270,
+        274
+      ],
+      "base_in_mask_median": 552.745361328125,
+      "wmetal_in_mask_median": 14018.408203125,
+      "fraction_mask_over_2000": 0.9473684210526315,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9473684210526315,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "02": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1145.09228515625,
+        "max": 1686.990234375,
+        "quantiles": [
+          -1145.09228515625,
+          -1032.0973901367188,
+          -989.5115661621094,
+          429.86770141602045,
+          1686.990234375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1272.2618408203125,
+        "max": 25601.794921875,
+        "quantiles": [
+          -1272.2618408203125,
+          -1129.1673168945313,
+          -986.6763610839844,
+          431.77880981445395,
+          25601.794921875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 22,
+      "mask_bbox_row_col_inclusive": [
+        244,
+        253,
+        322,
+        329
+      ],
+      "base_in_mask_median": 610.2545776367188,
+      "wmetal_in_mask_median": 10108.0498046875,
+      "fraction_mask_over_2000": 0.8636363636363636,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.8636363636363636,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "03": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1123.0413818359375,
+        "max": 1861.421630859375,
+        "quantiles": [
+          -1123.0413818359375,
+          -1023.011865234375,
+          -927.6510314941406,
+          122.56157470703126,
+          1861.421630859375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -2776.8310546875,
+        "max": 38967.5625,
+        "quantiles": [
+          -2776.8310546875,
+          -1247.3643176269532,
+          -904.9780578613281,
+          246.89842651367192,
+          38967.5625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 147,
+      "mask_bbox_row_col_inclusive": [
+        239,
+        265,
+        269,
+        294
+      ],
+      "base_in_mask_median": 37.0186767578125,
+      "wmetal_in_mask_median": 7365.25,
+      "fraction_mask_over_2000": 0.9183673469387755,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9183673469387755,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.4489795918367347,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "04": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1279.78369140625,
+        "max": 1158.421875,
+        "quantiles": [
+          -1279.78369140625,
+          -1035.6963232421874,
+          -901.0091552734375,
+          193.75635131835995,
+          1158.421875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1593.391357421875,
+        "max": 25784.869140625,
+        "quantiles": [
+          -1593.391357421875,
+          -1127.648533935547,
+          -912.4122924804688,
+          201.79760131836093,
+          25784.869140625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 16,
+      "mask_bbox_row_col_inclusive": [
+        241,
+        244,
+        229,
+        233
+      ],
+      "base_in_mask_median": 44.09765625,
+      "wmetal_in_mask_median": 8653.357421875,
+      "fraction_mask_over_2000": 0.8125,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.8125,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "05": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1275.656982421875,
+        "max": 1038.2098388671875,
+        "quantiles": [
+          -1275.656982421875,
+          -1036.8088977050782,
+          -899.5088500976562,
+          224.76044311523438,
+          1038.2098388671875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1576.417236328125,
+        "max": 25481.064453125,
+        "quantiles": [
+          -1576.417236328125,
+          -1129.8316442871094,
+          -912.1573181152344,
+          224.71619750976566,
+          25481.064453125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 14,
+      "mask_bbox_row_col_inclusive": [
+        245,
+        248,
+        258,
+        261
+      ],
+      "base_in_mask_median": 48.8623046875,
+      "wmetal_in_mask_median": 10009.458984375,
+      "fraction_mask_over_2000": 0.7857142857142857,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.7857142857142857,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "06": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.519287109375,
+        "max": 2918.888427734375,
+        "quantiles": [
+          -1100.519287109375,
+          -1022.8794665527344,
+          -989.1509094238281,
+          974.1323681640696,
+          2918.888427734375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1134.781005859375,
+        "max": 25096.505859375,
+        "quantiles": [
+          -1134.781005859375,
+          -1034.1855639648438,
+          -988.1407470703125,
+          975.6733911132818,
+          25096.505859375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 16,
+      "mask_bbox_row_col_inclusive": [
+        68,
+        70,
+        259,
+        264
+      ],
+      "base_in_mask_median": 1770.4937744140625,
+      "wmetal_in_mask_median": 13645.6171875,
+      "fraction_mask_over_2000": 0.9375,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9375,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.3125
+    },
+    "07": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.519287109375,
+        "max": 2918.888427734375,
+        "quantiles": [
+          -1100.519287109375,
+          -1022.8794665527344,
+          -989.1509094238281,
+          974.1323681640696,
+          2918.888427734375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1424.0999755859375,
+        "max": 29013.515625,
+        "quantiles": [
+          -1424.0999755859375,
+          -1044.3562182617188,
+          -987.0316467285156,
+          974.8115979003909,
+          29013.515625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 34,
+      "mask_bbox_row_col_inclusive": [
+        69,
+        76,
+        281,
+        285
+      ],
+      "base_in_mask_median": 1931.0335693359375,
+      "wmetal_in_mask_median": 19834.462890625,
+      "fraction_mask_over_2000": 1.0,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 1.0,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "08": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.519287109375,
+        "max": 2918.888427734375,
+        "quantiles": [
+          -1100.519287109375,
+          -1022.8794665527344,
+          -989.1509094238281,
+          974.1323681640696,
+          2918.888427734375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1250.950439453125,
+        "max": 31095.375,
+        "quantiles": [
+          -1250.950439453125,
+          -1052.7457788085937,
+          -986.7723388671875,
+          974.3849096679693,
+          31095.375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 81,
+      "mask_bbox_row_col_inclusive": [
+        81,
+        106,
+        242,
+        298
+      ],
+      "base_in_mask_median": 2119.240966796875,
+      "wmetal_in_mask_median": 2233.478271484375,
+      "fraction_mask_over_2000": 0.9629629629629629,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9629629629629629,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "09": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.519287109375,
+        "max": 2918.888427734375,
+        "quantiles": [
+          -1100.519287109375,
+          -1022.8794665527344,
+          -989.1509094238281,
+          974.1323681640696,
+          2918.888427734375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1130.9605712890625,
+        "max": 32225.2265625,
+        "quantiles": [
+          -1130.9605712890625,
+          -1051.905848388672,
+          -986.5852966308594,
+          975.477980957044,
+          32225.2265625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 44,
+      "mask_bbox_row_col_inclusive": [
+        100,
+        106,
+        291,
+        298
+      ],
+      "base_in_mask_median": 2158.53955078125,
+      "wmetal_in_mask_median": 17588.171875,
+      "fraction_mask_over_2000": 0.9772727272727273,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9772727272727273,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "10": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.519287109375,
+        "max": 2918.888427734375,
+        "quantiles": [
+          -1100.519287109375,
+          -1022.8794665527344,
+          -989.1509094238281,
+          974.1323681640696,
+          2918.888427734375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1398.500244140625,
+        "max": 32151.66796875,
+        "quantiles": [
+          -1398.500244140625,
+          -1067.9593371582032,
+          -984.2264404296875,
+          974.7944384765653,
+          32151.66796875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 81,
+      "mask_bbox_row_col_inclusive": [
+        81,
+        106,
+        242,
+        298
+      ],
+      "base_in_mask_median": 2119.240966796875,
+      "wmetal_in_mask_median": 18822.88671875,
+      "fraction_mask_over_2000": 0.9753086419753086,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9753086419753086,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "11": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1099.7677001953125,
+        "max": 1231.798828125,
+        "quantiles": [
+          -1099.7677001953125,
+          -1025.2109545898438,
+          -940.8362121582031,
+          223.52829101562514,
+          1231.798828125
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -4574.50390625,
+        "max": 47977.6328125,
+        "quantiles": [
+          -4574.50390625,
+          -1182.797840576172,
+          -928.2152709960938,
+          358.35654052734395,
+          47977.6328125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 252,
+      "mask_bbox_row_col_inclusive": [
+        145,
+        160,
+        326,
+        349
+      ],
+      "base_in_mask_median": -106.4053955078125,
+      "wmetal_in_mask_median": 17763.388671875,
+      "fraction_mask_over_2000": 0.9682539682539683,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9682539682539683,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "12": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1100.4986572265625,
+        "max": 1933.03759765625,
+        "quantiles": [
+          -1100.4986572265625,
+          -1024.330859375,
+          -920.8550109863281,
+          192.05502319335986,
+          1933.03759765625
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1343.438232421875,
+        "max": 25709.732421875,
+        "quantiles": [
+          -1343.438232421875,
+          -1089.957177734375,
+          -915.9984436035156,
+          205.03464599609384,
+          25709.732421875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 37,
+      "mask_bbox_row_col_inclusive": [
+        205,
+        211,
+        243,
+        249
+      ],
+      "base_in_mask_median": -35.4837646484375,
+      "wmetal_in_mask_median": 15037.265625,
+      "fraction_mask_over_2000": 0.8918918918918919,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.8918918918918919,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "13": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1116.70751953125,
+        "max": 1294.765625,
+        "quantiles": [
+          -1116.70751953125,
+          -1029.5458386230468,
+          -946.4318237304688,
+          234.10883422851614,
+          1294.765625
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1527.9093017578125,
+        "max": 25416.50390625,
+        "quantiles": [
+          -1527.9093017578125,
+          -1114.1727758789064,
+          -934.9739685058594,
+          281.107586669922,
+          25416.50390625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 68,
+      "mask_bbox_row_col_inclusive": [
+        358,
+        365,
+        237,
+        276
+      ],
+      "base_in_mask_median": 48.28338623046875,
+      "wmetal_in_mask_median": 14418.810546875,
+      "fraction_mask_over_2000": 0.8529411764705882,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.8529411764705882,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.7205882352941176
+    },
+    "14": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1095.70654296875,
+        "max": 1028.4974365234375,
+        "quantiles": [
+          -1095.70654296875,
+          -1026.281278076172,
+          -884.2474975585938,
+          230.01601196289215,
+          1028.4974365234375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1480.942138671875,
+        "max": 25048.376953125,
+        "quantiles": [
+          -1480.942138671875,
+          -1099.5784948730468,
+          -876.0458374023438,
+          255.95723144531348,
+          25048.376953125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 51,
+      "mask_bbox_row_col_inclusive": [
+        324,
+        330,
+        235,
+        267
+      ],
+      "base_in_mask_median": 39.7642822265625,
+      "wmetal_in_mask_median": 17070.62109375,
+      "fraction_mask_over_2000": 0.9215686274509803,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9215686274509803,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "15": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1129.25244140625,
+        "max": 2537.36474609375,
+        "quantiles": [
+          -1129.25244140625,
+          -1030.4260314941407,
+          -983.9141845703125,
+          301.4536694336003,
+          2537.36474609375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -4316.142578125,
+        "max": 75312.265625,
+        "quantiles": [
+          -4316.142578125,
+          -1184.2863500976562,
+          -972.6455383300781,
+          387.59104248046964,
+          75312.265625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 105,
+      "mask_bbox_row_col_inclusive": [
+        134,
+        143,
+        235,
+        247
+      ],
+      "base_in_mask_median": 1595.4150390625,
+      "wmetal_in_mask_median": 19084.814453125,
+      "fraction_mask_over_2000": 0.9333333333333333,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9333333333333333,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "16": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1131.114990234375,
+        "max": 2527.796630859375,
+        "quantiles": [
+          -1131.114990234375,
+          -1030.2285791015624,
+          -983.9870910644531,
+          300.02064331054913,
+          2527.796630859375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -3920.407958984375,
+        "max": 61185.46484375,
+        "quantiles": [
+          -3920.407958984375,
+          -1157.072218017578,
+          -973.7024841308594,
+          382.25419555664075,
+          61185.46484375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 95,
+      "mask_bbox_row_col_inclusive": [
+        128,
+        137,
+        275,
+        286
+      ],
+      "base_in_mask_median": 1246.707763671875,
+      "wmetal_in_mask_median": 17252.748046875,
+      "fraction_mask_over_2000": 0.9157894736842105,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9157894736842105,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "17": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1131.114990234375,
+        "max": 2527.796630859375,
+        "quantiles": [
+          -1131.114990234375,
+          -1030.2285791015624,
+          -983.9870910644531,
+          300.02064331054913,
+          2527.796630859375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -4608.13671875,
+        "max": 67737.6953125,
+        "quantiles": [
+          -4608.13671875,
+          -1287.6443041992188,
+          -965.2306213378906,
+          492.29474243164356,
+          67737.6953125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 200,
+      "mask_bbox_row_col_inclusive": [
+        128,
+        143,
+        235,
+        286
+      ],
+      "base_in_mask_median": 1445.682373046875,
+      "wmetal_in_mask_median": 16956.6640625,
+      "fraction_mask_over_2000": 0.915,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.915,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.06
+    },
+    "18": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1093.321533203125,
+        "max": 1781.042236328125,
+        "quantiles": [
+          -1093.321533203125,
+          -1018.5133575439453,
+          -991.7724304199219,
+          1069.3405053710962,
+          1781.042236328125
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1174.739013671875,
+        "max": 32252.421875,
+        "quantiles": [
+          -1174.739013671875,
+          -1059.708074951172,
+          -988.6392517089844,
+          1068.5436083984375,
+          32252.421875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 66,
+      "mask_bbox_row_col_inclusive": [
+        87,
+        95,
+        282,
+        290
+      ],
+      "base_in_mask_median": 1540.9854736328125,
+      "wmetal_in_mask_median": 22077.75390625,
+      "fraction_mask_over_2000": 1.0,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 1.0,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "19": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1087.2423095703125,
+        "max": 1776.121826171875,
+        "quantiles": [
+          -1087.2423095703125,
+          -1018.5076281738282,
+          -991.7205505371094,
+          1067.6031835937506,
+          1776.121826171875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1158.3306884765625,
+        "max": 29823.71875,
+        "quantiles": [
+          -1158.3306884765625,
+          -1059.184337158203,
+          -988.9596557617188,
+          1086.2667700195318,
+          29823.71875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 59,
+      "mask_bbox_row_col_inclusive": [
+        87,
+        95,
+        220,
+        228
+      ],
+      "base_in_mask_median": 1537.234619140625,
+      "wmetal_in_mask_median": 23258.78125,
+      "fraction_mask_over_2000": 0.9830508474576272,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9830508474576272,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "20": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1087.2423095703125,
+        "max": 1776.121826171875,
+        "quantiles": [
+          -1087.2423095703125,
+          -1018.5076281738282,
+          -991.7205505371094,
+          1067.6031835937506,
+          1776.121826171875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1202.08837890625,
+        "max": 32312.89453125,
+        "quantiles": [
+          -1202.08837890625,
+          -1081.2726708984376,
+          -986.0015869140625,
+          1084.5361889648439,
+          32312.89453125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 125,
+      "mask_bbox_row_col_inclusive": [
+        87,
+        95,
+        220,
+        290
+      ],
+      "base_in_mask_median": 1537.234619140625,
+      "wmetal_in_mask_median": 22455.4609375,
+      "fraction_mask_over_2000": 0.992,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.992,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.864
+    },
+    "21": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1107.07080078125,
+        "max": 1288.051513671875,
+        "quantiles": [
+          -1107.07080078125,
+          -1030.7689477539063,
+          -944.7483825683594,
+          260.00321777343777,
+          1288.051513671875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -8795.5068359375,
+        "max": 18223.59765625,
+        "quantiles": [
+          -8795.5068359375,
+          -1234.1548291015624,
+          -925.5322570800781,
+          900.2850683593774,
+          18223.59765625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 485,
+      "mask_bbox_row_col_inclusive": [
+        313,
+        364,
+        235,
+        278
+      ],
+      "base_in_mask_median": 190.93212890625,
+      "wmetal_in_mask_median": 8761.46484375,
+      "fraction_mask_over_2000": 0.9567010309278351,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9567010309278351,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.9443298969072165
+    },
+    "22": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1097.3719482421875,
+        "max": 1057.10107421875,
+        "quantiles": [
+          -1097.3719482421875,
+          -1026.4276159667968,
+          -884.1380004882812,
+          249.71795532226585,
+          1057.10107421875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -8340.267578125,
+        "max": 21940.35546875,
+        "quantiles": [
+          -8340.267578125,
+          -1138.1526220703124,
+          -868.1974182128906,
+          515.5998669433606,
+          21940.35546875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 316,
+      "mask_bbox_row_col_inclusive": [
+        292,
+        330,
+        233,
+        269
+      ],
+      "base_in_mask_median": 300.32452392578125,
+      "wmetal_in_mask_median": 8483.23828125,
+      "fraction_mask_over_2000": 0.9525316455696202,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9525316455696202,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.022151898734177215
+    },
+    "23": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1169.5880126953125,
+        "max": 1138.751220703125,
+        "quantiles": [
+          -1169.5880126953125,
+          -1043.2789794921875,
+          -826.9181518554688,
+          271.3141711425781,
+          1138.751220703125
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -7424.54638671875,
+        "max": 28304.572265625,
+        "quantiles": [
+          -7424.54638671875,
+          -1113.6961047363282,
+          -797.0369873046875,
+          675.6604907226573,
+          28304.572265625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 851,
+      "mask_bbox_row_col_inclusive": [
+        217,
+        252,
+        404,
+        438
+      ],
+      "base_in_mask_median": 54.00390625,
+      "wmetal_in_mask_median": 12738.05859375,
+      "fraction_mask_over_2000": 0.9612220916568742,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9612220916568742,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "24": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1162.725830078125,
+        "max": 1240.921875,
+        "quantiles": [
+          -1162.725830078125,
+          -1045.399705810547,
+          -802.8524475097656,
+          261.37872070312505,
+          1240.921875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -4223.2646484375,
+        "max": 37201.02734375,
+        "quantiles": [
+          -4223.2646484375,
+          -1123.906815185547,
+          -780.65673828125,
+          526.9078649902369,
+          37201.02734375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 531,
+      "mask_bbox_row_col_inclusive": [
+        228,
+        263,
+        411,
+        445
+      ],
+      "base_in_mask_median": 212.5400390625,
+      "wmetal_in_mask_median": 12110.7236328125,
+      "fraction_mask_over_2000": 0.9322033898305084,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9322033898305084,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.3408662900188324,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "25": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1107.07080078125,
+        "max": 1288.051513671875,
+        "quantiles": [
+          -1107.07080078125,
+          -1030.7689477539063,
+          -944.7483825683594,
+          260.00321777343777,
+          1288.051513671875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -8709.8359375,
+        "max": 16884.392578125,
+        "quantiles": [
+          -8709.8359375,
+          -1234.1043957519532,
+          -923.5027465820312,
+          897.6817358398465,
+          16884.392578125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 583,
+      "mask_bbox_row_col_inclusive": [
+        313,
+        364,
+        235,
+        278
+      ],
+      "base_in_mask_median": 167.3040771484375,
+      "wmetal_in_mask_median": 9065.0771484375,
+      "fraction_mask_over_2000": 0.9588336192109777,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9588336192109777,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.9519725557461407
+    },
+    "26": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1097.3719482421875,
+        "max": 1057.10107421875,
+        "quantiles": [
+          -1097.3719482421875,
+          -1026.4276159667968,
+          -884.1380004882812,
+          249.71795532226585,
+          1057.10107421875
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -8582.505859375,
+        "max": 18586.951171875,
+        "quantiles": [
+          -8582.505859375,
+          -1125.26935546875,
+          -868.8583679199219,
+          578.6096752929702,
+          18586.951171875
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 376,
+      "mask_bbox_row_col_inclusive": [
+        292,
+        330,
+        233,
+        269
+      ],
+      "base_in_mask_median": 235.7723388671875,
+      "wmetal_in_mask_median": 8708.443359375,
+      "fraction_mask_over_2000": 0.9547872340425532,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9547872340425532,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.2872340425531915
+    },
+    "27": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1145.7440185546875,
+        "max": 1025.0736083984375,
+        "quantiles": [
+          -1145.7440185546875,
+          -1035.631834716797,
+          -911.0340270996094,
+          189.5564123535158,
+          1025.0736083984375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -2675.0830078125,
+        "max": 25996.869140625,
+        "quantiles": [
+          -2675.0830078125,
+          -1136.7321838378907,
+          -894.71044921875,
+          573.1916796875003,
+          25996.869140625
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 1070,
+      "mask_bbox_row_col_inclusive": [
+        208,
+        244,
+        321,
+        358
+      ],
+      "base_in_mask_median": 245.4232177734375,
+      "wmetal_in_mask_median": 10959.0791015625,
+      "fraction_mask_over_2000": 0.9738317757009346,
+      "structure_fields": [
+        "external",
+        "lesion_7mm",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9738317757009346,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "28": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1144.1748046875,
+        "max": 1052.09521484375,
+        "quantiles": [
+          -1144.1748046875,
+          -1035.5604223632813,
+          -911.1270446777344,
+          187.20958740234448,
+          1052.09521484375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -4905.57421875,
+        "max": 25141.578125,
+        "quantiles": [
+          -4905.57421875,
+          -1121.9010107421875,
+          -896.2598876953125,
+          521.0098266601569,
+          25141.578125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 1205,
+      "mask_bbox_row_col_inclusive": [
+        190,
+        232,
+        158,
+        195
+      ],
+      "base_in_mask_median": 193.4154052734375,
+      "wmetal_in_mask_median": 10382.0205078125,
+      "fraction_mask_over_2000": 0.9742738589211618,
+      "structure_fields": [
+        "external",
+        "lesion_7mm",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9742738589211618,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.0
+    },
+    "29": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1144.1748046875,
+        "max": 1052.09521484375,
+        "quantiles": [
+          -1144.1748046875,
+          -1035.5604223632813,
+          -911.1270446777344,
+          187.20958740234448,
+          1052.09521484375
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -5884.822265625,
+        "max": 25650.818359375,
+        "quantiles": [
+          -5884.822265625,
+          -1625.6873779296875,
+          -870.7219543457031,
+          2656.720336914076,
+          25650.818359375
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 2275,
+      "mask_bbox_row_col_inclusive": [
+        190,
+        244,
+        158,
+        358
+      ],
+      "base_in_mask_median": 213.730712890625,
+      "wmetal_in_mask_median": 10121.974609375,
+      "fraction_mask_over_2000": 0.9657142857142857,
+      "structure_fields": [
+        "external",
+        "lesion_7mm",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9657142857142857,
+      "high_density_overlap_transpose": 0.0008791208791208791,
+      "high_density_overlap_flipud": 0.0,
+      "high_density_overlap_fliplr": 0.6782417582417583
+    },
+    "30": {
+      "base": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1108.8380126953125,
+        "max": 1566.381103515625,
+        "quantiles": [
+          -1108.8380126953125,
+          -1030.3406616210937,
+          -921.0884704589844,
+          265.7152209472659,
+          1566.381103515625
+        ]
+      },
+      "wmetal": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "float32",
+        "finite": true,
+        "min": -1108.8380126953125,
+        "max": 8634.767578125,
+        "quantiles": [
+          -1108.8380126953125,
+          -1030.3406616210937,
+          -921.0884704589844,
+          424.26919067382875,
+          8634.767578125
+        ]
+      },
+      "mask": {
+        "shape": [
+          512,
+          512
+        ],
+        "dtype": "bool",
+        "finite": true,
+        "min": 0.0,
+        "max": 1.0,
+        "quantiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "mask_pixels": 1650,
+      "mask_bbox_row_col_inclusive": [
+        226,
+        278,
+        328,
+        372
+      ],
+      "base_in_mask_median": 265.810302734375,
+      "wmetal_in_mask_median": 6561.4296875,
+      "fraction_mask_over_2000": 0.9848484848484849,
+      "structure_fields": [
+        "external",
+        "metal",
+        "noise",
+        "metalregion",
+        "tumor",
+        "roi_amplitude",
+        "sobel_soft",
+        "sobel_bone"
+      ],
+      "high_density_overlap_identity": 0.9848484848484849,
+      "high_density_overlap_transpose": 0.0,
+      "high_density_overlap_flipud": 0.8357575757575758,
+      "high_density_overlap_fliplr": 0.0
+    }
+  },
+  "exact_base_groups": [
+    [
+      "01"
+    ],
+    [
+      "02"
+    ],
+    [
+      "03"
+    ],
+    [
+      "04"
+    ],
+    [
+      "05"
+    ],
+    [
+      "06",
+      "07",
+      "08",
+      "09",
+      "10"
+    ],
+    [
+      "11"
+    ],
+    [
+      "12"
+    ],
+    [
+      "13"
+    ],
+    [
+      "14"
+    ],
+    [
+      "15"
+    ],
+    [
+      "16",
+      "17"
+    ],
+    [
+      "18"
+    ],
+    [
+      "19",
+      "20"
+    ],
+    [
+      "21",
+      "25"
+    ],
+    [
+      "22",
+      "26"
+    ],
+    [
+      "23"
+    ],
+    [
+      "24"
+    ],
+    [
+      "27"
+    ],
+    [
+      "28",
+      "29"
+    ],
+    [
+      "30"
+    ]
+  ],
+  "box29": {
+    "image": {
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": -5884.822265625,
+      "max": 25650.818359375,
+      "quantiles": [
+        -5884.822265625,
+        -1625.6873779296875,
+        -870.7219543457031,
+        2656.720336914076,
+        25650.818359375
+      ]
+    },
+    "sinogram": {
+      "shape": [
+        1000,
+        1,
+        900
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": -0.019344283267855644,
+      "max": 14.08337116241455,
+      "quantiles": [
+        -0.019344283267855644,
+        -0.005759594640694559,
+        2.8355824947357178,
+        13.990901947021484,
+        14.08337116241455
+      ]
+    },
+    "equals_wmetal29": true,
+    "max_abs_diff_wmetal29": 0.0
+  },
+  "submission01": {
+    "stats": {
+      "shape": [
+        512,
+        512
+      ],
+      "dtype": "float32",
+      "finite": true,
+      "min": -1000.0,
+      "max": 5000.0,
+      "quantiles": [
+        -1000.0,
+        -1000.0,
+        -998.562744140625,
+        895.7195812988285,
+        5000.0
+      ]
+    },
+    "equals_base": false,
+    "equals_wmetal": false
+  }
+}
