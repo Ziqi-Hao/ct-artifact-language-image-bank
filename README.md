@@ -1,5 +1,75 @@
 # ct-artifact-language-image-bank
 
-用于 CT 伪影识别、影像质量评价和中英文检索的研究资料库。保留原始文献位置、图件版本、面板和生成规则，区分文献图注、项目编写的候选描述和合成文本。
+**CT 伪影图文库**　2026-12-14 · 中英双语 · 研究与复核版
 
-本项目未提供经临床审核的图像金标准。不能从文献选图推断完整检查的质量或患者诊断。
+这个项目记录每幅图出自哪篇文献、对应哪个面板、能支持什么描述，以及哪些判断仍缺证据。适合做伪影词表、检索原型和人工复核。所有图文描述都还没有专业审核结论。
+
+[下载 Excel 台账](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT_QC_ledger.xlsx)　·　[下载公开资料包](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/archive/refs/heads/main.zip)　·　[查看 155 项书目](literature/expanded/全部文献.md)　·　[来源与署名](bank/ATTRIBUTION.md)
+
+下载整包并解压，双击 `bank/gallery.html` 即可在本地搜索图片。网页支持来源号、图号、样本号和中英文关键词。单独下载 Excel 也能看内嵌缩略图，查看 PDF 和原图需要保留相对路径。
+
+## 先看一个例子
+
+| V001 · 常规扫描 | V002 · 张口位 | V003 · 常规扫描加 O-MAR |
+|---|---|---|
+| <img src="bank/panels/R008-F04-A.png" width="212" alt="图 4A，常规扫描"/> | <img src="bank/panels/R008-F04-B.png" width="212" alt="图 4B，张口位"/> | <img src="bank/panels/R008-F04-C.png" width="212" alt="图 4C，常规扫描加 O-MAR"/> |
+| 活动舌几乎被遮挡 | 活动舌显示清楚 | 条纹范围缩小，仍有残留 |
+
+子图取自 Bae 等 2021 年 [PLOS ONE 论文](https://doi.org/10.1371/journal.pone.0248696)第 10 页的[图 4](bank/figures/R008-F04.jpg)，依原版面分成四块并保留字母。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。表中描述是项目编写的中文简述。
+
+沿着 [R008 来源卡](bank/records/R008.txt) → [原始 PDF](bank/papers/R008.pdf) → [整图](bank/figures/R008-F04.jpg) → [双语记录](bank/audit/pairs.jsonl) 可检查证据。旧试点 E02 询问左侧舌缘中段，论文图注只支持活动舌这一范围。旧句和新图保留关联，未作逐句配对。
+
+## 这次收录了什么
+
+| 单位 | 研究台账 | GitHub 公开版 |
+|---|---:|---:|
+| 书目 | 147 篇论文、5 本书、3 份报告或标准 | 全部 155 项 |
+| 本地已取得正文的论文 | 71 篇，含 2 篇仅有预印本 | 42 篇 PDF，另有 31 份配套 XML |
+| 整图编号 | 421 条，其中 382 幅有图，39 条只取得图注 | 421 条索引，255 幅有图 |
+| 单独保存的子图 | 12 张 | 12 张 |
+| 双语候选描述 | 140 条，覆盖 40 个来源、124 幅整图 | 140 条全保留，其中 96 条有仓库内图片 |
+| 旧版双语合成文本 | 1,377 条 | 全量，含父句、组合规则、底稿和行号 |
+| 试点对照 | 8 组共 24 条 | 全量，含证据不足说明 |
+
+同一篇文章可以同时有 PDF 和 XML。整图数量包含统计图、方法图和其他资料。一个图组可以有多条说明，不能把以上数字当作患者数、独立病例数或训练样本量。
+
+**完整性边界**　76 篇论文仍未取得本地正文。127 幅图片有本地文件但未放入公开仓库，其中包含许可限制、额外署名或未核准转载的材料。另有 39 条连本地也缺图。具体情况见 [逐来源范围](bank/audit/scope.jsonl) 和 [下载记录](bank/audit/downloads.json)。全文、目录、试读、作者稿、预印本各自标明。
+
+## 快速使用
+
+```bash
+git clone https://github.com/Ziqi-Hao/ct-artifact-language-image-bank.git
+cd ct-artifact-language-image-bank
+python pipeline/verify.py
+python pipeline/fetch_sources.py --offline --public --figures
+```
+
+以上检查使用 Python 3.10+ 标准库。每条图文记录含中英文、图号、面板、来源、显示条件、用途、边界、稿件位置和 SHA-256。以下代码读取有仓库文件的候选样本。
+
+```python
+import json
+from pathlib import Path
+
+bank = Path("bank")
+rows = [json.loads(s) for s in (bank / "audit/pairs.jsonl").read_text(encoding="utf-8").splitlines()]
+for r in rows:
+    if r["file"] and r["modality_scope"] == "CT 示例":
+        print(r["id"], bank / r["file"], r["where"], r["zh"], r["en"])
+```
+
+同一幅图的子图、不同重建和同源改写要放在同一侧切分。先按 `family` 分组，再核实跨文献重用和患者重复。算法热图、设备照片、定位像、模拟伪影、体模与患者图不要混用。所有候选的 `training_eligible` 均为 `false`。项目未提供经临床审核的图像金标准，不能由单张选图推断整套检查的可用性。
+
+## 目录与文档
+
+| 入口 | 内容 |
+|---|---|
+| [bank](bank) | 离线图库、Excel、论文、原图、子图、来源卡与审计表 |
+| [数据字典及复核流程](docs/DATA_GUIDE.md) | 样本边界、恢复命令、生产与变更记录 |
+| [图文样本](bank/audit/pairs.jsonl) · [图件登记](bank/audit/figures.jsonl) · [文档索引](bank/audit/documents.jsonl) | 可编程读取的逐条记录 |
+| [文本](data/v2) · [逐句溯源](provenance/lineage.jsonl) · [生成规则](src/build_v2.py) | 230 条 AI 逐条编写的底稿及 1,147 条程序组合文本 |
+| [文献库](literature/expanded) · [书籍清单](books/书籍下载清单.md) | 论文与图书的 DOI、章节、检索入口和阅读建议。书籍原件路径按本地包记录 |
+| [交接手册](docs/CT_artifact_handout.pdf) · [研究报告](docs/CT_artifact_research_report.pdf) | 早期研究资料，公开版已去除本机绝对路径 |
+| [研究审计](phase1_research_2026-12-08/DATA_AUDIT.md) · [固定植入物](phase2_fixed_implant_2026-12-08/RESULTS.md) · [模型比较](phase3_model_review_2026-12-08/RESULTS.md) · [消融实验](phase4_anchor_support_ablation_2026-12-09/RESULTS.md) | 早期独立实验的计划、结果、局限和复现说明 |
+| [pipeline](pipeline) · [work_ledger](work_ledger) | 当前发布、核验脚本及历史采集和台账工具 |
+
+本库对第三方材料保留原署名和许可。公开版收录符合本次 CC BY 4.0 筛选条件的文件。其余材料保留原始链接、版本与校验值。引文、图注和双语候选分别保存，不自动取得其他用途的许可。

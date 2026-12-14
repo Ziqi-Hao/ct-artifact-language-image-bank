@@ -49,7 +49,7 @@ def expand(initial,figs,add):
   current.append(dict(d,id=f'V{45+i:03d}',source=f['source'],file=f['archive_path'],scope='整图定位',family=f['source'],status='待专业复核',training_eligible=False,origin='AI 按论文图注及图面整理',source_loc=f['loc'],license=f['lic'],caption_file=f['caption_file'],figure_sha256=f['sha'],sha256=f['sha']))
  for k,t in enumerate(current,1):
   f=figs[t['figure']];assert f['sha']==t['figure_sha256'] and f['source']==t['source']
-  t['license']=f['lic'];t['archive_file']=t['file']
+  t['license']=f['lic'];t['archive_file']=t.get('archive_file',t['file'])
   # A human-facing panel pointer is required even when no crop is distributed.
   if not f.get('path'):t['file']=None
   t['draft_line']=('work_ledger/pairs.psv#L'+str(k) if k<=45 else 'pipeline/extra.psv#L'+str(k-45))

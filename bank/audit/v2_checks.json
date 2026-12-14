@@ -1,0 +1,15 @@
+{
+  "figures": 255,
+  "pair_rows": 140,
+  "candidate_figures": 124,
+  "trainable": 0,
+  "text_rows": 1377,
+  "formulas": 5643,
+  "internal_links": 3051,
+  "local_links": 1282,
+  "embedded_previews": 354,
+  "image_bytes_matched": 354,
+  "review_rows": 140,
+  "batch": "2026-12-14",
+  "clinical_review": false
+}

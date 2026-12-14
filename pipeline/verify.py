@@ -1,0 +1,101 @@
+"""Offline integrity and provenance tests. Uses only Python's standard library."""
+from pathlib import Path
+import json,hashlib,re,sys,zipfile,xml.etree.ElementTree as ET
+from collections import Counter
+from build import ROOT, BANK, rows, lines, extra, expand, sha, rd, js
+def verify(folder=BANK):
+ public=folder==BANK
+ src=folder/'audit'
+ figs=lines(src/'figures.jsonl');pairs=lines(src/'pairs.jsonl')
+ docs=lines(src/'documents.jsonl');scope=lines(src/'scope.jsonl')
+ pilots=lines(src/'pilot_links.jsonl')
+ F={r['id']:r for r in figs}
+ expected=255 if public else 382
+ assert len(F)==len(figs)==421 and len(scope)==155 and len(pairs)==140 and len(pilots)==24
+ assert all(not q['direct_image']and not q['training_eligible']for q in pilots)
+ assert len(set(x['sha']for x in figs if x.get('path')))==expected
+ assert {s['s']for s in scope}=={'R%03d'%i for i in range(1,156)}
+ assert sum(s['figs']for s in scope)==421 and sum(s['missing']for s in scope)==39
+ assert len(docs)==128 and sum(bool(q['public_file'])for q in docs)==73
+ for doc in docs:
+  f=doc['public_file'] if public else doc['archive_path']
+  if f:
+   assert sha(folder/f)==doc['sha256'],f
+   if f.endswith('.pdf'):assert (folder/f).read_bytes()[:5]==b'%PDF-'
+   if f.endswith('.xml'):assert ET.parse(folder/f).find('body') is not None
+ assert len({r['zh']for r in pairs})==len({r['en']for r in pairs})==140
+ assert len({r['figure']for r in pairs})==124
+ assert len({r['family']for r in pairs})==len({r['source']for r in pairs})
+ assert len([r for r in pairs if r['file']])==(96 if public else 140)
+ for r in figs:
+  if r.get('path'):
+   assert sha(folder/r['path'])==r['sha']
+   if public:assert r['lic']=='CC BY 4.0'
+  if r.get('published_source'):assert sha(folder/r['file'])==r['srcsha']
+  assert [q['id']for q in pairs if q['figure']==r['id']]==r['pairids']
+  if r['typ'] in ('CT 影像示例','体模与模拟'):assert r['pairids']
+ for i,q in enumerate(pairs,1):
+  f=F[q['figure']]
+  assert q['id']==f'V{i:03d}' and q['source']==q['family']==f['source']
+  assert q['figure_sha256']==f['sha'] and q['caption_hash']==f['caption_hash']
+  assert q['status']=='待专业复核' and not q['training_eligible']
+  assert re.search('[一-龥]',q['zh']) and not re.search('[一-龥]',q['en'])
+  fn,n=q['draft_line'].split('#L')
+  draft=rd((ROOT if public else folder)/fn).splitlines()[int(n)-1].split('|')
+  assert draft==[q[k]for k in ('figure','where','topic','target','condition','state','zh','en','purpose')],q['id']
+  if q.get('file'):assert sha(folder/q['file'])==q['sha256']
+  if i<=12:
+   assert q['where']=='ABCD'[(i-1)%4]and q['page']==10+(i-1)//4
+   assert q['file'].endswith('-'+q['where']+'.png')
+ if public:
+  assert expand(pairs[:45],F,extra())==pairs
+ assert all(q['figure']!='R008-F06' or ('张口' in q['condition'])==(q['where']in 'CD') for q in pairs)
+ txt=ROOT if public else folder
+ v=lines(txt/'data/v2/ct_qc_bilingual.jsonl');lin=lines(txt/'provenance/lineage.jsonl')
+ assert len(lin)==len(v)==len({d['id']for d in v})==1377
+ for j,(d,t)in enumerate(zip(v,lin),1):
+  assert t['row']==j and not t['verified_sentence_refs'] and d['synthetic'] and all(d[k]==t[k]for k in ('id','zh','en'))
+ for k in ('input_sha256','rebuilt_sha256'):
+  for path,h in js(txt/'provenance/audit.json')[k].items():assert sha(txt/path)==h,path
+ assert len(lines(src/'excerpts.jsonl'))==156 if public else True
+ checks=Counter()
+ with zipfile.ZipFile(folder/'CT_QC_ledger.xlsx')as z:
+  assert z.testzip()is None
+  names=[s.get('name')for s in ET.fromstring(z.read('xl/workbook.xml')).find('{*}sheets')]
+  assert len(names)==15
+  shared=[''.join(x.itertext())for x in ET.fromstring(z.read('xl/sharedStrings.xml'))]
+  def get(c):
+   t=c.findtext('{*}v')
+   return shared[int(t)]if c.get('t')=='s' else t
+  for j,name in enumerate(names,1):
+   tree=ET.fromstring(z.read(f'xl/worksheets/sheet{j}.xml'))
+   assert not tree.findall('.//{*}c[@t="e"]'),name
+   cells={c.get('r'):get(c)for c in tree.findall('.//{*}c')}
+   if j==1:assert [int(cells[x])for x in ['B6','D6','F6','H6','J6']]==[421,expected,39,140,0]
+   if j==2:
+    for n,row in enumerate(pairs,2):
+     assert cells[f'A{n}']==row['id']and cells[f'C{n}']==row['figure'] and cells[f'H{n}']==row['zh']and cells[f'I{n}']==row['en']
+   if j==3:
+    for n,row in enumerate(figs,2):assert cells[f'A{n}']==row['id']and cells[f'W{n}']==row.get('sha','—')
+   for c in tree.findall('.//{*}c'):
+    f=c.findtext('{*}f')
+    if not f:continue
+    assert '#REF!'not in f and get(c)!=None
+    checks['formulas']+=1
+    if f.startswith('HYPERLINK('):
+     u=f.split('"')[1]
+     if u.startswith('#'):assert u.split("'")[1] in names;checks['internal_links']+=1
+     elif not u.startswith(('https://','http://')):assert (folder/u).is_file(),u;checks['local_links']+=1
+  for i in [1,2,3]:
+   anchors=ET.fromstring(z.read(f'xl/drawings/drawing{i}.xml'))
+   wanted=[(8,1),(8,4),(8,7)] if i==1 else [(n,1)for n,r in enumerate(pairs if i==2 else figs,1)if r.get('file' if i==2 else 'path')]
+   actual=[(int(a.findtext('{*}from/{*}row')),int(a.findtext('{*}from/{*}col')))for a in anchors]
+   assert actual==wanted
+   checks['embedded_previews']+=len(actual)
+ result={'figures':expected,'pair_rows':len(pairs),'candidate_figures':124,'trainable':0,'text_rows':1377,**checks}
+ print(folder.name,result)
+ return result
+if __name__=='__main__':
+ if not __debug__:raise RuntimeError('Run without -O to enable all assertions')
+ verify()
+ if '--offline-pack'in sys.argv:verify(ROOT/'outputs/CT_QC_v2')
