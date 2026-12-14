@@ -80,6 +80,10 @@ def prep(public):
    im.thumbnail((315,244));buf=io.BytesIO();im.convert('RGB').save(buf,format='JPEG',quality=86)
    thumbs[path]=[im.width,im.height,'data:image/jpeg;base64,'+base64.b64encode(buf.getvalue()).decode()]
  save(target/'thumbs.json',dump(thumbs))
+ workbook_script(public)
+ print(name,len(thumbs))
+def workbook_script(public):
+ name='github' if public else 'offline'
  template=rd(WORK/'ledger.mjs').replace("const wb=Workbook.create(), main=wb.worksheets.add('生产总览');","const wb=Workbook.create(), addition=['看图入口','图文样本','逐图登记','试点核查','取图范围'].map(t=>wb.worksheets.add(t)), main=wb.worksheets.add('生产总览');addition.forEach(z=>z.showGridLines=false);")
  template=template.split("await fs.mkdir(new URL('previews/'")[0].replace("new URL('dataset.json'","new URL('figwork/"+name+"/dataset.json'")
  if public:
@@ -93,6 +97,12 @@ def prep(public):
  if public:
   p=p.replace("D','E','本地整图',\"=SUM('取图范围'!F2:F156)","D','E','仓库整图',\"=SUM('取图范围'!M2:M156)").replace('[421,382,39,140,0]','[421,255,39,140,0]').replace('缺图记录','未取到图').replace('本地原图','仓库图像').replace('每幅整图有独立编号和缩略图，可回查来源、图注、用途、版本和文件哈希。图号以原图号列为准。','255 幅随仓库提供。其余 127 幅仅存本地，39 条尚未取得图片。可按原图号核查。').replace('来源状态|登记图件|有图','采集状态|登记图件|原包有图').replace('文献图谱与双语语料台账','文献图谱与双语语料台账 · 仓库版').replace('整包解压后打开','克隆仓库后打开')
  p=p.replace("'A2:I4'","'A12:I14'")
- save(WORK/('publish_'+name+'.mjs'),template+'\n{\n'+p+'\n}')
- print(name,len(thumbs))
-if __name__=='__main__':prep('--offline'not in sys.argv)
+ template=template.replace("const wb=Workbook.create(), addition=","const wb=Workbook.create(), inventory=wb.worksheets.add('数据总览'), addition=")
+ p=p.replace("band('B21:J21','   整图、子图、描述分别计数。同一张图可有多条描述，附带的统计图、方法图和模拟图均有单独分类。',pale,muted);",
+             "band('B21:J21',jump('数据总览','A1','查看全库与 GitHub 的图文对、纯文本和未配文整图数量'),sage,blue,11,true,'center');")
+ p=p.replace('wb.recalculate();',f"await writeInventory(wb,inventory,{{preview:new URL('figwork/{name}/inventory.png',base)}});")
+ save(WORK/('publish_'+name+'.mjs'),"import {writeInventory} from './inventory.mjs';\n"+template+'\n{\n'+p+'\n}')
+if __name__=='__main__':
+ public='--offline'not in sys.argv
+ if '--workbook-only' in sys.argv:workbook_script(public)
+ else:prep(public)

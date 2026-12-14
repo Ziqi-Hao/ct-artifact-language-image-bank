@@ -3,6 +3,28 @@ from pathlib import Path
 import json,hashlib,re,sys,zipfile,xml.etree.ElementTree as ET
 from collections import Counter
 from build import ROOT, BANK, rows, lines, extra, expand, sha, rd, js
+
+def check_inventory(cells,figs,pairs,texts,pilots):
+ """Recompute both scopes by ID, independently of the workbook formulas."""
+ assert len({(r['zh'],r['en'])for r in texts+pilots})==len(texts)+len(pilots)
+ for col in ('D','E'):
+  images=[r for r in figs if r.get('archive_path') and (col=='D' or r['availability']=='仓库有图')]
+  assert len(images)==len({r['sha'] for r in images})
+  matched={r['id']for r in images if r['pairids']}
+  candidates=[p for p in pairs if p['figure']in matched]
+  free=Counter(r['modality_scope']for r in images if not r['pairids'])
+  types=['图表与统计','方法与示意','混合图与标注','文档与其他']
+  assert set(free)<=set(types)
+  ct=sum(p['modality_scope']=='CT 示例'for p in candidates)
+  expected={6:len(candidates),7:len(texts),8:sum(free.values()),12:len(images),13:len(matched),
+            20:len({p['source']for p in candidates}),21:len({p['sha256']for p in candidates}),
+            22:ct,23:len(candidates)-ct,26:sum(t['origin']=='authored' for t in texts),
+            27:sum(t['origin']=='composed' for t in texts),28:len(pilots),29:len(texts)+len(pilots)}
+  expected.update({i:free[k] for i,k in enumerate(types,14)})
+  for i,value in expected.items():
+   assert int(cells[f'{col}{i}'])==value,(col,i,value)
+   assert int(cells[f'F{i}'])==int(cells[f'D{i}'])-int(cells[f'E{i}']),i
+
 def verify(folder=BANK):
  public=folder==BANK
  src=folder/'audit'
@@ -62,7 +84,8 @@ def verify(folder=BANK):
  with zipfile.ZipFile(folder/'CT_QC_ledger.xlsx')as z:
   assert z.testzip()is None
   names=[s.get('name')for s in ET.fromstring(z.read('xl/workbook.xml')).find('{*}sheets')]
-  assert len(names)==15
+  # The archived offline workbook predates the inventory sheet.
+  assert (len(names)==16 and names[0]=='数据总览') or (not public and len(names)==15 and names[0]=='看图入口')
   shared=[''.join(x.itertext())for x in ET.fromstring(z.read('xl/sharedStrings.xml'))]
   def get(c):
    t=c.findtext('{*}v')
@@ -71,11 +94,12 @@ def verify(folder=BANK):
    tree=ET.fromstring(z.read(f'xl/worksheets/sheet{j}.xml'))
    assert not tree.findall('.//{*}c[@t="e"]'),name
    cells={c.get('r'):get(c)for c in tree.findall('.//{*}c')}
-   if j==1:assert [int(cells[x])for x in ['B6','D6','F6','H6','J6']]==[421,expected,39,140,0]
-   if j==2:
+   if name=='数据总览':check_inventory(cells,figs,pairs,v,pilots)
+   if name=='看图入口':assert [int(cells[x])for x in ['B6','D6','F6','H6','J6']]==[421,expected,39,140,0]
+   if name=='图文样本':
     for n,row in enumerate(pairs,2):
      assert cells[f'A{n}']==row['id']and cells[f'C{n}']==row['figure'] and cells[f'H{n}']==row['zh']and cells[f'I{n}']==row['en']
-   if j==3:
+   if name=='逐图登记':
     for n,row in enumerate(figs,2):assert cells[f'A{n}']==row['id']and cells[f'W{n}']==row.get('sha','—')
    for c in tree.findall('.//{*}c'):
     f=c.findtext('{*}f')
