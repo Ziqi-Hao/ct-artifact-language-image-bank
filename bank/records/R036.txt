@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R036  |  Quality of Extracranial Carotid Evaluation with 256-Section CT
+2013  American Journal of Neuroradiology
+Johnson, J.M. / Reed, M.S. / Burbank, H.N. / Filippi, C.G.
+10.3174/ajnr.a3433
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/
+获取状态  缺全文  可核对在线段落，全文文件未取到
+记录批次  2026-12-13
+项目用途  按静脉内浓对比剂、双肩高衰减路径和金属物三种线索整理难例，再单独记录是否遮挡动脉。
+实际关联  试点 E03
+原型主题关联 0 条，候选复核 235 条。均未确认为逐句引文。
+
+X036A · 在线正文 · 方法，伪影分类第 2 项
+“Streak” artifacts of venous origin
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/
+项目解读  静脉强化、肩部高衰减路径和金属物均需区分。
+限制  血管亮度本身不能回答此问题。
+短摘 SHA-256  99fb56073ebbd44e289a2bf9bfcd028d3bae85b14c89bccd596b18f95011b342

@@ -1,0 +1,48 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R073  |  Motion artifact correction in cardiac CT using cross-phase temporospatial information and synergistic attention gate and spatial transformer sub-networks
+2024  Physics in medicine and biology
+Gong, Hao / Ahmed, Zaki / Chang, Shaojie / Koons, Emily K / Thorne, Jamison E / Rajiah, Prabhakar / Foley, Thomas A / Fletcher, Joel G / McCollough, Cynthia H / Leng, Shuai
+10.1088/1361-6560/ad1b6a
+https://pubmed.ncbi.nlm.nih.gov/38181426/
+获取状态  XML 正文  作者稿 XML，附正文阅读版。
+记录批次  2026-12-13
+项目用途  给同一部位不同相位建立关联，保留参照相位缺失的情况。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X073A · PubMed 摘要 · Abstract · 第 1 段，字符 532–652；另见 XML 前言区
+To test generalizability, ATOM was deployed for locally adaptive motion-correction in both 140- and 75 ms patient images.
+https://pubmed.ncbi.nlm.nih.gov/38181426/
+项目解读  给同一部位不同相位建立关联，保留参照相位缺失的情况。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  6a53a98e6ee892d64cea4a90d8bdf17eae5d2687e01f912edfc6ace1abc75d44
+
+papers/R073.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10840999.319/PMC10840999.319.xml
+文件 SHA-256  2cd9a69e79c9b9bd63e119cf928695e2a06435374e2db18b7f94257e7ab96e1f
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R073
+
+R073-F01   Figure 1   未核图   待补图
+R073.xml #F1  作者稿存储目录未提供相应图像文件  
+
+R073-F02   Figure 2   未核图   待补图
+R073.xml #F2  作者稿存储目录未提供相应图像文件  
+
+R073-F03   Figure 3   未核图   待补图
+R073.xml #F3  作者稿存储目录未提供相应图像文件  
+
+R073-F04   Figure 4   未核图   待补图
+R073.xml #F4  作者稿存储目录未提供相应图像文件  
+
+R073-F05   Figure 5   未核图   待补图
+R073.xml #F5  作者稿存储目录未提供相应图像文件  
+
+R073-F06   Figure 6   未核图   待补图
+R073.xml #F6  作者稿存储目录未提供相应图像文件  
+
+R073-F07   Figure 7   未核图   待补图
+R073.xml #F7  作者稿存储目录未提供相应图像文件  
+
+R073-F08   Figure 8   未核图   待补图
+R073.xml #F8  作者稿存储目录未提供相应图像文件  

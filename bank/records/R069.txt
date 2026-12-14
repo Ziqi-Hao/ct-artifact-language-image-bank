@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R069  |  Temporal resolution and motion artifacts in single-source and dual-source cardiac CT
+2013  Medical physics
+Schöndube, Harald / Allmendinger, Thomas / Stierstorfer, Karl / Bruder, Herbert / Flohr, Thomas
+10.1118/1.4790695
+https://pubmed.ncbi.nlm.nih.gov/23464292/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  同一形态可来自不同采集条件，避免由单帧拖尾反推设备性能。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X069A · PubMed 摘要 · METHODS · 第 2 段，字符 740–904
+Finally, three different advanced iterative reconstruction methods that all use the same input data are compared with respect to the resulting motion artifact level.
+https://pubmed.ncbi.nlm.nih.gov/23464292/
+项目解读  同一形态可来自不同采集条件，避免由单帧拖尾反推设备性能。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  542ba19d0c0672e231e2342b9782c41515504c56568eee6ea2701b96ca0692de

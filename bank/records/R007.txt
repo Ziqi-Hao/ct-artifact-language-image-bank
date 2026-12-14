@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R007  |  Unintended Consequences: Review of New Artifacts Introduced by Iterative Reconstruction CT Metal Artifact Reduction in Spine Imaging
+2019  American Journal of Neuroradiology
+Wayer, D.R. / Kim, N.Y. / Otto, B.J. / Grayev, A.M. / Kuner, A.D.
+10.3174/ajnr.a6238
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/
+获取状态  缺全文  可核对在线段落，全文文件未取到
+记录批次  2026-12-13
+项目用途  同一钉周透亮带至少配三种文本。仅校正图出现、两套重建都出现、缺少配对图。第三种标证据不足。
+实际关联  试点 E01 · 原型主题
+原型主题关联 55 条，候选复核 0 条。均未确认为逐句引文。
+
+X007A · 在线正文 · 图 2A 图注，比较同一图的 B 图
+Sagittal CT image of posterior lumbar spinal fusion with the MAR technique applied shows lucency surrounding the L5 pedicle screw
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/
+项目解读  “新增”依赖校正前后配对，不能由校正图单独推出。
+限制  钉周暗带的来源不能自动解释为硬件状态。
+短摘 SHA-256  b6300d8a29df92a783696f35d820db1f1459af06207cd75f89a572464866be7b

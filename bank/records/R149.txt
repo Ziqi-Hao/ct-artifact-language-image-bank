@@ -1,0 +1,33 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R149  |  RadLex Normalization in Radiology Reports
+2020  AMIA ... Annual Symposium proceedings. AMIA Symposium
+Datta, Surabhi / Godfrey-Stovall, Jordan / Roberts, Kirk
+
+https://pubmed.ncbi.nlm.nih.gov/33936406/
+获取状态  PDF 预印本  arXiv 2009.05128，需与会议发表版对读。
+记录批次  2026-12-13
+项目用途  同义表述保留原文，另存规范概念和未匹配状态。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X149A · PubMed 摘要 · Abstract · 第 1 段，字符 1–133；另见 PDF 第 1 页
+Radiology reports have been widely used for extraction of various clinically significant information about patients' imaging studies.
+https://pubmed.ncbi.nlm.nih.gov/33936406/
+项目解读  同义表述保留原文，另存规范概念和未匹配状态。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  c9b93ef6ba22f39875f9e09b877be9b6a241d99c95db21abda98332386d31e94
+
+papers/R149.pdf
+https://arxiv.org/pdf/2009.05128
+文件 SHA-256  17a250965570820440bd5872e548097ac612d9d2cbf5df1b0f65fa53d62de332
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R149
+
+R149-F01   Figure 1   文档与其他   figures/R149-F01.png
+PDF 第 1 页 · Figure 1    
+
+R149-F02   Figure 2   方法与示意   figures/R149-F02.png
+PDF 第 4 页 · Figure 2    
+
+R149-F03   Figure 3   方法与示意   figures/R149-F03.png
+PDF 第 6 页 · Figure 3    

@@ -1,0 +1,73 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R032  |  Generalist foundation models from a multimodal dataset for 3D computed tomography
+2026  Nature Biomedical Engineering
+Hamamci, Ibrahim Ethem / Er, Sezgin / Wang, Chenyu / Almas, Furkan / Simsek, Ayse Gulnihan / Esirgun, Sevval Nil / Dogan, Irem / Durugol, Omer Faruk / Hou, Benjamin / Shit, Suprosanna / Dai, Weicheng / Xu, Murong / Reynaud, Hadrien / Dasdelen, Muhammed Furkan / Wittmann, Bastian / Amiranashvili, Tamaz / Simsar, Enis / Simsar, Mehmet / Erdemir, Emine Bensu / Alanbay, Abdullah / Sekuboyina, Anjany / Lafci, Berkan / Kaplan, Ahmet / Lu, Zhiyong / Polacin, Malgorzata / Kainz, Bernhard / Bluethgen, Christian / Batmanghelich, Kayhan / Ozdemir, Mehmet Kemal / Menze, Bjoern
+10.1038/s41551-025-01599-y
+https://www.nature.com/articles/s41551-025-01599-y
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  借鉴一份报告与一个 CT 体积配对的粒度。不能把整份胸部报告逐句复制为每张切片的阳性证据。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X032A · PubMed 摘要 · Abstract · 第 1 段，字符 130–232；另见 XML 前言区
+We introduce CT-RATE, a public dataset that pairs 3D medical images with corresponding textual reports.
+https://pubmed.ncbi.nlm.nih.gov/41680439/
+项目解读  借鉴一份报告与一个 CT 体积配对的粒度。不能把整份胸部报告逐句复制为每张切片的阳性证据。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  c897354b3b200d2d06deb8181adbfaac63611c936ee4f1594a43489ad5bfaab0
+
+papers/R032.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.pdf
+文件 SHA-256  9cf8114cca016c0622f734ca3555164024210b40955d1f4dae35ee51ac03ef60
+
+papers/R032.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.xml
+文件 SHA-256  cf50e8089eae0a10dfec841af791d14347e5519ce68b3b248b744d744568f6b4
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R032
+
+R032-F01   Fig. 1   混合图与标注   figures/R032-F01.webp
+PDF 第 3 页 · Fig. 1 / R032.xml #Fig1    
+
+R032-F02   Fig. 2   图表与统计   figures/R032-F02.webp
+PDF 第 4 页 · Fig. 2 / R032.xml #Fig2    
+
+R032-F03   Fig. 3   混合图与标注   figures/R032-F03.webp
+PDF 第 6 页 · Fig. 3 / R032.xml #Fig3    
+
+R032-F04   Fig. 4   图表与统计   figures/R032-F04.webp
+PDF 第 7 页 · Fig. 4 / R032.xml #Fig4    
+
+R032-F05   Fig. 5   混合图与标注   figures/R032-F05.webp
+PDF 第 9 页 · Fig. 5 / R032.xml #Fig5    
+
+R032-F06   Fig. 6   图表与统计   figures/R032-F06.webp
+PDF 第 10 页 · Fig. 6 / R032.xml #Fig6    
+
+R032-F07   Extended Data Fig. 1   混合图与标注   figures/R032-F07.webp
+PDF 第 20 页 · Extended Data Fig. 1 / R032.xml #Fig7    
+
+R032-F08   Extended Data Fig. 2   混合图与标注   figures/R032-F08.webp
+PDF 第 20 页 · Extended Data Fig. 2 / R032.xml #Fig8    
+
+R032-F09   Extended Data Fig. 3   图表与统计   figures/R032-F09.webp
+PDF 第 22 页 · Extended Data Fig. 3 / R032.xml #Fig9    
+
+R032-F10   Extended Data Fig. 4   图表与统计   figures/R032-F10.webp
+PDF 第 22 页 · Extended Data Fig. 4 / R032.xml #Fig10    
+
+R032-F11   Extended Data Fig. 5   图表与统计   figures/R032-F11.webp
+PDF 第 22 页 · Extended Data Fig. 5 / R032.xml #Fig11    
+
+R032-F12   Extended Data Fig. 6   图表与统计   figures/R032-F12.webp
+PDF 第 27 页 · Extended Data Fig. 6 / R032.xml #Fig12    
+
+R032-F13   Extended Data Fig. 7   图表与统计   figures/R032-F13.webp
+PDF 第 28 页 · Extended Data Fig. 7 / R032.xml #Fig13    
+
+R032-F14   Extended Data Fig. 8   混合图与标注   figures/R032-F14.webp
+PDF 第 29 页 · Extended Data Fig. 8 / R032.xml #Fig14    
+
+R032-F15   Extended Data Fig. 9   混合图与标注   figures/R032-F15.webp
+PDF 第 30 页 · Extended Data Fig. 9 / R032.xml #Fig15    

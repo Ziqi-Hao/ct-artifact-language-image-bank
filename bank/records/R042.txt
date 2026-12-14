@@ -1,0 +1,42 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R042  |  Vision-Language Models Do Not Understand Negation
+2025  2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
+Alhamoud, Kumail / Alshammari, Shaden / Tian, Yonglong / Li, Guohao / Torr, Philip H.S. / Kim, Yoon / Ghassemi, Marzyeh
+10.1109/cvpr52734.2025.02757
+https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  只改一个否定作用域，测试检索排名是否正确变化。医学部分含胸片，迁移到 CT 是拟议实验。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X042A · PDF 摘要 · PDF 第 1 页，Abstract
+Many practical vision-language applications require models that understand negation
+https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf
+项目解读  只改一个否定作用域，测试检索排名是否正确变化。医学部分含胸片，迁移到 CT 是拟议实验。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  e8266ef1930c57739891630ac49d8b11d98d2d5fbdaaecb2c81b56ebe35bce03
+
+papers/R042.pdf
+https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf
+文件 SHA-256  53e789ba291015d0e157c80baa80fc8489eb1a92b3fe57f06559584545016696
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R042
+
+R042-F01   Figure 1   方法与示意   figures/R042-F01.png
+PDF 第 1 页 · Figure 1    
+
+R042-F02   Figure 2   方法与示意   figures/R042-F02.png
+PDF 第 3 页 · Figure 2    
+
+R042-F03   Figure 3   图表与统计   figures/R042-F03.png
+PDF 第 4 页 · Figure 3    
+
+R042-F04   Figure 4   图表与统计   figures/R042-F04.png
+PDF 第 5 页 · Figure 4    
+
+R042-F05   Figure 5   图表与统计   figures/R042-F05.png
+PDF 第 6 页 · Figure 5    
+
+R042-F06   Figure 6   图表与统计   figures/R042-F06.png
+PDF 第 6 页 · Figure 6    

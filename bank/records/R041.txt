@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R041  |  Assessment of VIE image quality using helical CT angiography: in vitro phantom study
+2004  Computerized Medical Imaging and Graphics
+Sun, Zhonghua / Winder, John R. / Kelly, Barry E. / Ellis, Peter K. / Kennedy, Peter T. / Hirst, David G.
+10.1016/j.compmedimag.2003.09.001
+https://pubmed.ncbi.nlm.nih.gov/15127744/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  把重建表面起伏与开口、支架形态能否辨认分开。体模结果不直接作为患者可用性阈值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 50 条。均未确认为逐句引文。
+
+X041A · PubMed 摘要 · Abstract · 第 1 段，字符 607–724
+The methodology may be used to optimise the CT system performance for helical CT angiography in aortic stent grafting.
+https://pubmed.ncbi.nlm.nih.gov/15127744/
+项目解读  把重建表面起伏与开口、支架形态能否辨认分开。体模结果不直接作为患者可用性阈值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  7dee433902257eec8e87372bf4fc15181170b022b540577487f04b264458aa0f

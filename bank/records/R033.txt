@@ -1,0 +1,49 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R033  |  Development of a large-scale grounded vision language dataset for chest CT analysis
+2025  Scientific Data
+Zhang, Xiaoman / Wu, Chaoyi / Zhao, Ziheng / Lei, Jiayu / Tian, Weiwei / Zhang, Ya / Xie, Weidi / Wang, Yanfeng
+10.1038/s41597-025-05922-9
+https://www.nature.com/articles/s41597-025-05922-9
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  将“条纹在哪”和“遮挡了什么”分开编码。区域级文字不自动提供精确的伪影边界。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X033A · PubMed 摘要 · Abstract · 第 1 段，字符 680–839；另见 XML 前言区
+665K multigranularity grounded reports, where each sentence of the report is linked to the corresponding anatomical region of CT volume with a segmentation mask
+https://pubmed.ncbi.nlm.nih.gov/41073455/
+项目解读  将“条纹在哪”和“遮挡了什么”分开编码。区域级文字不自动提供精确的伪影边界。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  9d83e92137e556d76a3aa364ee7180f12a616f28c5c6ea1f3323f27382acb057
+
+papers/R033.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.pdf
+文件 SHA-256  6ec2e6645d5738feb325a5bdc215f2dc39a80165800edf16c7fdc0ec55eb34f3
+
+papers/R033.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.xml
+文件 SHA-256  4f35cabcf6956c4f0088e5601f68750f1d3aab0741cba94c82c6d07ca9f0f7c5
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R033
+
+R033-F01   Fig. 1   方法与示意   figures/R033-F01.jpg
+PDF 第 2 页 · Fig. 1 / R033.xml #Fig1    
+
+R033-F02   Fig. 2   混合图与标注   figures/R033-F02.jpg
+PDF 第 3 页 · Fig. 2 / R033.xml #Fig2    
+
+R033-F03   Fig. 3   方法与示意   figures/R033-F03.jpg
+PDF 第 5 页 · Fig. 3 / R033.xml #Fig3    
+
+R033-F04   Fig. 4   混合图与标注   figures/R033-F04.jpg
+PDF 第 6 页 · Fig. 4 / R033.xml #Fig4    
+
+R033-F05   Fig. 5   图表与统计   figures/R033-F05.jpg
+PDF 第 7 页 · Fig. 5 / R033.xml #Fig5    
+
+R033-F06   Fig. 6   图表与统计   figures/R033-F06.jpg
+PDF 第 8 页 · Fig. 6 / R033.xml #Fig6    
+
+R033-F07   Fig. 7   混合图与标注   figures/R033-F07.jpg
+PDF 第 11 页 · Fig. 7 / R033.xml #Fig7    

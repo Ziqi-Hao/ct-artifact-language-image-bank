@@ -1,0 +1,39 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R119  |  Automated Web-based Software for CT Quality Control Testing of Low-contrast Detectability using Model Observers
+2024  Proceedings of SPIE--the International Society for Optical Engineering
+Zhou, Zhongxing / Wellinghoff, Jarod / Fan, Mingdong / Hsieh, Scott / Holmes, David / McCollough, Cynthia H / Yu, Lifeng
+10.1117/12.3008777
+https://pubmed.ncbi.nlm.nih.gov/38606000/
+获取状态  XML 正文  作者稿 XML，附正文阅读版。
+记录批次  2026-12-13
+项目用途  保留观察者类型，软件检测分与人工可接受度分开。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X119A · PubMed 摘要 · Abstract · 第 1 段，字符 782–961；另见 XML 前言区
+Its application was demonstrated by comparing the low-contrast detectability on a clinical photon-counting-detector (PCD)-CT with a traditional energy-integrating-detector (EID)-CT
+https://pubmed.ncbi.nlm.nih.gov/38606000/
+项目解读  保留观察者类型，软件检测分与人工可接受度分开。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  7b91117c091b2e9ca99a1efc275fc6dd91bba4141614ea88230a1600af7d8238
+
+papers/R119.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11008424.319/PMC11008424.319.xml
+文件 SHA-256  0f0d1464eddf1af4dd4acec47473cb435b579a0161662602bcfa30ec37114c1a
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R119
+
+R119-F01   Figure 1.   未核图   待补图
+R119.xml #F1  作者稿存储目录未提供相应图像文件  
+
+R119-F02   Figure 2.   未核图   待补图
+R119.xml #F2  作者稿存储目录未提供相应图像文件  
+
+R119-F03   Figure 3.   未核图   待补图
+R119.xml #F3  作者稿存储目录未提供相应图像文件  
+
+R119-F04   Figure 4.   未核图   待补图
+R119.xml #F4  作者稿存储目录未提供相应图像文件  
+
+R119-F05   Figure 5.   未核图   待补图
+R119.xml #F5  作者稿存储目录未提供相应图像文件  

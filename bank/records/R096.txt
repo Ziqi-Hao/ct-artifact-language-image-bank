@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R096  |  CT truncation artifact removal using water-equivalent thicknesses derived from truncated projection data
+2007  Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference
+Maltz, Jonathan S / Bose, Supratik / Shukla, Himanshu P / Bani-Hashemi, Ali R
+10.1109/IEMBS.2007.4352937
+https://pubmed.ncbi.nlm.nih.gov/18002603/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  测量信息与肉眼可见亮缘分别编码。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X096A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–101
+Large patient anatomies and limited imaging field-of-view (FOV) lead to truncation of CT projections.
+https://pubmed.ncbi.nlm.nih.gov/18002603/
+项目解读  测量信息与肉眼可见亮缘分别编码。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  75d06800c443016cd57d35690c4abc4393e3ce9d536b4b73cc135333af37680b

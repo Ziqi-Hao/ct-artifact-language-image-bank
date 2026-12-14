@@ -1,0 +1,36 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R035  |  RaTEScore: A Metric for Radiology Report Generation
+2024  Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing
+Zhao, Weike / Wu, Chaoyi / Zhang, Xiaoman / Zhang, Ya / Wang, Yanfeng / Xie, Weidi
+10.18653/v1/2024.emnlp-main.836
+https://aclanthology.org/2024.emnlp-main.836/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  为“未见条纹”和“条纹未影响目标”设置不同答案。报告评价还应单独核对部位、严重度和可用性槽位。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X035A · PDF 摘要 · PDF 第 1 页，Abstract
+a novel, entity-aware metric, termed as Radiological Report (Text) Evaluation (RaTEScore)
+https://aclanthology.org/2024.emnlp-main.836.pdf
+项目解读  为“未见条纹”和“条纹未影响目标”设置不同答案。报告评价还应单独核对部位、严重度和可用性槽位。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  bab0743441f74f61a35cd77141a2ab188234c79a3a9558711ac745da1bd1972c
+
+papers/R035.pdf
+https://aclanthology.org/2024.emnlp-main.836.pdf
+文件 SHA-256  476e4625a0a3a2583a778b7314ec4fb1f9fb8e30d0da96af03179b4961920bdc
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R035
+
+R035-F01   Figure 1   方法与示意   figures/R035-F01.png
+PDF 第 1 页 · Figure 1    
+
+R035-F02   Figure 2   方法与示意   figures/R035-F02.png
+PDF 第 3 页 · Figure 2    
+
+R035-F03   Figure 3   图表与统计   figures/R035-F03.png
+PDF 第 7 页 · Figure 3    
+
+R035-F04   Figure 4   方法与示意   figures/R035-F04.png
+PDF 第 14 页 · Figure 4    

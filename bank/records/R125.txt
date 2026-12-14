@@ -1,0 +1,33 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R125  |  A New Algorithm for Automatically Calculating Noise, Spatial Resolution, and Contrast Image Quality Metrics: Proof-of-Concept and Agreement With Subjective Scores in Phantom and Clinical Abdominal CT
+2023  Investigative radiology
+Jeukens, Cécile R L P N / Brauer, Maikel T H / Mihl, Casper / Laupman, Emmeline / Nijssen, Estelle C / Wildberger, Joachim E / Martens, Bibi / van Pul, Carola
+10.1097/RLI.0000000000000954
+https://pubmed.ncbi.nlm.nih.gov/36719964/
+获取状态  PDF 正文  TU/e 机构库 PDF。
+记录批次  2026-12-13
+项目用途  可作为三维草案的对照文献。原研究涉及门静脉期，不能据此认定全身统一量表。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 462 条。均未确认为逐句引文。
+
+X125A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 1–94；另见 PDF 第 2 页
+An algorithm was developed to calculate noise, spatial resolution, and contrast IQ parameters.
+https://pubmed.ncbi.nlm.nih.gov/36719964/
+项目解读  可作为三维草案的对照文献。原研究涉及门静脉期，不能据此认定全身统一量表。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  24544b9a1b7fc310942b709b13a6870831932c5c403f3fb7cbc7bd6bf07c0cc9
+
+papers/R125.pdf
+https://pure.tue.nl/ws/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf
+文件 SHA-256  c3e82b4d531b9ce68998620e775faf10c82b2d0993c30361ebf3b726a0a89783
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R125
+
+R125-F01   FIGURE 1   方法与示意   figures/R125-F01.png
+PDF 第 3 页 · FIGURE 1    
+
+R125-F02   FIGURE 2   图表与统计   figures/R125-F02.png
+PDF 第 6 页 · FIGURE 2    
+
+R125-F03   FIGURE 3   图表与统计   figures/R125-F03.png
+PDF 第 6 页 · FIGURE 3    

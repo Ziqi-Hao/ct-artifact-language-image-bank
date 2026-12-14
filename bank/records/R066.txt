@@ -1,0 +1,49 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R066  |  Neural Network Performance Evaluation of Simulated and Genuine Head-and-Neck Computed Tomography Images to Reduce Metal Artifacts
+2022  Journal of medical signals and sensors
+Khaleghi, Goli / Hosntalab, Mohammad / Sadeghi, Mahdi / Reiazi, Reza / Mahdavi, Seied Rabi
+10.4103/jmss.jmss_159_21
+https://pubmed.ncbi.nlm.nih.gov/36726421/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  给合成来源和真实采集来源单独标记，独立评价域差异。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X066A · PubMed 摘要 · RESULTS · 第 3 段，字符 111–248；另见 XML 前言区
+whereas more than 84% improvement was achieved for images with two dental implants after metal artifact reduction (MAR) in patient images.
+https://pubmed.ncbi.nlm.nih.gov/36726421/
+项目解读  给合成来源和真实采集来源单独标记，独立评价域差异。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  4783744c0aeb33a5ffa397bd9c4f7bf89869d8cdb1e91457a85ebc155e8709c0
+
+papers/R066.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.pdf
+文件 SHA-256  506d039998a88df8b9a87e52d32ebbd7ee7aabf980fc19d5c3137d979b668650
+
+papers/R066.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.xml
+文件 SHA-256  c12d437c296e8c716d452160f3334c5c699713a74aac9c272d7ba607ca8a2eb7
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R066
+
+R066-F01   Figure 1   体模与模拟   figures/R066-F01.jpg
+PDF 第 2 页 · Figure 1 / R066.xml #F1    
+
+R066-F02   Figure 2   方法与示意   figures/R066-F02.jpg
+PDF 第 3 页 · Figure 2 / R066.xml #F2    
+
+R066-F03   Figure 3   体模与模拟   figures/R066-F03.jpg
+PDF 第 4 页 · Figure 3 / R066.xml #F3    
+
+R066-F04   Figure 4   CT 影像示例   figures/R066-F04.jpg
+PDF 第 5 页 · Figure 4 / R066.xml #F4    
+
+R066-F05   Figure 5   方法与示意   figures/R066-F05.jpg
+PDF 第 5 页 · Figure 5 / R066.xml #F5    
+
+R066-F06   Figure 6   体模与模拟   figures/R066-F06.jpg
+PDF 第 6 页 · Figure 6 / R066.xml #F6    
+
+R066-F07   Figure 7   CT 影像示例   figures/R066-F07.jpg
+PDF 第 7 页 · Figure 7 / R066.xml #F7    

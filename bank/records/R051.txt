@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R051  |  X射线计算机体层摄影装置质量控制检测规范
+2019  WS 519—2019
+中华人民共和国国家卫生健康委员会
+
+https://www.nhc.gov.cn/wjw/pcrb/201902/ca5eb37bd96c4909a24e4d978b2c082d/files/1739781009650_81445.pdf
+获取状态  全本 PDF  机构发布版。
+记录批次  2026-12-13
+项目用途  核对水模 CT 值、噪声、均匀性及高对比分辨力的定义。仅用作设备检测参考，不给患者图像套用该标准的限值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 35 条。均未确认为逐句引文。
+
+X051A · 报告正文 · PDF 第 4 页，印刷页 1，范围
+本标准不适用于锥形束CT
+https://www.nhc.gov.cn/wjw/pcrb/201902/ca5eb37bd96c4909a24e4d978b2c082d/files/1739781009650_81445.pdf
+项目解读  核对水模 CT 值、噪声、均匀性及高对比分辨力的定义。仅用作设备检测参考，不给患者图像套用该标准的限值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  bb0bc9c3f4bffffcd91b7bbc88a9af5940edccfb5bed3088370be975125315f3
+
+books/51_WS519.pdf
+https://www.nhc.gov.cn/wjw/pcrb/201902/ca5eb37bd96c4909a24e4d978b2c082d/files/1739781009650_81445.pdf
+文件 SHA-256  272ef9caeb37f5e93816a3b7adfd25c2ee0f028c179ee09ea772eee84df9d6cf

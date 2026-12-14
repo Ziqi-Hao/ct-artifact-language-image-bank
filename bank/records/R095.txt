@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R095  |  Deep learning-based extended field of view computed tomography image reconstruction: influence of network design on image estimation outside the scan field of view
+2022  Biomedical physics & engineering express
+Khural, Bhupinder Singh / Baer-Beck, Matthias / Fournié, Eric / Stierstorfer, Karl / Huang, Yixing / Maier, Andreas
+10.1088/2057-1976/ac47fc
+https://pubmed.ncbi.nlm.nih.gov/34983885/
+获取状态  缺全文  请求受限，未取到可核验全文
+记录批次  2026-12-13
+项目用途  对生成补全的区域设置来源标记，不把补全内容当实测。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X095A · PubMed 摘要 · Abstract · 第 1 段，字符 162–270
+The reconstruction of a truncated scan produces severe truncation artifacts both inside and outside the SFOV.
+https://pubmed.ncbi.nlm.nih.gov/34983885/
+项目解读  对生成补全的区域设置来源标记，不把补全内容当实测。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  71db2c9b17035f54191b13d50824de8dc05a34e7e35c5fa8234938f9ed496bba

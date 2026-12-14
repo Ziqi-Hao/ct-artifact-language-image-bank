@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R054  |  Practical Tips and Tricks for Salvaging ECG-gated Cardiac CT from Motion Artifacts
+2025  Radiographics : a review publication of the Radiological Society of North America, Inc
+Jokerst, Clinton E / Rajiah, Prabhakar Shantha
+10.1148/rg.240247
+https://pubmed.ncbi.nlm.nih.gov/41264508/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  把原始时相、重新选择时相及可评价段落写在独立字段中。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X054A · PubMed 摘要 · Abstract · 第 1 段，字符 1–108
+Despite technical advances and careful preparation, motion artifacts are commonly encountered in cardiac CT.
+https://pubmed.ncbi.nlm.nih.gov/41264508/
+项目解读  把原始时相、重新选择时相及可评价段落写在独立字段中。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d02de639a1324ea42289ec69d6f7c0762bc082669806045e94da4ed0f2c6549e

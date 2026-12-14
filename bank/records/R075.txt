@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R075  |  Myocardial signal density levels and beam-hardening artifact attenuation using dual-energy computed tomography
+2015  Clinical imaging
+Rodriguez-Granillo, Gaston A / Carrascosa, Patricia / Cipriano, Silvina / de Zan, Macarena / Deviggiano, Alejandro / Capunay, Carlos / Cury, Ricardo C
+10.1016/j.clinimag.2015.04.007
+https://pubmed.ncbi.nlm.nih.gov/25935519/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  在增强背景下标清能量与心肌位置，避免混入平扫。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X075A · PubMed 摘要 · Abstract · 第 1 段，字符 1–120
+The assessment of myocardial perfusion using single-energy (SE) imaging is influenced by beam-hardening artifacts (BHA).
+https://pubmed.ncbi.nlm.nih.gov/25935519/
+项目解读  在增强背景下标清能量与心肌位置，避免混入平扫。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  afea24f043190b141ab728102cc80e1ff84b2e7043e65ed7842a3b93951234e9

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R014  |  Reducing windmill artifacts in clinical spiral CT using a deep learning‐based projection raw data upsampling: Method and robustness evaluation
+2024  Medical Physics
+Magonov, Jan / Maier, Joscha / Erath, Julien / Sunnegårdh, Johan / Fournié, Eric / Stierstorfer, Karl / Kachelrieß, Marc
+10.1002/mp.16938
+https://pubmed.ncbi.nlm.nih.gov/38227833/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  给跨层旋转的叶片和固定方向的星芒各写一条对照。校正论文提供机制背景，不提供项目严重度阈值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 105 条。均未确认为逐句引文。
+
+X014A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 126–250
+Not satisfying the Nyquist sampling condition along the z-axis results in aliasing effects, also known as windmill artifacts.
+https://pubmed.ncbi.nlm.nih.gov/38227833/
+项目解读  给跨层旋转的叶片和固定方向的星芒各写一条对照。校正论文提供机制背景，不提供项目严重度阈值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b01eeb8ed2f3946b61b783501cc0f093455991037fc71878d8954709a420c80d

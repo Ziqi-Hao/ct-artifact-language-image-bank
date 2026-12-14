@@ -1,0 +1,30 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R145  |  ConText: an algorithm for determining negation, experiencer, and temporal status from clinical reports
+2009  Journal of biomedical informatics
+Harkema, Henk / Dowling, John N / Thornblade, Tyler / Chapman, Wendy W
+10.1016/j.jbi.2009.05.002
+https://pubmed.ncbi.nlm.nih.gov/19435614/
+获取状态  XML 正文  作者稿 XML，附正文阅读版。
+记录批次  2026-12-13
+项目用途  分别记录当前、既往、可能和否定，避免把旧检查限制写入本次。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X145A · PubMed 摘要 · Abstract · 第 1 段，字符 900–996；另见 XML 前言区
+Conditions experienced by someone other than the patient are very rarely found in our report set.
+https://pubmed.ncbi.nlm.nih.gov/19435614/
+项目解读  分别记录当前、既往、可能和否定，避免把旧检查限制写入本次。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  e89411e1e8ec2ffdda21b66a0f3b0144f8129606d097c773b4afeddd8fe62957
+
+papers/R145.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC2757457.1/PMC2757457.1.xml
+文件 SHA-256  bf8635f33e1bad4a9b16acf0c5c1fb4a60f22e74d9acd33a27caaa5416a80c28
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R145
+
+R145-F01   Figure 1   未核图   待补图
+R145.xml #F1  作者稿存储目录未提供相应图像文件  
+
+R145-F02   Figure 2   未核图   待补图
+R145.xml #F2  作者稿存储目录未提供相应图像文件  

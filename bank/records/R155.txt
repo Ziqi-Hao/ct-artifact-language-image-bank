@@ -1,0 +1,36 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R155  |  Improving Factual Completeness and Consistency of Image-to-Text Radiology Report Generation
+2021  Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies
+Miura, Yasuhide / Zhang, Yuhao / Tsai, Emily / Langlotz, Curtis / Jurafsky, Dan
+10.18653/v1/2021.naacl-main.416
+https://aclanthology.org/2021.naacl-main.416/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  按原子事实核对，分别统计漏掉的限制和新增的无依据判断。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X155A · PDF 摘要 · PDF 第 1 页，Abstract
+to encourage the generation of factually complete and consistent radiology reports
+https://aclanthology.org/2021.naacl-main.416.pdf
+项目解读  按原子事实核对，分别统计漏掉的限制和新增的无依据判断。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  0e875f7901f8722371152ba27a07c4e543154f3b806ace845934ee06650007a3
+
+papers/R155.pdf
+https://aclanthology.org/2021.naacl-main.416.pdf
+文件 SHA-256  97a52e45d0670773580c044dbc22306cd20733a46e5f9d5112fa4ea382949f44
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R155
+
+R155-F01   Figure 1   文档与其他   figures/R155-F01.png
+PDF 第 1 页 · Figure 1    
+
+R155-F02   Figure 2   方法与示意   figures/R155-F02.png
+PDF 第 3 页 · Figure 2    
+
+R155-F03   Figure 3   文档与其他   figures/R155-F03.png
+PDF 第 9 页 · Figure 3    
+
+R155-F04   Figure 4   文档与其他   figures/R155-F04.png
+PDF 第 9 页 · Figure 4    

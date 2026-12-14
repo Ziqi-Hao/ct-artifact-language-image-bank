@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R084  |  Detector shifting and deep learning based ring artifact correction method for low-dose CT
+2023  Medical physics
+Liu, Yuedong / Wei, Cunfeng / Xu, Qiong
+10.1002/mp.16225
+https://pubmed.ncbi.nlm.nih.gov/36647338/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  把随机颗粒和固定环线分开描述，再构造共现例。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 200 条。均未确认为逐句引文。
+
+X084A · PubMed 摘要 · PURPOSE · 第 2 段，字符 126–258
+And the feature recognition ability of the network for ring artifacts decreases due to the effect of noise in the low-dose CT images.
+https://pubmed.ncbi.nlm.nih.gov/36647338/
+项目解读  把随机颗粒和固定环线分开描述，再构造共现例。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  a504fb8ea71d70418b05d251b4a813757637244da560930ec5ea4dd8b72fcc65

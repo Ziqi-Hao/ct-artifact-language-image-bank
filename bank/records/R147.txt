@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R147  |  Evaluating progress in automatic chest X-ray radiology report generation
+2023  Patterns (New York, N.Y.)
+Yu, Feiyang / Endo, Mark / Krishnan, Rayan / Pan, Ian / Tsai, Andy / Reis, Eduardo Pontes / Fonseca, Eduardo Kaiser Ururahy Nunes / Lee, Henrique Min Ho / Abad, Zahra Shakeri Hossein / Ng, Andrew Y / Langlotz, Curtis P / Venugopal, Vasantha Kumar / Rajpurkar, Pranav
+10.1016/j.patter.2023.100802
+https://pubmed.ncbi.nlm.nih.gov/37720336/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  借鉴事实性错误检查；迁移到 CT 时需另行验证。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X147A · PubMed 摘要 · Abstract · 第 1 段，字符 756–883；另见 XML 前言区
+This study establishes RadGraph F1 and RadCliQ as meaningful metrics for guiding future research in radiology report generation.
+https://pubmed.ncbi.nlm.nih.gov/37720336/
+项目解读  借鉴事实性错误检查；迁移到 CT 时需另行验证。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  32e7d62c4280411ba80493e2afcfbcc2d0a32fcbaf1e3c3046ec1fd1fcfc0b0d
+
+papers/R147.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.pdf
+文件 SHA-256  9854f7d4da0c1bbc08bafce2bb95f1381d4e2823731d75a167e275e765e63142
+
+papers/R147.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.xml
+文件 SHA-256  9ae22c641256857397187bdf0150b741de7896c0afc4269c46d81e26b4ba3d21
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R147
+
+R147-F01   未编号 · 图文摘要   方法与示意   figures/R147-F01.jpg
+R147.xml #undfig1    
+
+R147-F02   Figure 1   方法与示意   figures/R147-F02.jpg
+PDF 第 3 页 · Figure 1 / R147.xml #fig1    
+
+R147-F03   Figure 2   方法与示意   figures/R147-F03.jpg
+PDF 第 4 页 · Figure 2 / R147.xml #fig2    
+
+R147-F04   Figure 3   图表与统计   figures/R147-F04.jpg
+PDF 第 5 页 · Figure 3 / R147.xml #fig3    
+
+R147-F05   Figure 4   图表与统计   figures/R147-F05.jpg
+PDF 第 6 页 · Figure 4 / R147.xml #fig4    

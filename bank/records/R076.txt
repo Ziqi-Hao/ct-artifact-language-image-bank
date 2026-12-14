@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R076  |  Optimization based beam-hardening correction in CT under data integral invariant constraint
+2018  Physics in medicine and biology
+Tang, Shaojie / Huang, Kuidong / Cheng, Yunyong / Mou, Xuanqin / Tang, Xiangyang
+10.1088/1361-6560/aaca14
+https://pubmed.ncbi.nlm.nih.gov/29863486/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  区分可见暗带和需要投影数据才能验证的机制。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 95 条。均未确认为逐句引文。
+
+X076A · PubMed 摘要 · Abstract · 第 1 段，字符 373–499
+a beam-hardening correction (BHC) method is used to suppress the artifacts induced by bone or other objects of high attenuation
+https://pubmed.ncbi.nlm.nih.gov/29863486/
+项目解读  区分可见暗带和需要投影数据才能验证的机制。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  78e2fe3030dfdeb772eb8828fe9228e4fb8fce86ae633a4c85062e1450a877b1

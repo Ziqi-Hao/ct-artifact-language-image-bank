@@ -1,0 +1,39 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R098  |  Benefit of iodine density images to reduce out-of-field image artifacts at rapid kVp switching dual-energy CT
+2017  Abdominal radiology (New York)
+Dotson, Brandan / Lambert, Jack W / Wang, Zhen J / Sun, Yuxin / Ohliger, Michael A / Winklhofer, Sebastian / Yeh, Benjamin M
+10.1007/s00261-016-0978-2
+https://pubmed.ncbi.nlm.nih.gov/27847997/
+获取状态  XML 正文  作者稿 XML，附正文阅读版。
+记录批次  2026-12-13
+项目用途  标记双能与碘图条件，不能自动迁移至常规灰阶。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X098A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–152；另见 XML 前言区
+To evaluate the reduction of out-of-field artifacts caused by body parts outside the field of view (FOV) at rapid kVp switching dual-energy CT (rsDECT).
+https://pubmed.ncbi.nlm.nih.gov/27847997/
+项目解读  标记双能与碘图条件，不能自动迁移至常规灰阶。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  23d9ec376e124db31febe8dd6103f15d8195ef1b14fcdb34a00e12a117fde6fc
+
+papers/R098.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5357182.1/PMC5357182.1.xml
+文件 SHA-256  295a30c5ee3f826a52d9403e3f1db6389e1400149114b66d5a5f73412e2c8f5d
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R098
+
+R098-F01   Figure 1   未核图   待补图
+R098.xml #F1  作者稿存储目录未提供相应图像文件  
+
+R098-F02   Figure 2   未核图   待补图
+R098.xml #F2  作者稿存储目录未提供相应图像文件  
+
+R098-F03   Figure 3   未核图   待补图
+R098.xml #F3  作者稿存储目录未提供相应图像文件  
+
+R098-F04   Figure 4   未核图   待补图
+R098.xml #F4  作者稿存储目录未提供相应图像文件  
+
+R098-F05   Figure 5   未核图   待补图
+R098.xml #F5  作者稿存储目录未提供相应图像文件  

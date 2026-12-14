@@ -1,0 +1,55 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R097  |  Evaluation of novel AI-based extended field-of-view CT reconstructions
+2021  Medical physics
+Fonseca, Gabriel Paiva / Baer-Beck, Matthias / Fournie, Eric / Hofmann, Christian / Rinaldi, Ilaria / Ollers, Michel C / van Elmpt, Wouter J C / Verhaegen, Frank
+10.1002/mp.14937
+https://pubmed.ncbi.nlm.nih.gov/33978240/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  原始采集范围以外的结构单列，保留可用证据的差异。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X097A · PubMed 摘要 · PURPOSE · 第 1 段，字符 229–334；另见 XML 前言区
+However, the accuracy of the image reconstruction in eFoV is not well known since truncated data are used.
+https://pubmed.ncbi.nlm.nih.gov/33978240/
+项目解读  原始采集范围以外的结构单列，保留可用证据的差异。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b3dabce74a4258534573ca950bbee7725c6aa0cfbacac1903852e00a1982a45a
+
+papers/R097.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.pdf
+文件 SHA-256  5e0c72d5433a62b2f342b2476e3c5d0d7098d2c20099f2dcbdd27acfa1beef16
+
+papers/R097.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.xml
+文件 SHA-256  0975389789ca3cec8da7327f8f5578e5f6e192276ab3bddb8d8ef99ed0d75e31
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R097
+
+R097-F01   Fig. 1   方法与示意   figures/R097-F01.jpg
+PDF 第 3 页 · Fig. 1 / R097.xml #mp14937-fig-0001    
+
+R097-F02   Fig. 2   方法与示意   figures/R097-F02.jpg
+PDF 第 4 页 · Fig. 2 / R097.xml #mp14937-fig-0002    
+
+R097-F03   Fig. 3   混合图与标注   figures/R097-F03.jpg
+PDF 第 5 页 · Fig. 3 / R097.xml #mp14937-fig-0003    
+
+R097-F04   Fig. 4   体模与模拟   figures/R097-F04.jpg
+PDF 第 6 页 · Fig. 4 / R097.xml #mp14937-fig-0004    
+
+R097-F05   Fig. 5   体模与模拟   figures/R097-F05.jpg
+PDF 第 7 页 · Fig. 5 / R097.xml #mp14937-fig-0005    
+
+R097-F06   Fig. 6   图表与统计   figures/R097-F06.jpg
+PDF 第 8 页 · Fig. 6 / R097.xml #mp14937-fig-0006    
+
+R097-F07   Fig. 7   图表与统计   figures/R097-F07.jpg
+PDF 第 10 页 · Fig. 7 / R097.xml #mp14937-fig-0007    
+
+R097-F08   Fig. 8   CT 影像示例   figures/R097-F08.jpg
+PDF 第 11 页 · Fig. 8 / R097.xml #mp14937-fig-0008    V042
+
+R097-F09   Fig. 9   CT 影像示例   figures/R097-F09.jpg
+PDF 第 11 页 · Fig. 9 / R097.xml #mp14937-fig-0009    

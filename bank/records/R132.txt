@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R132  |  CT image quality evaluation in the age of deep learning: trade-off between functionality and fidelity
+2023  European radiology
+Yang, Kai / Cao, Jinjin / Pisuchpen, Nisanard / Kambadakone, Avinash / Gupta, Rajiv / Marschall, Theodore / Li, Xinhua / Liu, Bob
+10.1007/s00330-022-09233-0
+https://pubmed.ncbi.nlm.nih.gov/36350391/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  区分看起来平滑、真实结构保留和目标可见性。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X132A · PubMed 摘要 · RESULTS · 第 3 段，字符 1–89
+Image noise had a strong (R2 > 0.99) power law relationship with dose for all algorithms.
+https://pubmed.ncbi.nlm.nih.gov/36350391/
+项目解读  区分看起来平滑、真实结构保留和目标可见性。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  ed9e5a0efd7c305d500fb44773e68ccc6da5b1993981ed75523b7c0488d533aa

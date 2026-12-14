@@ -1,0 +1,49 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R062  |  Visual grading evaluation of commercially available metal artefact reduction techniques in hip prosthesis computed tomography
+2016  The British journal of radiology
+Andersson, Karin M / Norrman, Eva / Geijer, Håkan / Krauss, Wolfgang / Cao, Yang / Jendeberg, Johan / Geijer, Mats / Lidén, Mats / Thunberg, Per
+10.1259/bjr.20150993
+https://pubmed.ncbi.nlm.nih.gov/27123700/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  查读者评分对象与尺度方向，避免把评价金属附近骨缘的结果套到盆腔。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X062A · PubMed 摘要 · OBJECTIVE · 第 1 段，字符 1–101；另见 XML 前言区
+To evaluate metal artefact reduction (MAR) techniques from four CT vendors in hip prosthesis imaging.
+https://pubmed.ncbi.nlm.nih.gov/27123700/
+项目解读  查读者评分对象与尺度方向，避免把评价金属附近骨缘的结果套到盆腔。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  53754d7dc161d2db22df4e842fe85d14da3800a6059ce1368261bd1a1d038c71
+
+papers/R062.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.pdf
+文件 SHA-256  5dfc326086f6b0134ef41590d87015973c7cdae874f58b8f5b3b491f7862d4f1
+
+papers/R062.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.xml
+文件 SHA-256  0b111e797b3c95a756c832daee7b142d7f0629f078fbeb80bf3c977ea213ff58
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R062
+
+R062-F01   Figure 1.   体模与模拟   figures/R062-F01.jpg
+PDF 第 4 页 · Figure 1. / R062.xml #f1    
+
+R062-F02   Figure 2.   体模与模拟   figures/R062-F02.jpg
+PDF 第 5 页 · Figure 2. / R062.xml #f2    
+
+R062-F03   Figure 3.   体模与模拟   figures/R062-F03.jpg
+PDF 第 6 页 · Figure 3. / R062.xml #f3    
+
+R062-F04   Figure 4.   体模与模拟   figures/R062-F04.jpg
+PDF 第 6 页 · Figure 4. / R062.xml #f4    
+
+R062-F05   Figure 5.   体模与模拟   figures/R062-F05.jpg
+PDF 第 7 页 · Figure 5. / R062.xml #f5    
+
+R062-F06   Figure 6.   图表与统计   figures/R062-F06.jpg
+PDF 第 8 页 · Figure 6. / R062.xml #f6    
+
+R062-F07   Figure 7.   图表与统计   figures/R062-F07.jpg
+PDF 第 10 页 · Figure 7. / R062.xml #f7    

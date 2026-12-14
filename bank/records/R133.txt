@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R133  |  A deep learning-based automatic image quality assessment method for respiratory phase on computed tomography chest images
+2024  Quantitative imaging in medicine and surgery
+Su, Jialin / Li, Meifang / Lin, Yongping / Xiong, Liu / Yuan, Caixing / Zhou, Zhimin / Yan, Kunlong
+10.21037/qims-23-1273
+https://pubmed.ncbi.nlm.nih.gov/38545050/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  吸气不足与呼吸运动可独立存在，另设状态，避免把两者当同义词。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X133A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 87–173；另见 XML 前言区
+Image quality assessment (IQA) for CT images plays an important role in CT examination.
+https://pubmed.ncbi.nlm.nih.gov/38545050/
+项目解读  吸气不足与呼吸运动可独立存在，另设状态，避免把两者当同义词。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  38a065184d8e31857100a95a336c05efe8c2c2bb612d3ceea4c58023a636f094
+
+papers/R133.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.pdf
+文件 SHA-256  9916adc4142951a52b9963bd48631c9a1dafd9910a46ab969c7f1129eaf762c7
+
+papers/R133.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.xml
+文件 SHA-256  f668eda29967dd6940bd84572de45e413fdf602503ceb16ef26a533e018788e3
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R133
+
+R133-F01   Figure 1   方法与示意   figures/R133-F01.jpg
+PDF 第 4 页 · Figure 1 / R133.xml #f1    
+
+R133-F02   Figure 2   混合图与标注   figures/R133-F02.jpg
+PDF 第 7 页 · Figure 2 / R133.xml #f2    
+
+R133-F03   Figure 3   混合图与标注   figures/R133-F03.jpg
+PDF 第 8 页 · Figure 3 / R133.xml #f3    
+
+R133-F04   Figure 4   混合图与标注   figures/R133-F04.jpg
+PDF 第 10 页 · Figure 4 / R133.xml #f4    
+
+R133-F05   Figure 5   图表与统计   figures/R133-F05.jpg
+PDF 第 11 页 · Figure 5 / R133.xml #f5    
+
+R133-F06   Figure 6   混合图与标注   figures/R133-F06.jpg
+PDF 第 11 页 · Figure 6 / R133.xml #f6    

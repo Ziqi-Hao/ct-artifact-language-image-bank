@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R130  |  Deep learning-driven multi-view multi-task image quality assessment method for chest CT image
+2023  Biomedical engineering online
+Su, Jialin / Li, Meifang / Lin, Yongping / Xiong, Liu / Yuan, Caixing / Zhou, Zhimin / Yan, Kunlong
+10.1186/s12938-023-01183-y
+https://pubmed.ncbi.nlm.nih.gov/38057850/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把吸气程度、摆位和伪影分开；保留轴位、冠状位、矢状位各自证据。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X130A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 79–233；另见 XML 前言区
+Pre-diagnostic image quality assessment is essential but labor-intensive and may have human limitations (fatigue, perceptual biases, and cognitive biases).
+https://pubmed.ncbi.nlm.nih.gov/38057850/
+项目解读  把吸气程度、摆位和伪影分开；保留轴位、冠状位、矢状位各自证据。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  cdc4b862c7329885857d03be51dbca424bf04b3e106ae8e5e01392917ff5c6e9
+
+papers/R130.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.pdf
+文件 SHA-256  4a0dad240bfd58dd5d776df22b76bfd21b3b3fe4dc392b7ae2ea4d152e700b8a
+
+papers/R130.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.xml
+文件 SHA-256  47d5537b351d601d45c4082755fa9076ea465cde6f8e7b80b5b5550de09d64f9
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R130
+
+R130-F01   Fig. 1   CT 影像示例   figures/R130-F01.jpg
+PDF 第 3 页 · Fig. 1 / R130.xml #Fig1    
+
+R130-F02   Fig. 2   CT 影像示例   figures/R130-F02.jpg
+PDF 第 3 页 · Fig. 2 / R130.xml #Fig2    
+
+R130-F03   Fig. 3   图表与统计   figures/R130-F03.jpg
+PDF 第 8 页 · Fig. 3 / R130.xml #Fig3    
+
+R130-F04   Fig. 4   图表与统计   figures/R130-F04.jpg
+PDF 第 10 页 · Fig. 4 / R130.xml #Fig4    
+
+R130-F05   Fig. 5   图表与统计   figures/R130-F05.jpg
+R130.xml #Fig5    
+
+R130-F06   Fig. 6   混合图与标注   figures/R130-F06.jpg
+PDF 第 15 页 · Fig. 6 / R130.xml #Fig6    
+
+R130-F07   Fig. 7   混合图与标注   figures/R130-F07.jpg
+PDF 第 18 页 · Fig. 7 / R130.xml #Fig7    
+
+R130-F08   Fig. 8   混合图与标注   figures/R130-F08.jpg
+PDF 第 20 页 · Fig. 8 / R130.xml #Fig8    

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R104  |  Combination of Iterative Metal Artifact Reduction and Virtual Monoenergetic Reconstruction Using Split-Filter Dual-Energy CT in Patients With Dental Artifact on Head and Neck CT
+2022  AJR. American journal of roentgenology
+Schmidt, Alexander Marcel Alfred / Grunz, Jan-Peter / Petritsch, Bernhard / Gruschwitz, Philipp / Knarr, Jonas / Huflage, Henner / Bley, Thorsten Alexander / Kosmala, Aleksander
+10.2214/AJR.21.26772
+https://pubmed.ncbi.nlm.nih.gov/34755521/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  同时记录两项处理操作，术语中不要混同。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X104A · PubMed 摘要 · Abstract · 第 1 段，字符 74–247
+Both postprocessing-based iterative metal artifact reduction (IMAR) and virtual monoenergetic imaging (VMI) reconstruction in dual-energy CT (DECT) can reduce metal artifact.
+https://pubmed.ncbi.nlm.nih.gov/34755521/
+项目解读  同时记录两项处理操作，术语中不要混同。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  dabdf513ef8498a49e3952433590cf51934b7dbc3cae5d9ca1da22d3742e942f

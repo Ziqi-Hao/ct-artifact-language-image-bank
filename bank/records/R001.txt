@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R001  |  Artifacts in CT: Recognition and Avoidance
+2004  RadioGraphics
+Barrett, Julia F. / Keat, Nicholas
+10.1148/rg.246045065
+https://pubmed.ncbi.nlm.nih.gov/15537976/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  阶梯描述轮廓断续，斑马纹描述重建区域内部的明暗起伏。对照编写两类样本，保留重建平面。
+实际关联  原型主题
+原型主题关联 855 条，候选复核 0 条。均未确认为逐句引文。
+
+X001A · PubMed 摘要 · Abstract · 第 1 段，字符 616–709
+Helical and multisection technique artifacts are produced by the image reconstruction process.
+https://pubmed.ncbi.nlm.nih.gov/15537976/
+项目解读  阶梯描述轮廓断续，斑马纹描述重建区域内部的明暗起伏。对照编写两类样本，保留重建平面。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  10bae50bdc757cec268878b1ef8b3e5abb58bb8832bd91e05ff30d1a927ddcf6

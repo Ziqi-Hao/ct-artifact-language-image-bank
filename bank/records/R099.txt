@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R099  |  Partial volume effect on kidney stones and lung nodules in CT imaging
+2025  PloS one
+Christe, Andreas / Roth, Beat / Fuster, Daniel Guido / Shakarchi, Karim / Drakopoulos, Dionysios / Primetis, Elias / Delimpasis, Georgios / Huber, Adrian Thomas / Obmann, Verena Carola / Peters, Alan Arthur / Ebner, Lukas / Cereghetti, Grazia Maria
+10.1371/journal.pone.0334597
+https://pubmed.ncbi.nlm.nih.gov/41100496/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  小目标表观变化必须保留层厚、目标尺寸及相邻组织。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 45 条。均未确认为逐句引文。
+
+X099A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 1–83；另见 XML 前言区
+We developed an algorithm for calculating the volume of a sphere wrapped by voxels.
+https://pubmed.ncbi.nlm.nih.gov/41100496/
+项目解读  小目标表观变化必须保留层厚、目标尺寸及相邻组织。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  455e19c128df7f34155163d8e0004129aa78a64236ffe9e67138dfa2e596c738
+
+papers/R099.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.pdf
+文件 SHA-256  f1ca16240182f276e73e3f5079cb13aa1ba1120f87cb0d64d04a96bbf334b925
+
+papers/R099.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.xml
+文件 SHA-256  808bba0f281684359e4729475f24dc26d0158859d15009479e54ed88b7fcc4a5
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R099
+
+R099-F01   Fig 1   方法与示意   figures/R099-F01.jpg
+PDF 第 4 页 · Fig 1 / R099.xml #pone.0334597.g001    
+
+R099-F02   Fig 2   方法与示意   figures/R099-F02.jpg
+PDF 第 5 页 · Fig 2 / R099.xml #pone.0334597.g002    
+
+R099-F03   Fig 3   方法与示意   figures/R099-F03.jpg
+PDF 第 7 页 · Fig 3 / R099.xml #pone.0334597.g003    
+
+R099-F04   Fig 4   图表与统计   figures/R099-F04.jpg
+PDF 第 9 页 · Fig 4 / R099.xml #pone.0334597.g004    
+
+R099-F05   Fig 5   图表与统计   figures/R099-F05.jpg
+PDF 第 12 页 · Fig 5 / R099.xml #pone.0334597.g005    
+
+R099-F06   Fig 6   图表与统计   figures/R099-F06.jpg
+PDF 第 13 页 · Fig 6 / R099.xml #pone.0334597.g006    
+
+R099-F07   Fig 7   图表与统计   figures/R099-F07.jpg
+PDF 第 14 页 · Fig 7 / R099.xml #pone.0334597.g007    
+
+R099-F08   Fig 8   图表与统计   figures/R099-F08.jpg
+PDF 第 16 页 · Fig 8 / R099.xml #pone.0334597.g008    

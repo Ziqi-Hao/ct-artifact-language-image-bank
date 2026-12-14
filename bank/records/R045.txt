@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R045  |  影像诊断质控要求与管理规范
+2022  科学出版社
+许乙凯 / 乔文俊
+9787030726643
+https://www.ecsponline.com/goods.php?id=217488
+获取状态  试读本  仅用于核对可见页。
+记录批次  2026-12-13
+项目用途  先核对常见伪影，再按检查部位整理目标结构。适合作为中文标注表的设计参考，未照录书内评分表。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X045A · 试读目录 · PDF 第 3 页，目录第五节
+CT 常见伪影及处理方法
+https://www.ecsponline.com/book_2019/2022/yz/9787030726643-001001-curved-sam.pdf
+项目解读  先核对常见伪影，再按检查部位整理目标结构。适合作为中文标注表的设计参考，未照录书内评分表。
+限制  仅用于找章节或核对术语，不能引用未取得的正文。
+短摘 SHA-256  713f5bf62ec802df1789aca5e643b585e3d0e07abce73ab2c0d8137dbcf4d223
+
+books/45_QC_preview.pdf
+https://www.ecsponline.com/book_2019/2022/yz/9787030726643-001001-curved-sam.pdf
+文件 SHA-256  276aee2bf889fe6d52a32223b3b21bb78cd41f9c65e6b26657b7d27a2e3c9058

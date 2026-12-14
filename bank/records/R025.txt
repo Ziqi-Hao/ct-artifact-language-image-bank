@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R025  |  Improving the Safety of Computed Tomography Through Automated Quality Measurement
+2024  Investigative Radiology
+Smith-Bindman, Rebecca / Wang, Yifei / Stewart, Carly / Luong, Jason / Chu, Philip W. / Kohli, Marc / Westphalen, Antonio C. / Siegel, Eliot / Ray, Monika / Szczykutowicz, Timothy P. / Bindman, Andrew B. / Romano, Patrick S.
+10.1097/rli.0000000000001062
+https://pubmed.ncbi.nlm.nih.gov/38265058/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  研究排除了明显运动或伪影等干扰。可借鉴按检查类别研究噪声，不能据此给混合伪影设统一阈值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 397 条。均未确认为逐句引文。
+
+X025A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 158–318
+which balances automated assessments of radiation dose with image quality to incentivize dose reduction without compromising the diagnostic utility of the tests.
+https://pubmed.ncbi.nlm.nih.gov/38265058/
+项目解读  研究排除了明显运动或伪影等干扰。可借鉴按检查类别研究噪声，不能据此给混合伪影设统一阈值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  168cee7939150b3f1f2d126b77397717581d7b18399c6f8e7dcd2b35a9d901b6

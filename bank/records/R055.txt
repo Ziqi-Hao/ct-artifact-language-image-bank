@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R055  |  Spiral CT of the abdomen: artifacts and potential pitfalls
+1993  AJR. American journal of roentgenology
+Herts, B R / Einstein, D M / Paushter, D M
+10.2214/ajr.161.6.8249723
+https://pubmed.ncbi.nlm.nih.gov/8249723/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  区分肝膈交界运动、采样和重建来源，保留设备年代。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X055A · PubMed 摘要 · Abstract · 第 1 段，字符 861–1014
+This essay illustrates potential pitfalls in the interpretation of spiral CT scans associated with scanning too soon after injection of contrast material.
+https://pubmed.ncbi.nlm.nih.gov/8249723/
+项目解读  区分肝膈交界运动、采样和重建来源，保留设备年代。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  2d23350044359e10bbac884b7c91c7e0336c4368cf13a6f578f033e65885117e

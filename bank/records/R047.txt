@@ -1,0 +1,34 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R047  |  Diagnostic Radiology Physics: A Handbook for Teachers and Students
+2014  IAEA
+International Atomic Energy Agency
+
+https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf
+获取状态  全本 PDF  机构发布版。
+记录批次  2026-12-13
+项目用途  用来校对 CT 物理和伪影术语。页码为书内印刷页码，读图时区分原始物理量与显示效果。
+实际关联  试点 E06、E07
+原型主题关联 0 条，候选复核 35 条。均未确认为逐句引文。
+
+X047A · 教材正文 · PDF 第 316 页，印刷页 289，11.6.4
+small high density object appear as a larger lower density object
+https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf
+项目解读  比较厚层与薄层下同一目标的表观大小和密度。
+限制  要求匹配位置与显示条件，只记录表现。
+短摘 SHA-256  edb173df2f4e2b69b90cb84eb236fe632d99a5011ae52769d604c5ab56461eea
+
+X047B · 教材正文 · PDF 第 316 页，印刷页 289，图 11.25 下方正文
+typical streaks in the axial image
+https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf
+项目解读  髋部植入物周围可出现轴位条纹。
+限制  假体存在不是条纹阳性，反例不排除其他质量问题。
+短摘 SHA-256  b5f133c1aef6d16a6ac3da3502dc688426907247a9770d70974d716f68adf8dc
+
+books/47_IAEA_Full.pdf
+https://www-pub.iaea.org/mtcd/publications/pdf/pub1564webnew-74666420.pdf
+文件 SHA-256  648a78e360da383461820067b0b59777165a2c12459579172e7d2dc1edc43e1a
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R047
+
+R047-F01   Fig. 11.25   CT 影像示例   figures/R047-F01.png
+PDF 第 316 页 · Fig. 11.25    V026,V027

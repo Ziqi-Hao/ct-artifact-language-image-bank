@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R053  |  CT perfusion in acute stroke: know the mimics, potential pitfalls, artifacts, and technical errors
+2014  Emergency radiology
+Mangla, Rajiv / Ekhom, Sven / Jahromi, Babak S / Almast, Jeevak / Mangla, Manisha / Westesson, Per-Lennart
+10.1007/s10140-013-1125-9
+https://pubmed.ncbi.nlm.nih.gov/23771605/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  把时序与后处理问题列为扩展项，别把灌注图异常照搬到普通轴位。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X053A · PubMed 摘要 · Abstract · 第 1 段，字符 397–514
+There are many pitfalls and artifacts in acquiring the data, calculation of maps and choosing arterial input function.
+https://pubmed.ncbi.nlm.nih.gov/23771605/
+项目解读  把时序与后处理问题列为扩展项，别把灌注图异常照搬到普通轴位。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  64bc9f8b9e2ef95f1f827408e76606f199a01c0d5154440620cc36afa2d04b9a

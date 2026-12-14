@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R009  |  A robust index for metal artifact quantification in computed tomography
+2024  Journal of Applied Clinical Medical Physics
+Cammin, Jochen
+10.1002/acm2.14453
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11302826/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  为条纹保留背景对照与测量区域来源。文本中的“明显”无法还原为论文的量化指数。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 120 条。均未确认为逐句引文。
+
+X009A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 1–163；另见 XML 前言区
+Objective assessment of metal artifact strength and the effectiveness of metal artifact reduction algorithms in computed tomography requires a quantitative metric.
+https://pubmed.ncbi.nlm.nih.gov/38923797/
+项目解读  为条纹保留背景对照与测量区域来源。文本中的“明显”无法还原为论文的量化指数。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  ddd41d10764cc275b46c6ef66de2ae4ef25a74c341e9ec25211ef5826aaf6bed
+
+papers/R009.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.pdf
+文件 SHA-256  5faa56f20dfe6db43cb0c9e1c8890e1a8fb24dc29ccea96307eb7840f5a1945d
+
+papers/R009.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.xml
+文件 SHA-256  526fc831204f53117641773b7e572eb8f9611e41887fee552b51000b03511bb1
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R009
+
+R009-F01   FIGURE 1   体模与模拟   figures/R009-F01.jpg
+PDF 第 2 页 · FIGURE 1 / R009.xml #acm214453-fig-0001    
+
+R009-F02   FIGURE 2   体模与模拟   figures/R009-F02.jpg
+PDF 第 4 页 · FIGURE 2 / R009.xml #acm214453-fig-0002    
+
+R009-F03   FIGURE 3   CT 影像示例   figures/R009-F03.jpg
+PDF 第 4 页 · FIGURE 3 / R009.xml #acm214453-fig-0003    V013,V014,V015
+
+R009-F04   FIGURE 4   图表与统计   figures/R009-F04.jpg
+PDF 第 5 页 · FIGURE 4 / R009.xml #acm214453-fig-0004    
+
+R009-F05   FIGURE 5   图表与统计   figures/R009-F05.jpg
+PDF 第 6 页 · FIGURE 5 / R009.xml #acm214453-fig-0005    
+
+R009-F06   FIGURE 6   图表与统计   figures/R009-F06.jpg
+PDF 第 7 页 · FIGURE 6 / R009.xml #acm214453-fig-0006    

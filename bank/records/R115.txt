@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R115  |  CT Reconstruction Algorithm and Low Contrast Detectability of Phantom Study: A Systematic Review and Meta-Analysis
+2023  Current medical imaging
+Adibah Yusof, Nur Aimi / Abdul Karim, Muhammad Khalis / Asikin, Nursyazalina Mohd / Paiman, Suriati / Awang Kechik, Mohd Mustafa / Abdul Rahman, Mohd Amiruddin / Noor, Noramaliza Mohd
+10.2174/1573405618666220816160544
+https://pubmed.ncbi.nlm.nih.gov/35975862/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  先核对体模、任务和重建算法，避免直接移植临床阈值。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X115A · PubMed 摘要 · RESULTS · 第 3 段，字符 258–423
+Furthermore, adaptive iterative dose reduction (AIDR 3D) improved image quality and the visibility of smaller less dense objects compared to filtered back-projection.
+https://pubmed.ncbi.nlm.nih.gov/35975862/
+项目解读  先核对体模、任务和重建算法，避免直接移植临床阈值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  99eb47bfd1f077b56c37e29e2832c2f2b0b60f72fe5bb80db21a5b148f0dd153

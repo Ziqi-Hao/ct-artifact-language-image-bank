@@ -1,0 +1,61 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R101  |  Optimal slice thickness for object detection with longitudinal partial volume effects in computed tomography
+2017  Journal of applied clinical medical physics
+Monnin, Pascal / Sfameni, Nicolas / Gianoli, Achille / Ding, Sandrine
+10.1002/acm2.12005
+https://pubmed.ncbi.nlm.nih.gov/28291920/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  以相同目标在薄厚层上的可辨性建立对照，分开描述噪声和边界。 PubMed 标有勘误，请先核对更正。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 45 条。均未确认为逐句引文。
+
+X101A · PubMed 摘要 · Abstract · 第 1 段，字符 1079–1183；另见 XML 前言区
+The detectability score of human observers was used to rank the perceptual image quality against the CNR.
+https://pubmed.ncbi.nlm.nih.gov/28291920/
+项目解读  以相同目标在薄厚层上的可辨性建立对照，分开描述噪声和边界。 PubMed 标有勘误，请先核对更正。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  fd9f1d04a6c7cf6d6e7633a3ba8ef770924ac44b9a0da081a6a317c8050accba
+
+papers/R101.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.pdf
+文件 SHA-256  3002b800b3eaf6dd840834f633f9b36ba6f8d2aff325faabe97c1b8f67976ecf
+
+papers/R101.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.xml
+文件 SHA-256  73de32bc829e60177ad21ab36bf407e0ff058749fb0b8fffcb780660095e9cc6
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R101
+
+R101-F01   Figure 1   方法与示意   figures/R101-F01.jpg
+PDF 第 3 页 · Figure 1 / R101.xml #acm212005-fig-0001    
+
+R101-F02   Figure 2   图表与统计   figures/R101-F02.jpg
+PDF 第 3 页 · Figure 2 / R101.xml #acm212005-fig-0002    
+
+R101-F03   Figure 3   体模与模拟   figures/R101-F03.jpg
+PDF 第 4 页 · Figure 3 / R101.xml #acm212005-fig-0003    
+
+R101-F04   Figure 4   图表与统计   figures/R101-F04.jpg
+PDF 第 5 页 · Figure 4 / R101.xml #acm212005-fig-0004    
+
+R101-F05   Figure 5   图表与统计   figures/R101-F05.jpg
+PDF 第 5 页 · Figure 5 / R101.xml #acm212005-fig-0005    
+
+R101-F06   Figure 6   图表与统计   figures/R101-F06.jpg
+PDF 第 5 页 · Figure 6 / R101.xml #acm212005-fig-0006    
+
+R101-F07   Figure 7   图表与统计   figures/R101-F07.jpg
+PDF 第 6 页 · Figure 7 / R101.xml #acm212005-fig-0007    
+
+R101-F08   Figure 8   图表与统计   figures/R101-F08.jpg
+PDF 第 6 页 · Figure 8 / R101.xml #acm212005-fig-0008    
+
+R101-F09   Figure 9   图表与统计   figures/R101-F09.jpg
+PDF 第 7 页 · Figure 9 / R101.xml #acm212005-fig-0009    
+
+R101-F10   Figure 10   图表与统计   figures/R101-F10.jpg
+PDF 第 7 页 · Figure 10 / R101.xml #acm212005-fig-0010    
+
+R101-F11   Figure 11   图表与统计   figures/R101-F11.jpg
+R101.xml #acm212005-fig-0011    

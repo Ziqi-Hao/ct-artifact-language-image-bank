@@ -1,0 +1,55 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R071  |  Optimization of the scan protocol for the reduction of diaphragmatic motion artifacts depicted on CT angiography: a phantom study simulating pediatric patients with free breathing
+2009  Korean journal of radiology
+Baek, Jee Hyun / Lee, Whal / Chang, Kee-Hyun / Chung, Jin Wook / Park, Jae Hyung
+10.3348/kjr.2009.10.3.260
+https://pubmed.ncbi.nlm.nih.gov/19412514/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  将可控运动范围和图像表现分开存储。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X071A · PubMed 摘要 · OBJECTIVE · 第 1 段，字符 1–155；另见 XML 前言区
+This study was designed to optimize the scan protocol of CT angiography to reduce diaphragmatic motion artifacts in pediatric patients with free-breathing.
+https://pubmed.ncbi.nlm.nih.gov/19412514/
+项目解读  将可控运动范围和图像表现分开存储。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  bde504a8654809adc1c7909681aace98c8741a7701eb4b9ba9c13fe2d80e87b9
+
+papers/R071.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.pdf
+文件 SHA-256  062e24d34ef2bff818e4f405a8d55491e79d20440f0d234be4868d0a3f8bbdba
+
+papers/R071.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.xml
+文件 SHA-256  619c6084e1dc22b94c73ea2ebb755b108fb82c765876fcd54a317bf395b1bbde
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R071
+
+R071-F01   Fig. 1   体模与模拟   figures/R071-F01.jpg
+PDF 第 2 页 · Fig. 1 / R071.xml #F1    
+
+R071-F02   Fig. 2   体模与模拟   figures/R071-F02.jpg
+PDF 第 3 页 · Fig. 2 / R071.xml #F2    
+
+R071-F03   Fig. 3   体模与模拟   figures/R071-F03.jpg
+PDF 第 4 页 · Fig. 3 / R071.xml #F3    
+
+R071-F04   Fig. 4   图表与统计   figures/R071-F04.jpg
+PDF 第 5 页 · Fig. 4 / R071.xml #F4    
+
+R071-F05   Fig. 5   图表与统计   figures/R071-F05.jpg
+PDF 第 5 页 · Fig. 5 / R071.xml #F5    
+
+R071-F06   Fig. 6   图表与统计   figures/R071-F06.jpg
+PDF 第 6 页 · Fig. 6 / R071.xml #F6    
+
+R071-F07   Fig. 7   图表与统计   figures/R071-F07.jpg
+PDF 第 7 页 · Fig. 7 / R071.xml #F7    
+
+R071-F08   Fig. 8   体模与模拟   figures/R071-F08.jpg
+PDF 第 8 页 · Fig. 8 / R071.xml #F8    V034,V035
+
+R071-F09   Fig. 9   图表与统计   figures/R071-F09.jpg
+PDF 第 8 页 · Fig. 9 / R071.xml #F9    

@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R011  |  Cardiac CT blooming artifacts: clinical significance, root causes and potential solutions
+2022  Visual Computing for Industry, Biomedicine, and Art
+Pack, Jed D. / Xu, Mufeng / Wang, Ge / Baskaran, Lohendran / Min, James / De Man, Bruno
+10.1186/s42492-022-00125-0
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9733770/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  建立“亮缘表观变宽”和“只见管腔变窄”的对照。缺少可比较重建时，避免声称真实管径发生变化。
+实际关联  原型主题
+原型主题关联 105 条，候选复核 45 条。均未确认为逐句引文。
+
+X011A · PubMed 摘要 · Abstract · 第 1 段，字符 539–652；另见 XML 前言区
+The main reported causes of blooming artifacts are the partial volume effect, motion artifacts and beam hardening.
+https://pubmed.ncbi.nlm.nih.gov/36484886/
+项目解读  建立“亮缘表观变宽”和“只见管腔变窄”的对照。缺少可比较重建时，避免声称真实管径发生变化。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  28ad408dce263d6fda9c971fc5a8a87862e41d5cb5b196c170eefa9aec6a64e1
+
+papers/R011.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.pdf
+文件 SHA-256  40d91836e2bc7b5b1a1ed8d54167709cc1e8403b03a3722287600413d07ecf56
+
+papers/R011.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.xml
+文件 SHA-256  473d4faf12ec0d1a57446e61e0f3b57ae98d08fbd12dfba1e6a3a36ce23823b7
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R011
+
+R011-F01   Fig. 1   CT 影像示例   figures/R011-F01.jpg
+PDF 第 3 页 · Fig. 1 / R011.xml #Fig1    V016
+
+R011-F02   Fig. 2   CT 影像示例   figures/R011-F02.jpg
+PDF 第 3 页 · Fig. 2 / R011.xml #Fig2    
+
+R011-F03   Fig. 3   CT 影像示例   figures/R011-F03.jpg
+PDF 第 4 页 · Fig. 3 / R011.xml #Fig3    
+
+R011-F04   Fig. 4   体模与模拟   figures/R011-F04.jpg
+PDF 第 6 页 · Fig. 4 / R011.xml #Fig4    
+
+R011-F05   Fig. 5   CT 影像示例   figures/R011-F05.jpg
+PDF 第 7 页 · Fig. 5 / R011.xml #Fig5    
+
+R011-F06   Fig. 6   CT 影像示例   figures/R011-F06.jpg
+PDF 第 8 页 · Fig. 6 / R011.xml #Fig6    V017
+
+R011-F07   Fig. 7   CT 影像示例   figures/R011-F07.jpg
+PDF 第 8 页 · Fig. 7 / R011.xml #Fig7    V018
+
+R011-F08   Fig. 8   方法与示意   figures/R011-F08.jpg
+PDF 第 9 页 · Fig. 8 / R011.xml #Fig8    

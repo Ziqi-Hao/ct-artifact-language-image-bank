@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R030  |  Structured CT Imaging Artefact Assessment using Vision-Language Models
+2026  2026 34th Signal Processing and Communications Applications Conference (SIU)
+Hoşavcı, Reyhan / Kumrular, R. Kübra
+10.1109/siu71813.2026.11636632
+https://ieeexplore.ieee.org/abstract/document/11636632/
+获取状态  缺全文  机构库文件接口返回 401
+记录批次  2026-12-13
+项目用途  可借鉴表现、可能机制和建议的分栏输出。实验依赖 2DeteCT，不能用其准确率代表人体影像质控。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X030A · 在线摘要 · IEEE Xplore · Abstract，In this study 句
+a vision-language model (VLM) based pipeline that detects CT artefacts
+https://ieeexplore.ieee.org/abstract/document/11636632/
+项目解读  可借鉴表现、可能机制和建议的分栏输出。实验依赖 2DeteCT，不能用其准确率代表人体影像质控。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  01ece5e9cfb4a985962c85b8232eea85ad13784ace7deecb2d534ee1202280ea

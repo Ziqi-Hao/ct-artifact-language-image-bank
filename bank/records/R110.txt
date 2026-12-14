@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R110  |  Noise Texture Deviation: A Measure for Quantifying Artifacts in Computed Tomography Images With Iterative Reconstructions
+2017  Investigative radiology
+Morsbach, Fabian / Desbiolles, Lotus / Raupach, Rainer / Leschka, Sebastian / Schmidt, Bernhard / Alkadhi, Hatem
+10.1097/RLI.0000000000000312
+https://pubmed.ncbi.nlm.nih.gov/27548343/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  将颗粒粗细与强度分开写，加入纹理变化但幅度相近的对照。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X110A · PubMed 摘要 · CONCLUSIONS · 第 4 段，字符 1–144
+Noise texture deviation is a quantitative measure reflecting IR-specific artifacts and is reduced in CT images with ADMIRE compared with SAFIRE.
+https://pubmed.ncbi.nlm.nih.gov/27548343/
+项目解读  将颗粒粗细与强度分开写，加入纹理变化但幅度相近的对照。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  79058aedc0704dd3bf7b232f355c5d1b4cabc67ed0d59033584a2dc885a87489

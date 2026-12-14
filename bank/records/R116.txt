@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R116  |  iQMetrix-CT: New software for task-based image quality assessment of phantom CT images
+2022  Diagnostic and interventional imaging
+Greffier, Joel / Barbotteau, Yves / Gardavaud, François
+10.1016/j.diii.2022.05.007
+https://pubmed.ncbi.nlm.nih.gov/35792006/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  用作客观量术语表，区分软件计算和读者评价。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X116A · PubMed 摘要 · Abstract · 第 1 段，字符 444–546
+Noise power spectrum is calculated to assess noise texture and noise magnitude in the frequency domain.
+https://pubmed.ncbi.nlm.nih.gov/35792006/
+项目解读  用作客观量术语表，区分软件计算和读者评价。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  75ec28154a9f5317b1f97bb222711b7417aea2325a910eb95012bb5e0b5df335

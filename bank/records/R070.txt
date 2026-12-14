@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R070  |  Modeling respiratory motion for reducing motion artifacts in 4D CT images
+2013  Medical physics
+Zhang, Yongbin / Yang, Jinzhong / Zhang, Lifei / Court, Laurence E / Balter, Peter A / Dong, Lei
+10.1118/1.4795133
+https://pubmed.ncbi.nlm.nih.gov/23556886/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  只在有呼吸相位资料时建立相位配对，普通单层不作相位标注。 PubMed 标有勘误，请先核对更正。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X070A · PubMed 摘要 · RESULTS · 第 3 段，字符 673–785
+The motion model was used to reduce irregular motion artifacts in the 4D CT images of three lung cancer patients.
+https://pubmed.ncbi.nlm.nih.gov/23556886/
+项目解读  只在有呼吸相位资料时建立相位配对，普通单层不作相位标注。 PubMed 标有勘误，请先核对更正。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  ea837213815c383506ad18020435f5778e7a6284cbd8083884dc1076008f8e3b

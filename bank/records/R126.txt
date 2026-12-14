@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R126  |  Clinical acceptance of deep learning reconstruction for abdominal CT imaging: objective and subjective image quality and low-contrast detectability assessment
+2022  European radiology
+Bornet, Pierre-Antoine / Villani, Nicolas / Gillet, Romain / Germain, Edouard / Lombard, Charles / Blum, Alain / Gondim Teixeira, Pedro Augusto
+10.1007/s00330-021-08410-x
+https://pubmed.ncbi.nlm.nih.gov/34989850/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  加入降噪增强但低反差细节仍受限的候选，交给专家复核。 PubMed 标有勘误，请先核对更正。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X126A · PubMed 摘要 · METHODS · 第 2 段，字符 176–298
+Spatial resolution, image texture, mean noise value, and objective and subjective low-contrast detectability were compared.
+https://pubmed.ncbi.nlm.nih.gov/34989850/
+项目解读  加入降噪增强但低反差细节仍受限的候选，交给专家复核。 PubMed 标有勘误，请先核对更正。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  4a18a5d777ad889b495d5abd69e16ec487cef619dc9ce3e2026bcb0bf188f8f2

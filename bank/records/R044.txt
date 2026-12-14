@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R044  |  计算机断层成像技术：原理、设计、伪像和进展
+2006  科学出版社
+Hsieh, Jiang
+7030165470
+https://www.ecsponline.com/goods.php?id=1023
+获取状态  试读本  仅用于核对可见页。
+记录批次  2026-12-13
+项目用途  按形态、系统因素、患者因素建立中文术语索引。检索旧书时同时使用“伪像”和“伪影”。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 310 条。均未确认为逐句引文。
+
+X044A · 试读内页 · PDF 第 5 页，译者序，译名说明
+“artifacts”译成“伪像”不译成“伪影”
+https://www.ecsponline.com/yz/BACBF7C257C014DE3A8411DC88CF8DA1D000.pdf
+项目解读  按形态、系统因素、患者因素建立中文术语索引。检索旧书时同时使用“伪像”和“伪影”。
+限制  仅用于找章节或核对术语，不能引用未取得的正文。
+短摘 SHA-256  1072192d71d25ab208ee50d00219421ff75ed7c66e562ff97aebfa663a9982ff
+
+books/44_Hsieh_preview.pdf
+https://www.ecsponline.com/yz/BACBF7C257C014DE3A8411DC88CF8DA1D000.pdf
+文件 SHA-256  d2bd24ccf4eed73018193843acadce297f04cc003e6dd586b067363b47a6bee5

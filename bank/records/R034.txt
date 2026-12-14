@@ -1,0 +1,36 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R034  |  RadGraph-XL: A Large-Scale Expert-Annotated Dataset for Entity and Relation Extraction from Radiology Reports
+2024  Findings of the Association for Computational Linguistics ACL 2024
+Delbrouck, Jean-Benoit / Chambon, Pierre / Chen, Zhihong / Varma, Maya / Johnston, Andrew / Blankemeier, Louis / Van Veen, Dave / Bui, Tan / Truong, Steven / Langlotz, Curtis
+10.18653/v1/2024.findings-acl.765
+https://aclanthology.org/2024.findings-acl.765/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  覆盖胸部及腹盆 CT 等报告。借鉴实体关系，明确否定究竟修饰植入物、条纹还是目标受限。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X034A · PDF 摘要 · PDF 第 1 页，Abstract
+extraction of structured clinical data from unstructured radiology reports
+https://aclanthology.org/2024.findings-acl.765.pdf
+项目解读  覆盖胸部及腹盆 CT 等报告。借鉴实体关系，明确否定究竟修饰植入物、条纹还是目标受限。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  1d621576b34a76047a9b23ab7f55d5bc08b0e469617759a301a59891394feea1
+
+papers/R034.pdf
+https://aclanthology.org/2024.findings-acl.765.pdf
+文件 SHA-256  f12ee4c791506a465a26b402626dc2f8d6149460517c85acf0910b28b56860ae
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R034
+
+R034-F01   Figure 1   图表与统计   figures/R034-F01.png
+PDF 第 4 页 · Figure 1    
+
+R034-F02   Figure 2   方法与示意   figures/R034-F02.png
+PDF 第 12 页 · Figure 2    
+
+R034-F03   Figure 3   图表与统计   figures/R034-F03.png
+PDF 第 13 页 · Figure 3    
+
+R034-F04   Figure 4   文档与其他   figures/R034-F04.png
+PDF 第 14 页 · Figure 4    

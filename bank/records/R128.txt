@@ -1,0 +1,64 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R128  |  Fully automated image quality evaluation on patient CT: Multi-vendor and multi-reconstruction study
+2022  PloS one
+Chun, Minsoo / Choi, Jin Hwa / Kim, Sihwan / Ahn, Chulkyun / Kim, Jong Hyo
+10.1371/journal.pone.0271724
+https://pubmed.ncbi.nlm.nih.gov/35857804/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  检查自动测量在不同设备上的一致性，同时记录噪声和结构锐度。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 462 条。均未确认为逐句引文。
+
+X128A · PubMed 摘要 · Abstract · 第 1 段，字符 234–376；另见 XML 前言区
+we present a patient-specific CT image quality evaluation method that includes fully automated measurements of noise level, structure sharpness
+https://pubmed.ncbi.nlm.nih.gov/35857804/
+项目解读  检查自动测量在不同设备上的一致性，同时记录噪声和结构锐度。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  742c389db0c626d1451b337eaff2b7bd3dd9e1b83a97918053d0eb15b841a90b
+
+papers/R128.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.pdf
+文件 SHA-256  a705259dea24705bea35b88b77d5e31ece567794f7348558d179b4bee0d5e548
+
+papers/R128.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.xml
+文件 SHA-256  052aa8b56b13e2fba5ddb1e4a9fde84a67e013f61a57ea7c506e54c9e8bdb048
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R128
+
+R128-F01   Fig 1   CT 影像示例   figures/R128-F01.jpg
+PDF 第 4 页 · Fig 1 / R128.xml #pone.0271724.g001    
+
+R128-F02   Fig 2   混合图与标注   figures/R128-F02.jpg
+PDF 第 6 页 · Fig 2 / R128.xml #pone.0271724.g002    
+
+R128-F03   Fig 3   混合图与标注   figures/R128-F03.jpg
+PDF 第 6 页 · Fig 3 / R128.xml #pone.0271724.g003    
+
+R128-F04   Fig 4   图表与统计   figures/R128-F04.jpg
+PDF 第 7 页 · Fig 4 / R128.xml #pone.0271724.g004    
+
+R128-F05   Fig 5   CT 影像示例   figures/R128-F05.jpg
+PDF 第 8 页 · Fig 5 / R128.xml #pone.0271724.g005    
+
+R128-F06   Fig 6   图表与统计   figures/R128-F06.jpg
+PDF 第 8 页 · Fig 6 / R128.xml #pone.0271724.g006    
+
+R128-F07   Fig 7   图表与统计   figures/R128-F07.jpg
+PDF 第 9 页 · Fig 7 / R128.xml #pone.0271724.g007    
+
+R128-F08   Fig 8   图表与统计   figures/R128-F08.jpg
+PDF 第 10 页 · Fig 8 / R128.xml #pone.0271724.g008    
+
+R128-F09   Fig 9   CT 影像示例   figures/R128-F09.jpg
+PDF 第 10 页 · Fig 9 / R128.xml #pone.0271724.g009    
+
+R128-F10   Fig 10   图表与统计   figures/R128-F10.jpg
+PDF 第 11 页 · Fig 10 / R128.xml #pone.0271724.g010    
+
+R128-F11   Fig 11   CT 影像示例   figures/R128-F11.jpg
+PDF 第 11 页 · Fig 11 / R128.xml #pone.0271724.g011    
+
+R128-F12   Fig 12   图表与统计   figures/R128-F12.jpg
+PDF 第 12 页 · Fig 12 / R128.xml #pone.0271724.g012    

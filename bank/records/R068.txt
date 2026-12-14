@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R068  |  Quantitative image analysis for the detection of motion artefacts in coronary artery computed tomography
+2010  The international journal of cardiovascular imaging
+Kristanto, Wisnumurti / van Ooijen, Peter M / Dikkers, Riksta / Greuter, Marcel J / Zijlstra, Felix / Oudkerk, Matthijs
+10.1007/s10554-009-9502-x
+https://pubmed.ncbi.nlm.nih.gov/19774485/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  将可见边缘与数值测量分开，先标明血管段。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X068A · PubMed 摘要 · Abstract · 第 1 段，字符 218–351；另见 XML 前言区
+Our study aimed to develop a quantitative image analysis for motion artefacts detection as an added value to the qualitative analysis.
+https://pubmed.ncbi.nlm.nih.gov/19774485/
+项目解读  将可见边缘与数值测量分开，先标明血管段。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  aa3a24907a6682e4bad1b170d94f8d50f13879c9f979112ce9a290948a6060b2
+
+papers/R068.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.pdf
+文件 SHA-256  168e716bc1b32c89070a2fbff93e573ce98b7157b8304d1a6e3d528a8ac1d76c
+
+papers/R068.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.xml
+文件 SHA-256  21ec7514966b61f5cfc010ac1392072c8a88b311b00a159d99d1ccc502b05c12
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R068
+
+R068-F01   Fig. 1   体模与模拟   figures/R068-F01.jpg
+PDF 第 3 页 · Fig. 1 / R068.xml #Fig1    V032,V033
+
+R068-F02   Fig. 2   方法与示意   figures/R068-F02.jpg
+PDF 第 3 页 · Fig. 2 / R068.xml #Fig2    
+
+R068-F03   Fig. 3   混合图与标注   figures/R068-F03.jpg
+PDF 第 4 页 · Fig. 3 / R068.xml #Fig3    
+
+R068-F04   Fig. 4   混合图与标注   figures/R068-F04.jpg
+PDF 第 5 页 · Fig. 4 / R068.xml #Fig4    
+
+R068-F05   Fig. 5   混合图与标注   figures/R068-F05.jpg
+PDF 第 9 页 · Fig. 5 / R068.xml #Fig5    

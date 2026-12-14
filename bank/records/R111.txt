@@ -1,0 +1,40 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R111  |  Assessment of the global noise algorithm for automatic noise measurement in head CT examinations
+2021  Medical physics
+Ahmad, Moiz / Tan, Dominique / Marisetty, Sujay
+10.1002/mp.15133
+https://pubmed.ncbi.nlm.nih.gov/34314528/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  核对头部适用条件和选区，避免直接复用体部协议。 PubMed 标有勘误，请先核对更正。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X111A · PubMed 摘要 · RESULTS · 第 3 段，字符 1–93；另见 XML 前言区
+Across all head CT examinations in the dataset, the range of reference noise was 2.9-10.2 HU.
+https://pubmed.ncbi.nlm.nih.gov/34314528/
+项目解读  核对头部适用条件和选区，避免直接复用体部协议。 PubMed 标有勘误，请先核对更正。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  2360e3438ede8a6775f35726aee41a743c67e47ad143139daf105234c88e6a37
+
+papers/R111.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.pdf
+文件 SHA-256  ea1c9098a5438253143b78c53d5e7b25b0b1418c9485dbfd9f92f19ab90d5e90
+
+papers/R111.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.xml
+文件 SHA-256  d9040f78d407d15fb1c0da447ad6099f369926d494f1b49cf4a65ad6f40f3bc7
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R111
+
+R111-F01   FIGURE 1   CT 影像示例   figures/R111-F01.jpg
+PDF 第 4 页 · FIGURE 1 / R111.xml #mp15133-fig-0001    
+
+R111-F02   FIGURE 2   图表与统计   figures/R111-F02.jpg
+PDF 第 6 页 · FIGURE 2 / R111.xml #mp15133-fig-0002    
+
+R111-F03   FIGURE 3   图表与统计   figures/R111-F03.jpg
+PDF 第 7 页 · FIGURE 3 / R111.xml #mp15133-fig-0003    
+
+R111-F04   FIGURE 4   图表与统计   figures/R111-F04.jpg
+PDF 第 8 页 · FIGURE 4 / R111.xml #mp15133-fig-0004    

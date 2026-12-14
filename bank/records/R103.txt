@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R103  |  Artifact Reduction From Dental Material in Photon-Counting Detector Computed Tomography Data Sets Based on High-keV Monoenergetic Imaging and Iterative Metal Artifact Reduction Reconstructions-Can We Combine the Best of Two Worlds?
+2023  Investigative radiology
+Risch, Franka / Decker, Josua A / Popp, Daniel / Sinzinger, Andrea / Braun, Franziska / Bette, Stefanie / Jehs, Bertram / Haerting, Mark / Wollny, Claudia / Scheurig-Muenkler, Christian / Kroencke, Thomas J / Schwarz, Florian
+10.1097/RLI.0000000000000967
+https://pubmed.ncbi.nlm.nih.gov/36897803/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  匹配牙科材料和能量条件，对照条带走行与残余遮挡。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X103A · PubMed 摘要 · CONCLUSIONS · 第 4 段，字符 1–141
+Metal artifacts caused by large amounts of dental material can be substantially reduced by IMAR, regardless of kernel choice or VMI settings.
+https://pubmed.ncbi.nlm.nih.gov/36897803/
+项目解读  匹配牙科材料和能量条件，对照条带走行与残余遮挡。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  5f40a33b7072555cc18a0016a796b48314c360ab1e44bbcc58e968737072dba5

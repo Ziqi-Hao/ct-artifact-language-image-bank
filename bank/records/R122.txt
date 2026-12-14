@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R122  |  How subjective CT image quality assessment becomes surprisingly reliable: pairwise comparisons instead of Likert scale
+2024  European radiology
+Hoeijmakers, Eva J I / Martens, Bibi / Hendriks, Babs M F / Mihl, Casper / Miclea, Razvan L / Backes, Walter H / Wildberger, Joachim E / Zijta, Frank M / Gietema, Hester A / Nelemans, Patricia J / Jeukens, Cécile R L P N
+10.1007/s00330-023-10493-7
+https://pubmed.ncbi.nlm.nih.gov/38165429/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  难分轻中度时先问哪一例更受限，再由阅片者解释区别。该研究限于腹部任务。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X122A · PubMed 摘要 · CLINICAL RELEVANCE STATEMENT · 第 5 段，字符 1–119；另见 XML 前言区
+This study shows that the pairwise comparison method is a more reliable method for subjective image quality assessment.
+https://pubmed.ncbi.nlm.nih.gov/38165429/
+项目解读  难分轻中度时先问哪一例更受限，再由阅片者解释区别。该研究限于腹部任务。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  cb9c7c2c793d3e4d2facfdb23561229d94f79fc631f8a87c4059a4a49cd057e5
+
+papers/R122.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.pdf
+文件 SHA-256  065a7ef1e6d0e5230e7af218a7fe04b9766b2ad7bd873fe0865586f417967b5a
+
+papers/R122.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.xml
+文件 SHA-256  5641824c138c2fa1727389681a82500ba43c0b6e89ef70909730eb7ebfd08044
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R122
+
+R122-F01   Fig. 1   方法与示意   figures/R122-F01.jpg
+PDF 第 4 页 · Fig. 1 / R122.xml #Fig1    
+
+R122-F02   Fig. 2   混合图与标注   figures/R122-F02.jpg
+PDF 第 5 页 · Fig. 2 / R122.xml #Fig2    
+
+R122-F03   Fig. 3   图表与统计   figures/R122-F03.jpg
+PDF 第 6 页 · Fig. 3 / R122.xml #Fig3    
+
+R122-F04   Fig. 4   图表与统计   figures/R122-F04.jpg
+PDF 第 6 页 · Fig. 4 / R122.xml #Fig4    
+
+R122-F05   Fig. 5   图表与统计   figures/R122-F05.jpg
+PDF 第 7 页 · Fig. 5 / R122.xml #Fig5    
+
+R122-F06   Fig. 6   图表与统计   figures/R122-F06.jpg
+PDF 第 8 页 · Fig. 6 / R122.xml #Fig6    

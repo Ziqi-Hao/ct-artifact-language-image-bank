@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R081  |  Ring artifact correction using detector line-ratios in computed tomography
+2014  Optics express
+Kim, Younguk / Baek, Jongduk / Hwang, Dosik
+10.1364/OE.22.013380
+https://pubmed.ncbi.nlm.nih.gov/24921532/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  设备校准需要独立证据。单张图只能记录固定半径线索。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 80 条。均未确认为逐句引文。
+
+X081A · PubMed 摘要 · Abstract · 第 1 段，字符 1–111
+Ring artifacts in computed tomography (CT) images degrade image quality and obscure the true shapes of objects.
+https://pubmed.ncbi.nlm.nih.gov/24921532/
+项目解读  设备校准需要独立证据。单张图只能记录固定半径线索。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  91d0e0ec1962103c981bb7c903a00a25967cd8b54d9780fc8580f0bbef21adea

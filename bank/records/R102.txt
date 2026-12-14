@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R102  |  Iterative Metal Artifact Reduction in Head and Neck CT Facilitates Tumor Visualization of Oral and Oropharyngeal Cancer Obscured by Artifacts From Dental Hardware
+2023  Academic radiology
+Bayerl, Nadine / May, Matthias Stefan / Wuest, Wolfgang / Roth, Jan-Peter / Kramer, Manuel / Hofmann, Christian / Schmidt, Bernhard / Uder, Michael / Ellmann, Stephan
+10.1016/j.acra.2023.04.007
+https://pubmed.ncbi.nlm.nih.gov/37179206/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  关注口腔和口咽目标能否看清，不能根据有牙冠就判定整序列失败。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X102A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 459–582
+For objective analysis, signal-to-noise ratio (SNR), contrast-to-noise ratio (CNR), and artifact index (AI) were determined.
+https://pubmed.ncbi.nlm.nih.gov/37179206/
+项目解读  关注口腔和口咽目标能否看清，不能根据有牙冠就判定整序列失败。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  31970a52691e9a6e50a71dcdd7653f54caf07566bb27049093b15e4f0efdd503

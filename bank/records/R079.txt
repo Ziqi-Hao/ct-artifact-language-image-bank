@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R079  |  Effects of convolution filter with beam hardening correction on computed tomography image quality
+2023  Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)
+Marques, Jeferson Barbosa / Renha, Simone Kodlulovich / Mendonça Pereira, Hélcio / Lima, Thiago Viana Miranda / Simões, Rafael Figueiredo Pohlmann
+10.1016/j.ejmp.2023.102599
+https://pubmed.ncbi.nlm.nih.gov/37167777/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  同层对照要记录重建核，避免把核改变解释为病人变化。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X079A · PubMed 摘要 · RESULTS · 第 3 段，字符 426–515
+In both cases (FC with and without BHC), the noise values agreed with CT operating manual.
+https://pubmed.ncbi.nlm.nih.gov/37167777/
+项目解读  同层对照要记录重建核，避免把核改变解释为病人变化。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  e312e87021df25bfe30c4f2c63717527979784072265a9acddc67f0dafc388ef

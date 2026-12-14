@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R017  |  Cardiac CT motion artifact grading via semi-automatic labeling and vessel tracking using synthetic image-augmented training data
+2022  Journal of X-Ray Science and Technology
+Xu, Yongshun / Sushmit, Asif / Lyu, Qing / Li, Ying / Cao, Ximiao / Maltz, Jonathan S. / Wang, Ge / Yu, Hengyong
+10.3233/xst-211109
+https://pubmed.ncbi.nlm.nih.gov/35342075/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  用“哪一段、是否能连续追踪”表达程度。研究含合成数据，冠脉分数不直接移植到其他器官。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 105 条。均未确认为逐句引文。
+
+X017A · PubMed 摘要 · Abstract · 第 1 段，字符 591–678
+We also train a neural network model to perform fully-automatic motion artifact grading.
+https://pubmed.ncbi.nlm.nih.gov/35342075/
+项目解读  用“哪一段、是否能连续追踪”表达程度。研究含合成数据，冠脉分数不直接移植到其他器官。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  94455b4b8e1216781df08c67f77e4be073c6ad67284b92c488ef66196442b7d2

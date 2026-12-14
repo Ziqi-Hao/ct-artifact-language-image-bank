@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R008  |  Comprehensive assessments of the open mouth dynamic maneuver and metal artifact reduction algorithm on computed tomography images of the oral cavity and oropharynx
+2021  PLOS ONE
+Bae, Yun Jung / Kim, Tae Eun / Choi, Byung Se / Jeong, Woo-Jin / Cho, Se Jin / Baik, Sung Hyun / Sunwoo, Leonard / Kim, Jae Hyoung
+10.1371/journal.pone.0248696
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7971535/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  文中条纹量表为 4 档，整体质量为 5 档。条纹分越高伪影越少，转换到项目 0–3 前先统一方向并保留原分。
+实际关联  试点 E02
+原型主题关联 0 条，候选复核 115 条。均未确认为逐句引文。
+
+X008A · XML 正文 · 表 1，条纹评分 2 分
+Moderate streak artifact, interfering with the depiction of adjacent structures
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7971535/
+项目解读  条纹程度与整体质量分别评分，否定范围需落实到具体目标。
+限制  判断目标受限与否，三句均有牙科条纹。
+短摘 SHA-256  2b2aa66121cf73856cf6c3c96e11af4b7dd50d5578548a46ee7911e97c3f1aab
+
+papers/R008.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.pdf
+文件 SHA-256  6574f1f475241b647737c3bbbec63d859c59bc9ba7082a9afbe7bf7fe51f8569
+
+papers/R008.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.xml
+文件 SHA-256  cdd30f5ab7d724fd838a6475ab56d1ecd0cf65ada839a57bb2904d420111e033
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R008
+
+R008-F01   Fig 1   CT 影像示例   figures/R008-F01.jpg
+PDF 第 3 页 · Fig 1 / R008.xml #pone.0248696.g001    
+
+R008-F02   Fig 2   图表与统计   figures/R008-F02.jpg
+PDF 第 6 页 · Fig 2 / R008.xml #pone.0248696.g002    
+
+R008-F03   Fig 3   图表与统计   figures/R008-F03.jpg
+PDF 第 9 页 · Fig 3 / R008.xml #pone.0248696.g003    
+
+R008-F04   Fig 4   CT 影像示例   figures/R008-F04.jpg
+PDF 第 10 页 · Fig 4 / R008.xml #pone.0248696.g004    V001,V002,V003,V004
+
+R008-F05   Fig 5   CT 影像示例   figures/R008-F05.jpg
+PDF 第 11 页 · Fig 5 / R008.xml #pone.0248696.g005    V005,V006,V007,V008
+
+R008-F06   Fig 6   CT 影像示例   figures/R008-F06.jpg
+PDF 第 12 页 · Fig 6 / R008.xml #pone.0248696.g006    V009,V010,V011,V012

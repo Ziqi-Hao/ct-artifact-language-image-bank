@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R121  |  Evaluation of low-contrast detectability for iterative reconstruction in pediatric abdominal computed tomography: a phantom study
+2020  Pediatric radiology
+Rubert, Nicholas / Southard, Richard / Hamman, Susan M / Robison, Ryan
+10.1007/s00247-019-04561-8
+https://pubmed.ncbi.nlm.nih.gov/31705156/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  明确体模与儿童协议，避免写成患儿实际结论。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X121A · PubMed 摘要 · RESULTS · 第 4 段，字符 1–158
+We calculated dose-reduction potential by either matching average equal observer performance in the two-alternative forced choice experiments or matching CNR.
+https://pubmed.ncbi.nlm.nih.gov/31705156/
+项目解读  明确体模与儿童协议，避免写成患儿实际结论。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  af442878e274f55c929b3c32e5613ee1273b21d281b57eb577ab42857390ae63

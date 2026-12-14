@@ -1,0 +1,37 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R040  |  High-Pitch CT Pulmonary Angiography in Third Generation Dual-Source CT: Image Quality in an Unselected Patient Population
+2016  PLOS ONE
+Sabel, Bastian O. / Buric, Kristijan / Karara, Nora / Thierfelder, Kolja M. / Dinkel, Julien / Sommer, Wieland H. / Meinel, Felix G.
+10.1371/journal.pone.0146949
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4752234/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  总质量和运动程度分别评分。可为中央血管可辨而远端分支受限的情况编写按部位分层的报告。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X040A · PubMed 摘要 · METHODS · 第 2 段，字符 195–308；另见 XML 前言区
+Objective image quality was analyzed by calculating signal-to-noise-ratio (SNR) and contrast-to-noise ratio (CNR).
+https://pubmed.ncbi.nlm.nih.gov/26872262/
+项目解读  总质量和运动程度分别评分。可为中央血管可辨而远端分支受限的情况编写按部位分层的报告。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  342929f436441fe7b4495e6d9c48786834c58dcc5ff3432ec951990c9f2cec97
+
+papers/R040.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.pdf
+文件 SHA-256  f13e624b8b435c688bcb9089066b831c72eda75030bd30d99091f420d49f50d1
+
+papers/R040.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.xml
+文件 SHA-256  02b48dcf023cf6d221de0334cabec226aa4992cdd0bc972e12c20a4c6044b205
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R040
+
+R040-F01   Fig 1   CT 影像示例   figures/R040-F01.jpg
+PDF 第 5 页 · Fig 1 / R040.xml #pone.0146949.g001    
+
+R040-F02   Fig 2   CT 影像示例   figures/R040-F02.jpg
+PDF 第 5 页 · Fig 2 / R040.xml #pone.0146949.g002    
+
+R040-F03   Fig 3   CT 影像示例   figures/R040-F03.jpg
+PDF 第 8 页 · Fig 3 / R040.xml #pone.0146949.g003    

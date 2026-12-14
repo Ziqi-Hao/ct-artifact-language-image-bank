@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R020  |  Graph-Based Motion Artifacts Detection Method from Head Computed Tomography Images
+2022  Sensors
+Liu, Yiwen / Wen, Tao / Sun, Wei / Liu, Zhenyu / Song, Xiaoying / He, Xuan / Zhang, Shuo / Wu, Zhenning
+10.3390/s22155666
+https://www.mdpi.com/1424-8220/22/15/5666
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把跨结构的轮廓异常和天然双层骨皮质配成难例。头颅专用方法不直接推广到胸腹部。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X020A · PubMed 摘要 · Abstract · 第 1 段，字符 580–711；另见 XML 前言区
+To this end, an interpretable graph-based method has been proposed for motion artifacts detection from head CT images in this paper.
+https://pubmed.ncbi.nlm.nih.gov/35957222/
+项目解读  把跨结构的轮廓异常和天然双层骨皮质配成难例。头颅专用方法不直接推广到胸腹部。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  0f5867c9af8b2ee634588ea9d7dbebb17286b259e0e980f5ae050b2d561ca5a6
+
+papers/R020.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.pdf
+文件 SHA-256  5acfd19544b7a2f622118dc64aac863b79b5f58822a0db4c23b15c4c24b680d0
+
+papers/R020.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.xml
+文件 SHA-256  6453d64ea9e142c0428d4e02ae84221e1457cb6d22dfa4ef2b70de650f58c5ad
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R020
+
+R020-F01   Figure 1   CT 影像示例   figures/R020-F01.jpg
+PDF 第 3 页 · Figure 1 / R020.xml #sensors-22-05666-f001    V019,V020
+
+R020-F02   Figure 2   方法与示意   figures/R020-F02.jpg
+PDF 第 4 页 · Figure 2 / R020.xml #sensors-22-05666-f002    
+
+R020-F03   Figure 3   方法与示意   figures/R020-F03.jpg
+PDF 第 6 页 · Figure 3 / R020.xml #sensors-22-05666-f003    
+
+R020-F04   Figure 4   方法与示意   figures/R020-F04.jpg
+PDF 第 7 页 · Figure 4 / R020.xml #sensors-22-05666-f004    
+
+R020-F05   Figure 5   图表与统计   figures/R020-F05.jpg
+PDF 第 7 页 · Figure 5 / R020.xml #sensors-22-05666-f005    
+
+R020-F06   Figure 6   图表与统计   figures/R020-F06.jpg
+PDF 第 7 页 · Figure 6 / R020.xml #sensors-22-05666-f006    

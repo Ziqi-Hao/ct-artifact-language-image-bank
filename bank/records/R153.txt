@@ -1,0 +1,30 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R153  |  Making Monolingual Sentence Embeddings Multilingual using Knowledge Distillation
+2020  Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)
+Reimers, Nils / Gurevych, Iryna
+10.18653/v1/2020.emnlp-main.365
+https://aclanthology.org/2020.emnlp-main.365/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把同义中文和英文放在同一划分，并独立检查翻译语义。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X153A · PDF 摘要 · PDF 第 1 页，Abstract
+We present an easy and efficient method to extend existing sentence embedding models to new languages.
+https://aclanthology.org/2020.emnlp-main.365.pdf
+项目解读  把同义中文和英文放在同一划分，并独立检查翻译语义。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  cec81f3e3f22f4fe256710532846387f34235c697e0d953788e32c8e4de2af1d
+
+papers/R153.pdf
+https://aclanthology.org/2020.emnlp-main.365.pdf
+文件 SHA-256  5f8275dc6f92dc6ce70f83cacede7c0b6d76bb8f8788c073d76d467d198542ff
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R153
+
+R153-F01   Figure 1   方法与示意   figures/R153-F01.png
+PDF 第 2 页 · Figure 1    
+
+R153-F02   Figure 2   图表与统计   figures/R153-F02.png
+PDF 第 13 页 · Figure 2    

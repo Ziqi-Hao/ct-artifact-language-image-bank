@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R142  |  Event-Based Clinical Finding Extraction from Radiology Reports with Pre-trained Language Model
+2023  Journal of digital imaging
+Lau, Wilson / Lybarger, Kevin / Gunn, Martin L / Yetisgen, Meliha
+10.1007/s10278-022-00717-5
+https://pubmed.ncbi.nlm.nih.gov/36253581/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  将形态、部位、程度、受影响目标连在同一事件上，减少跨句错配。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X142A · PubMed 摘要 · Abstract · 第 1 段，字符 1–144；另见 XML 前言区
+Radiology reports contain a diverse and rich set of clinical abnormalities documented by radiologists during their interpretation of the images.
+https://pubmed.ncbi.nlm.nih.gov/36253581/
+项目解读  将形态、部位、程度、受影响目标连在同一事件上，减少跨句错配。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  a71b468ef6f6b218bcbe6398a8b168539ada6092520bd05ceb200b10c634cf70
+
+papers/R142.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.pdf
+文件 SHA-256  12a3ffe1c5ec135dafb38c9303f78fdb244e4faa45565ffc0d955f2d69ef366c
+
+papers/R142.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.xml
+文件 SHA-256  9a16ae42c029774eb860764b01b5436d839a73017225bccb54e25ab008a2c9f1
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R142
+
+R142-F01   Fig. 1   方法与示意   figures/R142-F01.jpg
+PDF 第 4 页 · Fig. 1 / R142.xml #Fig1    
+
+R142-F02   Fig. 2   文档与其他   figures/R142-F02.jpg
+PDF 第 5 页 · Fig. 2 / R142.xml #Fig2    
+
+R142-F03   Fig. 3   文档与其他   figures/R142-F03.jpg
+PDF 第 6 页 · Fig. 3 / R142.xml #Fig3    
+
+R142-F04   Fig. 4   文档与其他   figures/R142-F04.jpg
+PDF 第 6 页 · Fig. 4 / R142.xml #Fig4    
+
+R142-F05   Fig. 5   文档与其他   figures/R142-F05.jpg
+PDF 第 8 页 · Fig. 5 / R142.xml #Fig5    
+
+R142-F06   Fig. 6   文档与其他   figures/R142-F06.jpg
+PDF 第 8 页 · Fig. 6 / R142.xml #Fig6    
+
+R142-F07   Fig. 7   文档与其他   figures/R142-F07.jpg
+PDF 第 9 页 · Fig. 7 / R142.xml #Fig7    
+
+R142-F08   Fig. 8   文档与其他   figures/R142-F08.jpg
+PDF 第 11 页 · Fig. 8 / R142.xml #Fig8    

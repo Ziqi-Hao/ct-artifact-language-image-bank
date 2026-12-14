@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R134  |  Fully automated image quality assessment based on deep learning for carotid computed tomography angiography: A multicenter study
+2025  Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)
+Fu, Wanyun / Ma, Zhangman / Yang, Zhiwen / Yu, Shufeng / Zhang, Yongsheng / Zhang, Xinsheng / Mei, Bozhe / Meng, Yu / Ma, Chune / Gong, Xiangyang
+10.1016/j.ejmp.2025.104990
+https://pubmed.ncbi.nlm.nih.gov/40347553/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  按中心和血管段设计外部评测，避免只比较单一站点。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X134A · PubMed 摘要 · METHODS · 第 2 段，字符 318–423
+An automated assessment model was developed using a training dataset consisting of 600 carotid CTA images.
+https://pubmed.ncbi.nlm.nih.gov/40347553/
+项目解读  按中心和血管段设计外部评测，避免只比较单一站点。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  f50866158ee31914b99b51cd669904d9bf4f397096fe540ba08a072c87d8483f

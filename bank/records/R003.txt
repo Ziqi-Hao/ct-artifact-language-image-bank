@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R003  |  A comprehensive review of CT artifact reduction: From traditional reduction techniques to deep learning methods
+2026  Computerized Medical Imaging and Graphics
+Chen, Kai / Wang, Yinuo / Ji, Shuya / Meng, Cai / Pan, Chao / Tang, Zhouping / Chen, Diansheng
+10.1016/j.compmedimag.2026.102728
+https://pubmed.ncbi.nlm.nih.gov/41747447/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  把环、金属、运动、散射作为查漏目录。原文侧重校正，不能据此把检测标签压成四类。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X003A · PubMed 摘要 · Abstract · 第 1 段，字符 423–501
+this review classifies CT artifacts into ring, metal, motion, and scatter types
+https://pubmed.ncbi.nlm.nih.gov/41747447/
+项目解读  把环、金属、运动、散射作为查漏目录。原文侧重校正，不能据此把检测标签压成四类。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  f08b973f6a75fa75ce6417fe9a951cc9475b12933fa749a1642849d96ef060ac

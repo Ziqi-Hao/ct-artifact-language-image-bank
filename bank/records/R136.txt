@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R136  |  Representation geometry and task performance in vision-language modeling for computed tomography enterography
+2026  Journal of medical imaging (Bellingham, Wash.)
+Minoccheri, Cristian / Wittrup, Emily / Najarian, Kayvan / Stidham, Ryan
+10.1117/1.JMI.13.6.064501
+https://pubmed.ncbi.nlm.nih.gov/43011715/
+获取状态  PDF 预印本  arXiv 2604.13021，题名与期刊版有差异，按作者和研究内容关联。
+记录批次  2026-12-13
+项目用途  检查向量邻近程度与具体任务得分的区别。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X136A · 预印本摘要 · arXiv 2604.13021 · PDF 第 1 页，Abstract
+the two aggregators emphasize different properties of the learned representation
+https://arxiv.org/pdf/2604.13021
+项目解读  检查向量邻近程度与具体任务得分的区别。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  01fe758f31ca3a33d64f1ed91627b59ebd6b3cc6b37bb3f38ccd4ea04aea2b81
+
+papers/R136.pdf
+https://arxiv.org/pdf/2604.13021
+文件 SHA-256  20db15d95c38d2afca5660c6fb1c5ab9bc76ef6e0e10d01c5853290438ace3d7

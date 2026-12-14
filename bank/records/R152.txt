@@ -1,0 +1,33 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R152  |  SimCSE: Simple Contrastive Learning of Sentence Embeddings
+2021  Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing
+Gao, Tianyu / Yao, Xingcheng / Chen, Danqi
+10.18653/v1/2021.emnlp-main.552
+https://aclanthology.org/2021.emnlp-main.552/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  构造保义正例和只变一项的矛盾例，相关但不互斥的表现不作硬负例。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X152A · PDF 摘要 · PDF 第 1 页，Abstract
+This paper presents SimCSE, a simple contrastive learning framework that greatly advances the state-of-the-art sentence embeddings.
+https://aclanthology.org/2021.emnlp-main.552.pdf
+项目解读  构造保义正例和只变一项的矛盾例，相关但不互斥的表现不作硬负例。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  ac884262e1af5f856cc4c2ee42b6ac215f54e76184911bd5505af85b103e580c
+
+papers/R152.pdf
+https://aclanthology.org/2021.emnlp-main.552.pdf
+文件 SHA-256  b6bb8b5d1356095a02aae8e5e41265fde03f8f02101972e338bad0b7715f12fc
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R152
+
+R152-F01   Figure 1   方法与示意   figures/R152-F01.png
+PDF 第 2 页 · Figure 1    
+
+R152-F02   Figure 2   图表与统计   figures/R152-F02.png
+PDF 第 4 页 · Figure 2    
+
+R152-F03   Figure 3   图表与统计   figures/R152-F03.png
+PDF 第 9 页 · Figure 3    

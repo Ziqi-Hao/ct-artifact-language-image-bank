@@ -1,0 +1,40 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R028  |  A comparative evaluation of CT global noise calculation methods for clinical image quality assessment
+2025  Journal of Applied Clinical Medical Physics
+Weaver, Charles M / Ge, Gary / Alsalihi, Alexander / Zhang, Jie
+10.1002/acm2.70288
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12521057/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把方法名、重建核、区域和是否用邻层作为测量元数据。缺少这些信息时不拼接数值标签。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X028A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 177–329；另见 XML 前言区
+However, the method for calculating global noise (GN) remains undefined, with references to the "Duke method" and "Wisconsin method" as possible options.
+https://pubmed.ncbi.nlm.nih.gov/41088536/
+项目解读  把方法名、重建核、区域和是否用邻层作为测量元数据。缺少这些信息时不拼接数值标签。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  4f5db2fad9e318aebda1fa73779996a51babb12d516ddadd17a1a8164ceedd9c
+
+papers/R028.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.pdf
+文件 SHA-256  be4a8e46dff2a47b6a80fcfc73586b16dff0e0201d27c2e1839f1e9c4e85671c
+
+papers/R028.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.xml
+文件 SHA-256  19dad2949aeba3de9d30563e583948f94ca4ac91ae53cda7f7108e582e5d1252
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R028
+
+R028-F01   FIGURE 1   混合图与标注   figures/R028-F01.jpg
+PDF 第 3 页 · FIGURE 1 / R028.xml #acm270288-fig-0001    
+
+R028-F02   FIGURE 2   图表与统计   figures/R028-F02.jpg
+PDF 第 6 页 · FIGURE 2 / R028.xml #acm270288-fig-0002    
+
+R028-F03   FIGURE 3   图表与统计   figures/R028-F03.jpg
+PDF 第 7 页 · FIGURE 3 / R028.xml #acm270288-fig-0003    
+
+R028-F04   FIGURE 4   图表与统计   figures/R028-F04.jpg
+PDF 第 8 页 · FIGURE 4 / R028.xml #acm270288-fig-0004    

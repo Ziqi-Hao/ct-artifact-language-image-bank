@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R019  |  Automatic Detection of Multiple Artifacts in Computed Tomography Images by Self-Attention Guided Vision Transformer
+2026  Journal of Imaging Informatics in Medicine
+Meng, Xiaolin / Cao, Heng / Li, Cheng / Wang, Yang / Liu, Manhua
+10.1007/s10278-026-01942-y
+https://pubmed.ncbi.nlm.nih.gov/41917243/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  适合作为 Track A 的论文对照。记录分类和定位的独立输出。摘要不能证明其标签与项目 8 组相同，也不证明激活图等同器官掩码。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X019A · PubMed 摘要 · Abstract · 第 1 段，字符 131–305
+This study presents a vision transformer (ViT)-based model for the simultaneous classification and localization of multiple artifacts in CT images across diverse body regions.
+https://pubmed.ncbi.nlm.nih.gov/41917243/
+项目解读  适合作为 Track A 的论文对照。记录分类和定位的独立输出。摘要不能证明其标签与项目 8 组相同，也不证明激活图等同器官掩码。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  f29c21cced598280522c3c9998db8f952084fa7388c01fffa313330b194bf16f

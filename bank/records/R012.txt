@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R012  |  Reduction of Contrast Material Dose and Artifacts by a Saline Flush Using a Double Power Injector in Helical CT of the Thorax
+2000  American Journal of Roentgenology
+Haage, Patrick / Schmitz-Rode, Thomas / Hübner, Dolores / Piroth, Werner / Günther, Rolf W.
+10.2214/ajr.174.4.1741049
+https://pubmed.ncbi.nlm.nih.gov/10749248/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  加入高亮静脉但邻近组织清楚的反例。将强化线索和亮线外伸分开描述，避免亮点一律归为金属。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X012A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 438–513
+Image artifacts and mediastinal and hilar depiction were graded and compared
+https://pubmed.ncbi.nlm.nih.gov/10749248/
+项目解读  加入高亮静脉但邻近组织清楚的反例。将强化线索和亮线外伸分开描述，避免亮点一律归为金属。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  7103327e41bbe87b2e35a9941ab946b8996c21fcfe39f2103d8a1cc9c2f651ce

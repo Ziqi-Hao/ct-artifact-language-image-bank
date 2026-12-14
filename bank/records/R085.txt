@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R085  |  Comparison of ring artifact correction methods for flat-detector CT
+2009  Physics in medicine and biology
+Prell, Daniel / Kyriakou, Yiannis / Kalender, Willi A
+10.1088/0031-9155/54/12/018
+https://pubmed.ncbi.nlm.nih.gov/19491452/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  记录探测器类型和旋转中心，保留设备差异。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 75 条。均未确认为逐句引文。
+
+X085A · PubMed 摘要 · Abstract · 第 1 段，字符 779–895
+Both post-processing methods efficiently reduce ring artifacts in the reconstructed images and improve image quality.
+https://pubmed.ncbi.nlm.nih.gov/19491452/
+项目解读  记录探测器类型和旋转中心，保留设备差异。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  def741c0c9fd72ab5b3396ff857acd15a65127c1a18789ca2475720cf3d1e01b

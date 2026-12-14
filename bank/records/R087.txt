@@ -1,0 +1,45 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R087  |  Syn2Real: synthesis of CT image ring artifacts for deep learning-based correction
+2025  Physics in medicine and biology
+Hein, Dennis / Holmin, Staffan / Prochazka, Vladimir / Yin, Zhye / Danielsson, Mats / Persson, Mats / Wang, Ge
+10.1088/1361-6560/adad2c
+https://pubmed.ncbi.nlm.nih.gov/39842097/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  借鉴模拟与真实输入的区分。将合成方法与文本标签来源分别登记。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 155 条。均未确认为逐句引文。
+
+X087A · PubMed 摘要 · Abstract · 第 1 段，字符 555–683；另见 PDF 第 2 页
+We develop 'Syn2Real,' a computationally efficient pipeline that generates realistic ring artifacts directly in the image domain.
+https://pubmed.ncbi.nlm.nih.gov/39842097/
+项目解读  借鉴模拟与真实输入的区分。将合成方法与文本标签来源分别登记。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  04a8ab7675ca0a09d542ab6b4a368bd85bcffc5d3ff1af6c97fadf760080012d
+
+papers/R087.pdf
+https://iopscience.iop.org/article/10.1088/1361-6560/adad2c/pdf
+文件 SHA-256  872fa628196f46ab782b8c575a87112252d592713b4d6ba3b4d803eedcea17f5
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R087
+
+R087-F01   Figure 1   体模与模拟   figures/R087-F01.png
+PDF 第 5 页 · Figure 1    V038
+
+R087-F02   Figure 2   体模与模拟   figures/R087-F02.png
+PDF 第 6 页 · Figure 2    V039
+
+R087-F03   Figure 3   体模与模拟   figures/R087-F03.png
+PDF 第 7 页 · Figure 3    
+
+R087-F04   Figure 4   CT 影像示例   figures/R087-F04.png
+PDF 第 8 页 · Figure 4    
+
+R087-F05   Figure 5   CT 影像示例   figures/R087-F05.png
+PDF 第 9 页 · Figure 5    
+
+R087-F06   Figure 6   CT 影像示例   figures/R087-F06.png
+PDF 第 10 页 · Figure 6    
+
+R087-F07   Figure 7   体模与模拟   figures/R087-F07.png
+PDF 第 11 页 · Figure 7    

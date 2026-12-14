@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R015  |  Partial ring artifact on cardiac CT: image presentation and clinical implication
+2011  The International Journal of Cardiovascular Imaging
+Tsai, Hsin-Yu / Chen, Min-Chi / Tsai, I-Chen / Chen, Clayton Chi-Chang
+10.1007/s10554-011-9862-x
+https://pubmed.ncbi.nlm.nih.gov/21503707/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  为残弧保留未知状态。结合旋转中心、邻层和显示范围复核，单个病例不能确定所有弧线的来源。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 80 条。均未确认为逐句引文。
+
+X015A · PubMed 摘要 · Abstract · 第 1 段，字符 194–315
+A partial ring artifact in cardiac CT has a unique pattern and has not been previously reported in real clinical practice.
+https://pubmed.ncbi.nlm.nih.gov/21503707/
+项目解读  为残弧保留未知状态。结合旋转中心、邻层和显示范围复核，单个病例不能确定所有弧线的来源。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  593dbf8d6e35f764a15b339eafab3de75db4c7f7d74d453adfa282f00911a8d6

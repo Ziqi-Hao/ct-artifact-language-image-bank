@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R004  |  Recognizing and Minimizing Artifacts at Dual-Energy CT
+2021  RadioGraphics
+Parakh, Anushri / An, Chansik / Lennartz, Simon / Rajiah, Prabhakar / Yeh, Benjamin M. / Simeone, Frank J. / Sahani, Dushyant V. / Kambadakone, Avinash R.
+10.1148/rg.2021200049
+https://pubmed.ncbi.nlm.nih.gov/33606565/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  让语料显式携带图像类型。把双能后处理异常放在独立扩展集，避免暗示常规平扫有同一表现。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X004A · PubMed 摘要 · Abstract · 第 1 段，字符 1364–1524
+They also provide a pictorial overview of the diagnostic pitfalls and outline strategies for mitigating or preventing the occurrence of artifacts, when possible.
+https://pubmed.ncbi.nlm.nih.gov/33606565/
+项目解读  让语料显式携带图像类型。把双能后处理异常放在独立扩展集，避免暗示常规平扫有同一表现。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d268160766420d9f6a9e4672c4c7903d362c927711f6df2d11514beec4adc38a

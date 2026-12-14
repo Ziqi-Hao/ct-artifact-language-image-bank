@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R049  |  Performance Evaluation of Computed Tomography Systems: The Report of AAPM Task Group 233
+2019  AAPM
+AAPM Task Group 233
+
+https://www.aapm.org/pubs/reports/RPT_233.pdf
+获取状态  全本 PDF  机构发布版。
+记录批次  2026-12-13
+项目用途  用来区分噪声大小、纹理、分辨率和目标可检测性。仪器评测量不能直接赋给描述性短句。
+实际关联  原型主题
+原型主题关联 190 条，候选复核 272 条。均未确认为逐句引文。
+
+X049A · 报告正文 · PDF 第 15 页，NPS 项
+Noise power spectrum (NPS) at defined noise levels
+https://www.aapm.org/pubs/reports/RPT_233.pdf
+项目解读  用来区分噪声大小、纹理、分辨率和目标可检测性。仪器评测量不能直接赋给描述性短句。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  f2c60d7f65754848ebb769044de8685450171e2316776195861c16061a753078
+
+books/49_TG233.pdf
+https://www.aapm.org/pubs/reports/RPT_233.pdf
+文件 SHA-256  9320e6543d0abeb0786b728e6d817a6fb06bd7e8738100c0bf89f38b755202f3

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R048  |  Computed Tomography: Physical Principles, Patient Care, Clinical Applications, and Quality Control, 5th Edition
+2022  Elsevier
+Seeram, Euclid
+9780323790635
+https://shop.elsevier.com/books/computed-tomography/seeram/978-0-323-79063-5
+获取状态  在线目录  仅目录，未取得书内正文。
+记录批次  2026-12-13
+项目用途  对照 Image Quality 与设备 Quality Control 的用语。建议将患者任务可用性、设备检测分开建词表。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X048A · 在线目录 · Elsevier · 目录第 21 章标题
+Quality Control for Computed Tomography Scanners
+https://shop.elsevier.com/books/computed-tomography/seeram/978-0-323-79063-5
+项目解读  对照 Image Quality 与设备 Quality Control 的用语。建议将患者任务可用性、设备检测分开建词表。
+限制  仅用于找章节或核对术语，不能引用未取得的正文。
+短摘 SHA-256  cd0a460f68e485443553baf775ed99ad396a96b4aab07533f5efacd9126f8ba7

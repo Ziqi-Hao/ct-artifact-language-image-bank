@@ -1,0 +1,34 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R026  |  Objective assessment of diagnostic image quality in CT scans: what radiologists and researchers need to know
+2025  Insights into Imaging
+Hoeijmakers, Eva J. I. / Martens, Bibi / Wildberger, Joachim E. / Flohr, Thomas G. / Jeukens, Cécile R. L. P. N.
+10.1186/s13244-025-02037-y
+https://link.springer.com/article/10.1186/s13244-025-02037-y
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把颗粒起伏、灰度分离和边缘锐度分别建字段。综述侧重进阶无参考方法，不支持从短句反推 SNR。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 342 条。均未确认为逐句引文。
+
+X026A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 1–135；另见 XML 前言区
+Quantifying diagnostic image quality (IQ) is not straightforward but essential for optimizing the balance between IQ and radiation dose
+https://pubmed.ncbi.nlm.nih.gov/40640444/
+项目解读  把颗粒起伏、灰度分离和边缘锐度分别建字段。综述侧重进阶无参考方法，不支持从短句反推 SNR。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  406a9a4c4be3800ec74c6a79b6a90ad1f028d859e04629c4c34d95df6258a6fe
+
+papers/R026.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.pdf
+文件 SHA-256  ffbebe6f7929047378ce2266ffa7928ad11a423524351ede164025884d1275d0
+
+papers/R026.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.xml
+文件 SHA-256  3155311bd4b0968201030208d077a09e026b7c21560111f0c87c404b7c28413d
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R026
+
+R026-F01   Fig. 1   方法与示意   figures/R026-F01.jpg
+PDF 第 3 页 · Fig. 1 / R026.xml #Fig1    
+
+R026-F02   Fig. 2   方法与示意   figures/R026-F02.jpg
+PDF 第 5 页 · Fig. 2 / R026.xml #Fig2    

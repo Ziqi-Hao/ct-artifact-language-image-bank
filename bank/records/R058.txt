@@ -1,0 +1,36 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R058  |  Quantification of metal artifacts in computed tomography: methodological considerations
+2020  Quantitative imaging in medicine and surgery
+Große Hokamp, Nils / Eck, Brendan / Siedek, Florian / Pinto Dos Santos, Daniel / Holz, Jasmin A / Maintz, David / Haneder, Stefan
+10.21037/qims.2020.04.03
+https://pubmed.ncbi.nlm.nih.gov/32489927/
+获取状态  网页正文  补充材料已排除，网页正文转纯文本。
+记录批次  2026-12-13
+项目用途  比较背景区域和条纹区定义，分开记录视觉分级与计算值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 120 条。均未确认为逐句引文。
+
+X058A · PubMed 摘要 · Abstract · 第 1 段，字符 103–220；另见 TXT
+This study evaluated their utility with regards to correspondence with visual artifact perception and reproducibility.
+https://pubmed.ncbi.nlm.nih.gov/32489927/
+项目解读  比较背景区域和条纹区定义，分开记录视觉分级与计算值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  7b9db5a7c0e2ef0c10db687123ebb4fb9a603cef57efed26ac57daa5e37d87ef
+
+papers/R058.txt
+https://qims.amegroups.org/article/view/41382/html
+文件 SHA-256  20707979fe2aead45fd2792f32b3cb00b6e036f9110da497caee77d9125e274f
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R058
+
+R058-F01   Figure 1   方法与示意   figures/R058-F01.png
+网页 · Figure 1    
+
+R058-F02   Figure 2   混合图与标注   figures/R058-F02.png
+网页 · Figure 2    
+
+R058-F03   Figure 3   体模与模拟   figures/R058-F03.png
+网页 · Figure 3    
+
+R058-F04   Figure 4   图表与统计   figures/R058-F04.png
+网页 · Figure 4    

@@ -1,0 +1,49 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R059  |  Photon-counting CT in Anterior Cervical Discectomy and Fusion: Improved Metal Artifact Reduction and Impact on Bone Fusion Assessment
+2026  Investigative radiology
+Abel, Frederik / Curti, Marco / Marth, Thomas / Marcus, Roy P / Farshad, Mazda / Sutter, Reto
+10.1097/RLI.0000000000001298
+https://pubmed.ncbi.nlm.nih.gov/42226485/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  为钉周条纹、骨界面和任务能否完成设不同字段。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 115 条。均未确认为逐句引文。
+
+X059A · PubMed 摘要 · CONCLUSIONS · 第 4 段，字符 549–737；另见 XML 前言区
+Therefore, a reconstruction-specific approach is recommended for the clinical evaluation of ACDF patients, balancing metal artifact reduction against diagnostic reliability for bone fusion.
+https://pubmed.ncbi.nlm.nih.gov/42226485/
+项目解读  为钉周条纹、骨界面和任务能否完成设不同字段。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b4b78af21462ddc00697755f62170fc1a5706c968c120502c1223c51cc5d477e
+
+papers/R059.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.pdf
+文件 SHA-256  502002c77589cd94f28274341f917e83bd7d39fcf06a1fd02ccfedb2e2fa6bba
+
+papers/R059.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.xml
+文件 SHA-256  12ae30a56c7e41f0d14cfb0e8e89493b6f8006b794a39474ceee19f00502b883
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R059
+
+R059-F01   FIGURE 1   CT 影像示例   figures/R059-F01.webp
+PDF 第 3 页 · FIGURE 1 / R059.xml #F1    
+
+R059-F02   FIGURE 2   CT 影像示例   figures/R059-F02.webp
+PDF 第 3 页 · FIGURE 2 / R059.xml #F2    
+
+R059-F03   FIGURE 3   CT 影像示例   figures/R059-F03.webp
+PDF 第 5 页 · FIGURE 3 / R059.xml #F3    
+
+R059-F04   FIGURE 4   CT 影像示例   figures/R059-F04.webp
+PDF 第 6 页 · FIGURE 4 / R059.xml #F4    
+
+R059-F05   FIGURE 5   CT 影像示例   figures/R059-F05.webp
+PDF 第 6 页 · FIGURE 5 / R059.xml #F5    
+
+R059-F06   FIGURE 6   CT 影像示例   figures/R059-F06.webp
+PDF 第 7 页 · FIGURE 6 / R059.xml #F6    V030
+
+R059-F07   FIGURE 7   图表与统计   figures/R059-F07.webp
+PDF 第 9 页 · FIGURE 7 / R059.xml #F7    

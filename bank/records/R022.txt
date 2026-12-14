@@ -1,0 +1,67 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R022  |  IQAGPT: computed tomography image quality assessment with vision-language and ChatGPT models
+2024  Visual Computing for Industry, Biomedicine, and Art
+Chen, Zhihao / Hu, Bin / Niu, Chuang / Chen, Tao / Li, Yuxin / Shan, Hongming / Wang, Ge
+10.1186/s42492-024-00171-w
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11300764/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  分别写噪声与保真度、小结构显示、病灶显著性、诊断信心。没有对应病灶可填不适用。该研究的四维四档与本项目暂拟三维不同。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 272 条。均未确认为逐句引文。
+
+X022A · PubMed 摘要 · Abstract · 第 1 段，字符 194–364；另见 XML 前言区
+Recently, large vision-language models (VLMs) that learn rich vision-language correlation from image-text pairs, like BLIP-2 and GPT-4, have been intensively investigated.
+https://pubmed.ncbi.nlm.nih.gov/39101954/
+项目解读  分别写噪声与保真度、小结构显示、病灶显著性、诊断信心。没有对应病灶可填不适用。该研究的四维四档与本项目暂拟三维不同。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  ef00d526407727e41b5bb4deffd59b57b3c3ae526c6d3669795d8e2be6568125
+
+papers/R022.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.pdf
+文件 SHA-256  2b45f4b230974810f6be9f98db4a06b2928c396f4389e87cbdc1a3fe92c62fe3
+
+papers/R022.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.xml
+文件 SHA-256  a35a2b736a1c7746123e6c8d5f4a1142bedc9d27c494403baeb49a084f224ef3
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R022
+
+R022-F01   Fig. 1   混合图与标注   figures/R022-F01.jpg
+PDF 第 3 页 · Fig. 1 / R022.xml #Fig1    
+
+R022-F02   Fig. 2   CT 影像示例   figures/R022-F02.jpg
+PDF 第 4 页 · Fig. 2 / R022.xml #Fig2    
+
+R022-F03   Fig. 3   图表与统计   figures/R022-F03.jpg
+PDF 第 5 页 · Fig. 3 / R022.xml #Fig3    
+
+R022-F04   Fig. 4   方法与示意   figures/R022-F04.jpg
+PDF 第 6 页 · Fig. 4 / R022.xml #Fig4    
+
+R022-F05   Fig. 5   混合图与标注   figures/R022-F05.jpg
+PDF 第 8 页 · Fig. 5 / R022.xml #Fig5    
+
+R022-F06   Fig. 6   方法与示意   figures/R022-F06.jpg
+PDF 第 9 页 · Fig. 6 / R022.xml #Fig6    
+
+R022-F07   Fig. 7   图表与统计   figures/R022-F07.jpg
+PDF 第 10 页 · Fig. 7 / R022.xml #Fig7    
+
+R022-F08   Fig. 8   图表与统计   figures/R022-F08.jpg
+PDF 第 11 页 · Fig. 8 / R022.xml #Fig8    
+
+R022-F09   Fig. 9   混合图与标注   figures/R022-F09.jpg
+PDF 第 12 页 · Fig. 9 / R022.xml #Fig9    
+
+R022-F10   Fig. 10   混合图与标注   figures/R022-F10.jpg
+PDF 第 12 页 · Fig. 10 / R022.xml #Fig10    
+
+R022-F11   Fig. 11   图表与统计   figures/R022-F11.jpg
+PDF 第 13 页 · Fig. 11 / R022.xml #Fig11    
+
+R022-F12   Fig. 12   图表与统计   figures/R022-F12.jpg
+PDF 第 14 页 · Fig. 12 / R022.xml #Fig12    
+
+R022-F13   Fig. 13   混合图与标注   figures/R022-F13.jpg
+PDF 第 14 页 · Fig. 13 / R022.xml #Fig13    

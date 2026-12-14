@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R065  |  Quantitative assessment of three vendor's metal artifact reduction techniques for CT imaging using a customized phantom
+2019  Computer assisted surgery (Abingdon, England)
+Chou, Ryan / Li, Jung-Hui / Ying, Liu-Kuo / Lin, Cheng-Hsun / Leung, Wan
+10.1080/24699322.2019.1649075
+https://pubmed.ncbi.nlm.nih.gov/31502481/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  对齐厂商、材料和体模，避免把算法名称写成视觉答案。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X065A · PubMed 摘要 · Abstract · 第 1 段，字符 424–504
+CT number accuracy, contrast-to-noise ratio, area of the metal rods in the images
+https://pubmed.ncbi.nlm.nih.gov/31502481/
+项目解读  对齐厂商、材料和体模，避免把算法名称写成视觉答案。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b0a9ac6cef44c80699c6a352e5acbbe35e1ab7476893740164118788f2515b8f

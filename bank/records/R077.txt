@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R077  |  CT metal artifact reduction method correcting for beam hardening and missing projections
+2012  Physics in medicine and biology
+Verburg, Joost M / Seco, Joao
+10.1088/0031-9155/57/9/2803
+https://pubmed.ncbi.nlm.nih.gov/22510753/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  允许同一金属物有多个候选机制，不强行单选。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X077A · PubMed 摘要 · Abstract · 第 1 段，字符 1–151
+We present and validate a computed tomography (CT) metal artifact reduction method that is effective for a wide spectrum of clinical implant materials.
+https://pubmed.ncbi.nlm.nih.gov/22510753/
+项目解读  允许同一金属物有多个候选机制，不强行单选。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  bd9c75c5cc6e70691e7464fd5d96a98844fbe80fad01b46a7f15c975cb718991

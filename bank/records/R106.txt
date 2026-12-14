@@ -1,0 +1,39 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R106  |  Phantom study for CT artifacts of dental titanium implants and zirconia upper structures: the effects of occlusal plane angle setting and SEMAR algorithm
+2024  Oral radiology
+Kitami, Ryoji / Izumi, Masahiro / Taniguchi, Motoe / Kozai, Yusuke / Sakurai, Takashi
+10.1007/s11282-023-00730-6
+https://pubmed.ncbi.nlm.nih.gov/38146041/
+获取状态  PDF 正文  机构库 PDF，含期刊 DOI。
+记录批次  2026-12-13
+项目用途  将材料、倾斜角和体模来源作为条件，别当临床严重度分级。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X106A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 1–125；另见 PDF 第 1 页
+The single-energy metal artifact reduction (SEMAR) algorithm effectively reduces metal artifacts in computed tomography (CT).
+https://pubmed.ncbi.nlm.nih.gov/38146041/
+项目解读  将材料、倾斜角和体模来源作为条件，别当临床严重度分级。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  adb15de0f40c096ae1f0f2fdf829b658201c784f766fef06ba1bf0d619ee5824
+
+papers/R106.pdf
+https://kdu.repo.nii.ac.jp/record/2000165/files/kou621_fulltext.pdf
+文件 SHA-256  1a6e43e3cb8ae80c2b01bd391bec3c9f9dc6ced5b8fd9a577db2780efe036a7c
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R106
+
+R106-F01   Fig. 1   体模与模拟   figures/R106-F01.png
+PDF 第 2 页 · Fig. 1    
+
+R106-F02   Fig. 2   体模与模拟   figures/R106-F02.png
+PDF 第 3 页 · Fig. 2    
+
+R106-F03   Fig. 3   体模与模拟   figures/R106-F03.png
+PDF 第 3 页 · Fig. 3    
+
+R106-F04   Fig. 4   体模与模拟   figures/R106-F04.png
+PDF 第 4 页 · Fig. 4    
+
+R106-F05   Fig. 5   体模与模拟   figures/R106-F05.png
+PDF 第 4 页 · Fig. 5    

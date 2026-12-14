@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R109  |  Estimating local noise power spectrum from a few FBP-reconstructed CT scans
+2016  Medical physics
+Zeng, Rongping / Gavrielides, Marios A / Petrick, Nicholas / Sahiner, Berkman / Li, Qin / Myers, Kyle J
+10.1118/1.4939061
+https://pubmed.ncbi.nlm.nih.gov/26745949/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  为局部与整幅噪声不一致的场景保留位置。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X109A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–133
+Traditional ways to estimate 2D CT noise power spectrum (NPS) involve an ensemble average of the power spectrums of many noisy scans.
+https://pubmed.ncbi.nlm.nih.gov/26745949/
+项目解读  为局部与整幅噪声不一致的场景保留位置。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d622640f515ac9ed11d62b5ffcc639d25cb7e51a97d6f906492f40fb25206238

@@ -1,0 +1,37 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R143  |  Weakly supervised language models for automated extraction of critical findings from radiology reports
+2025  NPJ digital medicine
+Das, Avisha / Talati, Ish A / Chaves, Juan Manuel Zambrano / Rubin, Daniel / Banerjee, Imon
+10.1038/s41746-025-01522-4
+https://pubmed.ncbi.nlm.nih.gov/40341617/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  保留弱标签来源和人工验证状态，不把自动提取直接升级为金标准。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X143A · PubMed 摘要 · Abstract · 第 1 段，字符 159–351；另见 XML 前言区
+Although challenging, advancements in natural language processing (NLP), particularly large language models (LLMs), now enable the automated identification of key findings from verbose reports.
+https://pubmed.ncbi.nlm.nih.gov/40341617/
+项目解读  保留弱标签来源和人工验证状态，不把自动提取直接升级为金标准。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  313a98fedb65ce9819259c91bc8c9a46c7cd02608b491a4312119e1a38e569a6
+
+papers/R143.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.pdf
+文件 SHA-256  f3f33ad9bfed62b3aac400c81fc22db641b9466070205f08927f3b4672ab4d4e
+
+papers/R143.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.xml
+文件 SHA-256  6f23a91d11dc1e0625d4fb914b6d8654958e5a45bc9ce39dc5477c559194c2f2
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R143
+
+R143-F01   Fig. 1   图表与统计   figures/R143-F01.jpg
+PDF 第 3 页 · Fig. 1 / R143.xml #Fig1    
+
+R143-F02   Fig. 2   图表与统计   figures/R143-F02.jpg
+PDF 第 3 页 · Fig. 2 / R143.xml #Fig2    
+
+R143-F03   Fig. 3   方法与示意   figures/R143-F03.jpg
+PDF 第 6 页 · Fig. 3 / R143.xml #Fig3    

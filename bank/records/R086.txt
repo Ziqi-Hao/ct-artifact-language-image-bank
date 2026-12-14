@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R086  |  An Unusual Cause of the Ring Artifact on Transaxial CT Images
+2016  Journal of nuclear medicine technology
+Jha, Ashish Kumar / Purandare, Nilendu C / Rangarajan, Venkatesh
+10.2967/jnmt.115.165175
+https://pubmed.ncbi.nlm.nih.gov/26471330/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  为形态相似、机制待定的例子保留复核选项。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 80 条。均未确认为逐句引文。
+
+X086A · PubMed 摘要 · Abstract · 第 1 段，字符 1–59
+Artifacts and image quality are two sides of the same coin.
+https://pubmed.ncbi.nlm.nih.gov/26471330/
+项目解读  为形态相似、机制待定的例子保留复核选项。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d82364d115271696994ced0888f1e4c9c22a9187cd686145c6ea6519f2d19694

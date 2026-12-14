@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R057  |  Peering through the glare: using dual-energy CT to overcome the problem of metal artefacts in bone radiology
+2014  Skeletal radiology
+Coupal, Tyler M / Mallinson, Paul I / McLaughlin, Patrick / Nicolaou, Savvas / Munk, Peter L / Ouellette, Hugue
+10.1007/s00256-013-1802-5
+https://pubmed.ncbi.nlm.nih.gov/24435711/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  加入材料和双能重建条件，不能把同一金属物的所有图都判为重度。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 120 条。均未确认为逐句引文。
+
+X057A · PubMed 摘要 · OBJECTIVE · 第 1 段，字符 110–271
+This article reviews the theory of dual-energy CT (DECT) and its ability to reduce metal artefact, thus enhancing the diagnostic value of musculoskeletal imaging.
+https://pubmed.ncbi.nlm.nih.gov/24435711/
+项目解读  加入材料和双能重建条件，不能把同一金属物的所有图都判为重度。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  c3cd6fd79ebd778b644a7df5579a18d816fbc2c20fb94647c47aa8563e7ac453

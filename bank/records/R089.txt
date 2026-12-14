@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R089  |  Stair-step artifacts in three-dimensional helical CT: an experimental study
+1994  Radiology
+Wang, G / Vannier, M W
+10.1148/radiology.191.1.8134601
+https://pubmed.ncbi.nlm.nih.gov/8134601/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  记录斜面朝向和重复台阶，和单次层间跳变对照。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 50 条。均未确认为逐句引文。
+
+X089A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–120
+Stair-step artifacts in helical computed tomography (CT) are associated with inclined surfaces in longitudinal sections.
+https://pubmed.ncbi.nlm.nih.gov/8134601/
+项目解读  记录斜面朝向和重复台阶，和单次层间跳变对照。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  5f724506da159f3e5177fab029b1b72c235b714ad1c9ab63a63700e157cb779f

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R137  |  Clinical Errors Within Radiology Reports Generated Using the Merlin Abdominal CT Vision-Language Foundation Model
+2026  AJR. American journal of roentgenology
+Lo, Patrick A / Photopoulos, Gregory / Ondrus, Martin / Li, Matthew D
+10.2214/AJR.26.36057
+https://pubmed.ncbi.nlm.nih.gov/43084268/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  拟定缺失、臆测、位置及否定错误的复核清单。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X137A · PubMed 附摘要 · OtherAbstract · 第 1 段，字符 139–253
+Thirty-one Merlin-generated reports contained major errors that were not present in the source radiologist reports.
+https://pubmed.ncbi.nlm.nih.gov/43084268/
+项目解读  拟定缺失、臆测、位置及否定错误的复核清单。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  2ed9988392ff1ed4ae5266d0de302de72c4a3505dc6b066d260f46d373c0856c

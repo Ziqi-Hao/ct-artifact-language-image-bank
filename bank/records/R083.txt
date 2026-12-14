@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R083  |  Adaptive automated sinogram normalization for ring artifacts suppression in CT
+2024  Optics express
+Kazimirov, Danil / Polevoy, Dmitry / Ingacheva, Anastasia / Chukalina, Marina / Nikolaev, Dmitry
+10.1364/OE.522941
+https://pubmed.ncbi.nlm.nih.gov/38858941/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  区分投影域的异常与重建图像中的圆环表现。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 155 条。均未确认为逐句引文。
+
+X083A · PubMed 摘要 · Abstract · 第 1 段，字符 1–100
+Ring artifacts pose a major barrier to obtaining precise reconstruction in computed tomography (CT).
+https://pubmed.ncbi.nlm.nih.gov/38858941/
+项目解读  区分投影域的异常与重建图像中的圆环表现。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  06984b5306d77babd07c81289643754a613dbfa04fd8c2d22b28db6f97b00694

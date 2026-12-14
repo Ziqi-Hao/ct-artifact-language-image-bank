@@ -1,0 +1,40 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R010  |  CT metal artifact reduction algorithms: Toward a framework for objective performance assessment
+2020  Medical Physics
+Vaishnav, J. Y. / Ghammraoui, B. / Leifer, M. / Zeng, R. / Jiang, L. / Myers, K. J.
+10.1002/mp.14231
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7496341/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  同一幅图可同时出现条纹变浅、细节丢失。设计描述时分开写两种变化，不从单个校正指标推出可用性。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 225 条。均未确认为逐句引文。
+
+X010A · PubMed 摘要 · CONCLUSION · 第 4 段，字符 1–147；另见 XML 前言区
+We laid out a phantom-based framework for objective assessment of how MAR impacts low-contrast detectability, that we tested on two MAR algorithms.
+https://pubmed.ncbi.nlm.nih.gov/32406534/
+项目解读  同一幅图可同时出现条纹变浅、细节丢失。设计描述时分开写两种变化，不从单个校正指标推出可用性。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d84eb7402da4f67492a2438fce52f7b7d01cd40ce44d8dfcb0ad00f902e01fed
+
+papers/R010.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.pdf
+文件 SHA-256  6e7d9bae481a254b83c2ef050e2bc994d0dd2fe3d39fe8d171de41adae9f73ce
+
+papers/R010.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.xml
+文件 SHA-256  8b7b60e6644d747e285a2873199e7374bbcd723f65c334130837afc4452c93f3
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R010
+
+R010-F01   Figure 1   体模与模拟   figures/R010-F01.jpg
+PDF 第 5 页 · Figure 1 / R010.xml #mp14231-fig-0001    
+
+R010-F02   Figure 2   图表与统计   figures/R010-F02.jpg
+PDF 第 7 页 · Figure 2 / R010.xml #mp14231-fig-0002    
+
+R010-F03   Figure 3   图表与统计   figures/R010-F03.jpg
+PDF 第 8 页 · Figure 3 / R010.xml #mp14231-fig-0003    
+
+R010-F04   Figure 4   体模与模拟   figures/R010-F04.jpg
+PDF 第 9 页 · Figure 4 / R010.xml #mp14231-fig-0004    

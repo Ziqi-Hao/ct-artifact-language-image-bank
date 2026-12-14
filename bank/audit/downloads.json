@@ -1,0 +1,4328 @@
+[
+ {
+  "id": 1,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/rg.246045065",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/rg.246045065",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 2,
+  "attempts": [
+   [
+    "https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2217/iim.12.13",
+    200
+   ],
+   [
+    "https://doi.org/10.2217/iim.12.13",
+    200
+   ],
+   [
+    "https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R002.txt",
+    "url": "https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html",
+    "sha": "e63a83077709ae3005df60451b3bc71a4cc370a8d685dc83f789b8457b31b839",
+    "pages": null,
+    "rel": "papers/R002.txt"
+   }
+  ],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 3,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.compmedimag.2026.102728",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.compmedimag.2026.102728",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 4,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7924411.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7924411.1/PMC7924411.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7924411.1/PMC7924411.1.xml",
+    404
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/rg.2021200049",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/rg.2021200049",
+    403
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7924411/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7924411/",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7924411/unicode",
+    429
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7924411/",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7924411/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC7924411/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7924411/",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7924411/",
+    null
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7924411/"
+ },
+ {
+  "id": 5,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.nic.2022.01.001",
+    200
+   ],
+   [
+    "https://www.sciencedirect.com/science/article/am/pii/S1052514922000016",
+    403
+   ],
+   [
+    "https://doi.org/10.1016/j.nic.2022.01.001",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.sciencedirect.com/science/article/am/pii/S1052514922000016",
+    "https://doi.org/10.1016/j.nic.2022.01.001",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://www.sciencedirect.com/science/article/am/pii/S1052514922000016"
+ },
+ {
+  "id": 6,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/rg.2016160079",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/rg.2016160079",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 7,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6975108.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC6975108.1/PMC6975108.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC6975108.1/PMC6975108.1.xml",
+    404
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6975108/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://www.ajnr.org/content/ajnr/40/11/1973.full.pdf",
+    403
+   ],
+   [
+    "https://www.ajnr.org/content/40/11/1973.full.pdf",
+    403
+   ],
+   [
+    "https://www.ajnr.org/content/ajnr/40/11/1973.full.pdf",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6975108/unicode",
+    429
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6975108/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC6975108/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "s2": "http://www.ajnr.org/content/ajnr/40/11/1973.full.pdf"
+ },
+ {
+  "id": 8,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7971535.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R008.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.pdf",
+    "sha": "6574f1f475241b647737c3bbbec63d859c59bc9ba7082a9afbe7bf7fe51f8569",
+    "pages": 15,
+    "rel": "papers/R008.pdf"
+   },
+   {
+    "file": "R008.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7971535.1/PMC7971535.1.xml",
+    "sha": "cdd30f5ab7d724fd838a6475ab56d1ecd0cf65ada839a57bb2904d420111e033",
+    "pages": null,
+    "rel": "papers/R008.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 9,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11302826.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R009.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.pdf",
+    "sha": "5faa56f20dfe6db43cb0c9e1c8890e1a8fb24dc29ccea96307eb7840f5a1945d",
+    "pages": 9,
+    "rel": "papers/R009.pdf"
+   },
+   {
+    "file": "R009.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11302826.1/PMC11302826.1.xml",
+    "sha": "526fc831204f53117641773b7e572eb8f9611e41887fee552b51000b03511bb1",
+    "pages": null,
+    "rel": "papers/R009.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 10,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7496341.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R010.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.pdf",
+    "sha": "6e7d9bae481a254b83c2ef050e2bc994d0dd2fe3d39fe8d171de41adae9f73ce",
+    "pages": 12,
+    "rel": "papers/R010.pdf"
+   },
+   {
+    "file": "R010.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7496341.1/PMC7496341.1.xml",
+    "sha": "8b7b60e6644d747e285a2873199e7374bbcd723f65c334130837afc4452c93f3",
+    "pages": null,
+    "rel": "papers/R010.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 11,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9733770.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R011.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.pdf",
+    "sha": "40d91836e2bc7b5b1a1ed8d54167709cc1e8403b03a3722287600413d07ecf56",
+    "pages": 13,
+    "rel": "papers/R011.pdf"
+   },
+   {
+    "file": "R011.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9733770.1/PMC9733770.1.xml",
+    "sha": "473d4faf12ec0d1a57446e61e0f3b57ae98d08fbd12dfba1e6a3a36ce23823b7",
+    "pages": null,
+    "rel": "papers/R011.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 12,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/ajr.174.4.1741049",
+    200
+   ],
+   [
+    "https://doi.org/10.2214/ajr.174.4.1741049",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 13,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/ajr.141.1.183",
+    200
+   ],
+   [
+    "https://www.ajronline.org/doi/pdf/10.2214/ajr.141.1.183",
+    403
+   ],
+   [
+    "https://doi.org/10.2214/ajr.141.1.183",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.ajronline.org/doi/pdf/10.2214/ajr.141.1.183",
+    "https://doi.org/10.2214/ajr.141.1.183",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://www.ajronline.org/doi/pdf/10.2214/ajr.141.1.183"
+ },
+ {
+  "id": 14,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.16938",
+    200
+   ],
+   [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mp.16938",
+    403
+   ],
+   [
+    "https://doi.org/10.1002/mp.16938",
+    403
+   ],
+   [
+    "https://aapm.onlinelibrary.wiley.com/doi/pdf/10.1002/mp.16938",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mp.16938",
+    "http://dx.doi.org/10.1002/mp.16938",
+    "cc-by-nc-nd"
+   ]
+  ],
+  "oa_status": "hybrid",
+  "s2": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mp.16938"
+ },
+ {
+  "id": 15,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10554-011-9862-x.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s10554-011-9862-x",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s10554-011-9862-x",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10554-011-9862-x.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 16,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.2828403",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.2828403",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 17,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.3233/xst-211109",
+    200
+   ],
+   [
+    "https://doi.org/10.3233/xst-211109",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 18,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.ejmp.2026.105829",
+    200
+   ],
+   [
+    "https://www.physicamedica.com/article/S1120-1797(26)00116-X/pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1016/j.ejmp.2026.105829",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.physicamedica.com/article/S1120-1797(26)00116-X/pdf",
+    "https://doi.org/10.1016/j.ejmp.2026.105829",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "hybrid",
+  "s2": "https://www.physicamedica.com/article/S1120-1797(26)00116-X/pdf"
+ },
+ {
+  "id": 19,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=7807651.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/7807651.1/7807651.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/7807651.1/7807651.1.xml",
+    404
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10278-026-01942-y.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s10278-026-01942-y",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s10278-026-01942-y",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10278-026-01942-y.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 20,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9371218.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R020.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.pdf",
+    "sha": "5acfd19544b7a2f622118dc64aac863b79b5f58822a0db4c23b15c4c24b680d0",
+    "pages": 11,
+    "rel": "papers/R020.pdf"
+   },
+   {
+    "file": "R020.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9371218.1/PMC9371218.1.xml",
+    "sha": "6453d64ea9e142c0428d4e02ae84221e1457cb6d22dfa4ef2b70de650f58c5ad",
+    "pages": null,
+    "rel": "papers/R020.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 21,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/978-3-031-59091-7_2.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R021.pdf",
+    "url": "https://link.springer.com/content/pdf/10.1007/978-3-031-59091-7_2.pdf",
+    "sha": "788ebe7386badb222608065d7c7007a50f013087ab2ab443efbb83ac065ea492",
+    "pages": 12,
+    "rel": "papers/R021.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 22,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11300764.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R022.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.pdf",
+    "sha": "2b45f4b230974810f6be9f98db4a06b2928c396f4389e87cbdc1a3fe92c62fe3",
+    "pages": 17,
+    "rel": "papers/R022.pdf"
+   },
+   {
+    "file": "R022.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11300764.1/PMC11300764.1.xml",
+    "sha": "a35a2b736a1c7746123e6c8d5f4a1142bedc9d27c494403baeb49a084f224ef3",
+    "pages": null,
+    "rel": "papers/R022.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 23,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.media.2024.103343",
+    200
+   ],
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1361841524002688/pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1016/j.media.2024.103343",
+    200
+   ],
+   [
+    "https://dsp.tecnalia.com/bitstreams/963c9661-b219-4fae-9f97-666f2532d967/download",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R023.pdf",
+    "url": "https://dsp.tecnalia.com/bitstreams/963c9661-b219-4fae-9f97-666f2532d967/download",
+    "sha": "80fe663f30536b5c60fb0579a5a283dcf309d14aff04b83dfae6d7e3c5ede9e4",
+    "pages": 16,
+    "rel": "papers/R023.pdf"
+   }
+  ],
+  "oa": [
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1361841524002688/pdf",
+    "https://doi.org/10.1016/j.media.2024.103343",
+    "cc-by"
+   ],
+   [
+    null,
+    "https://hdl.handle.net/11556/10400",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "hybrid"
+ },
+ {
+  "id": 24,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.jacr.2025.11.002",
+    200
+   ],
+   [
+    "https://www.jacr.org/article/S1546-1440(25)00649-0/pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1016/j.jacr.2025.11.002",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.jacr.org/article/S1546-1440(25)00649-0/pdf",
+    "https://doi.org/10.1016/j.jacr.2025.11.002",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": ""
+ },
+ {
+  "id": 25,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/rli.0000000000001062",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/rli.0000000000001062",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 26,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12246289.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R026.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.pdf",
+    "sha": "ffbebe6f7929047378ce2266ffa7928ad11a423524351ede164025884d1275d0",
+    "pages": 13,
+    "rel": "papers/R026.pdf"
+   },
+   {
+    "file": "R026.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12246289.1/PMC12246289.1.xml",
+    "sha": "3155311bd4b0968201030208d077a09e026b7c21560111f0c87c404b7c28413d",
+    "pages": null,
+    "rel": "papers/R026.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 27,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/ajr.14.13613",
+    200
+   ],
+   [
+    "https://doi.org/10.2214/ajr.14.13613",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 28,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12521057.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R028.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.pdf",
+    "sha": "be4a8e46dff2a47b6a80fcfc73586b16dff0e0201d27c2e1839f1e9c4e85671c",
+    "pages": 9,
+    "rel": "papers/R028.pdf"
+   },
+   {
+    "file": "R028.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12521057.1/PMC12521057.1.xml",
+    "sha": "19dad2949aeba3de9d30563e583948f94ca4ac91ae53cda7f7108e582e5d1252",
+    "pages": null,
+    "rel": "papers/R028.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 29,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.12729",
+    200
+   ],
+   [
+    "https://doi.org/10.1002/mp.12729",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 30,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1109/siu71813.2026.11636632",
+    200
+   ],
+   [
+    "https://doi.org/10.1109/siu71813.2026.11636632",
+    202
+   ],
+   [
+    "https://acikerisim.fsm.edu.tr/bitstreams/6b21e265-61be-4f00-9b1c-d13fdfd55e62/download",
+    200
+   ],
+   [
+    "https://acikerisim.fsm.edu.tr/server/api/core/bitstreams/6b21e265-61be-4f00-9b1c-d13fdfd55e62/content",
+    401
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://acikerisim.fsm.edu.tr/bitstreams/6b21e265-61be-4f00-9b1c-d13fdfd55e62/download",
+    "cc-by-nc-nd"
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://acikerisim.fsm.edu.tr/bitstreams/6b21e265-61be-4f00-9b1c-d13fdfd55e62/download"
+ },
+ {
+  "id": 31,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10477177.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10477177.1/PMC10477177.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10477177.1/PMC10477177.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R031.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10477177.1/PMC10477177.1.pdf",
+    "sha": "341cf7abe82cc61cb4630c6d97ba074e53050d5b6b7e9f99116a2081a88ce8c0",
+    "pages": 12,
+    "rel": "papers/R031.pdf"
+   },
+   {
+    "file": "R031.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10477177.1/PMC10477177.1.xml",
+    "sha": "63af0ddd3d4eb447af59b12b915fb4b80fca060ab18f7cc59a523763ac0a0efb",
+    "pages": null,
+    "rel": "papers/R031.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 32,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13658014.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R032.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.pdf",
+    "sha": "9cf8114cca016c0622f734ca3555164024210b40955d1f4dae35ee51ac03ef60",
+    "pages": 34,
+    "rel": "papers/R032.pdf"
+   },
+   {
+    "file": "R032.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13658014.1/PMC13658014.1.xml",
+    "sha": "cf50e8089eae0a10dfec841af791d14347e5519ce68b3b248b744d744568f6b4",
+    "pages": null,
+    "rel": "papers/R032.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 33,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12513997.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R033.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.pdf",
+    "sha": "6ec2e6645d5738feb325a5bdc215f2dc39a80165800edf16c7fdc0ec55eb34f3",
+    "pages": 12,
+    "rel": "papers/R033.pdf"
+   },
+   {
+    "file": "R033.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12513997.1/PMC12513997.1.xml",
+    "sha": "4f35cabcf6956c4f0088e5601f68750f1d3aab0741cba94c82c6d07ca9f0f7c5",
+    "pages": null,
+    "rel": "papers/R033.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 34,
+  "attempts": [
+   [
+    "https://aclanthology.org/2024.findings-acl.765.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R034.pdf",
+    "url": "https://aclanthology.org/2024.findings-acl.765.pdf",
+    "sha": "f12ee4c791506a465a26b402626dc2f8d6149460517c85acf0910b28b56860ae",
+    "pages": 14,
+    "rel": "papers/R034.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 35,
+  "attempts": [
+   [
+    "https://aclanthology.org/2024.emnlp-main.836.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R035.pdf",
+    "url": "https://aclanthology.org/2024.emnlp-main.836.pdf",
+    "sha": "476e4625a0a3a2583a778b7314ec4fb1f9fb8e30d0da96af03179b4961920bdc",
+    "pages": 16,
+    "rel": "papers/R035.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 36,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8051452.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8051452.1/PMC8051452.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8051452.1/PMC8051452.1.xml",
+    404
+   ],
+   [
+    "https://www.ajnr.org/content/34/8/1626.full.pdf",
+    403
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.3174/ajnr.a3433",
+    200
+   ],
+   [
+    "https://doi.org/10.3174/ajnr.a3433",
+    403
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8051452/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://www.ajnr.org/content/ajnr/34/8/1626.full.pdf",
+    403
+   ],
+   [
+    "https://www.ajnr.org/content/ajnr/34/8/1626.full.pdf",
+    403
+   ],
+   [
+    "https://www.ajnr.org/content/ajnr/34/8/1626.full.pdf",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8051452/unicode",
+    429
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8051452/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8051452/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "http://www.ajnr.org/content/ajnr/34/8/1626.full.pdf",
+    "https://doi.org/10.3174/ajnr.a3433",
+    null
+   ],
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8051452/",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "http://www.ajnr.org/content/ajnr/34/8/1626.full.pdf"
+ },
+ {
+  "id": 37,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8511518.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R037.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.pdf",
+    "sha": "51507bd62c9a1086d93988a038189e4041274c62a3405af10687bfb9e6fc3a15",
+    "pages": 6,
+    "rel": "papers/R037.pdf"
+   },
+   {
+    "file": "R037.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.xml",
+    "sha": "c9fdd1a349667c1881eb6c6043655d7671ca66d7ff8f4150e46e83ec2b9312c2",
+    "pages": null,
+    "rel": "papers/R037.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 38,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9797159.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R038.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.pdf",
+    "sha": "e4adb3ae1c18ad6941a5852f14bc7ba052b5cc47083b1b677e98b93645edb4aa",
+    "pages": 7,
+    "rel": "papers/R038.pdf"
+   },
+   {
+    "file": "R038.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.xml",
+    "sha": "b2800209fecf439708abee528e17b9ee198c43619a5eba365f54ff1897a0ab31",
+    "pages": null,
+    "rel": "papers/R038.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 39,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1177/0846537120920530",
+    200
+   ],
+   [
+    "https://doi.org/10.1177/0846537120920530",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 40,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC4752234.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R040.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.pdf",
+    "sha": "f13e624b8b435c688bcb9089066b831c72eda75030bd30d99091f420d49f50d1",
+    "pages": 11,
+    "rel": "papers/R040.pdf"
+   },
+   {
+    "file": "R040.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4752234.1/PMC4752234.1.xml",
+    "sha": "02b48dcf023cf6d221de0334cabec226aa4992cdd0bc972e12c20a4c6044b205",
+    "pages": null,
+    "rel": "papers/R040.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 41,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.compmedimag.2003.09.001",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.compmedimag.2003.09.001",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 42,
+  "attempts": [
+   [
+    "https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R042.pdf",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Alhamoud_Vision-Language_Models_Do_Not_Understand_Negation_CVPR_2025_paper.pdf",
+    "sha": "53e789ba291015d0e157c80baa80fc8489eb1a92b3fe57f06559584545016696",
+    "pages": 11,
+    "rel": "papers/R042.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 43,
+  "attempts": [
+   [
+    "https://www.cttacn.org.cn/cn/article/pdf/preview/22712.pdf",
+    200
+   ],
+   [
+    "https://cttacn.org.cn/cn/article/pdf/preview/22712.pdf",
+    "ReadTimeout"
+   ],
+   [
+    "https://www.cttacn.org.cn/article/pdf/preview/22712.pdf",
+    200
+   ],
+   [
+    "https://www.cttacn.org.cn/cn/article/pdf/preview/22712.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": []
+ },
+ {
+  "id": 52,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/rg.243035502",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/rg.243035502",
+    403
+   ],
+   [
+    "https://ir.ymlib.yonsei.ac.kr/handle/22282913/111171",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://ir.ymlib.yonsei.ac.kr/handle/22282913/111171",
+    "cc-by-nc-nd"
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://ir.ymlib.yonsei.ac.kr/handle/22282913/111171"
+ },
+ {
+  "id": 53,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10140-013-1125-9.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s10140-013-1125-9",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s10140-013-1125-9",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s10140-013-1125-9.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 54,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/rg.240247",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/rg.240247",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 55,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/ajr.161.6.8249723",
+    200
+   ],
+   [
+    "https://www.ajronline.org/doi/pdf/10.2214/ajr.161.6.8249723",
+    403
+   ],
+   [
+    "https://doi.org/10.2214/ajr.161.6.8249723",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.ajronline.org/doi/pdf/10.2214/ajr.161.6.8249723",
+    "https://doi.org/10.2214/ajr.161.6.8249723",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://www.ajronline.org/doi/pdf/10.2214/ajr.161.6.8249723"
+ },
+ {
+  "id": 56,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.ejrad.2019.108733",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.ejrad.2019.108733",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 57,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00256-013-1802-5.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s00256-013-1802-5",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s00256-013-1802-5",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00256-013-1802-5.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 58,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC7242301.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7242301.1/PMC7242301.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC7242301.1/PMC7242301.1.xml",
+    404
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.21037/qims.2020.04.03",
+    200
+   ],
+   [
+    "https://qims.amegroups.com/article/viewFile/41382/pdf",
+    200
+   ],
+   [
+    "https://doi.org/10.21037/qims.2020.04.03",
+    200
+   ],
+   [
+    "https://qims.amegroups.org/article/view/41382/pdf",
+    200
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7242301/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://qims.amegroups.org/article/view/41382/html",
+    200
+   ],
+   [
+    "https://qims.amegroups.org/article/view/41382/pdf",
+    200
+   ],
+   [
+    "https://fp.amegroups.cn/cms/b58190d41af19ad6958fabc23822874c/qims.2020.04.03-1.pdf",
+    "待核标题或页数"
+   ],
+   [
+    "https://qims.amegroups.org/article/view/41382/pdf",
+    200
+   ],
+   [
+    "https://qims.amegroups.org/article/view/41382/pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R058.txt",
+    "url": "https://qims.amegroups.org/article/view/41382/html",
+    "sha": "20707979fe2aead45fd2792f32b3cb00b6e036f9110da497caee77d9125e274f",
+    "pages": null,
+    "rel": "papers/R058.txt"
+   }
+  ],
+  "oa": [
+   [
+    "https://qims.amegroups.com/article/viewFile/41382/pdf",
+    "https://doi.org/10.21037/qims.2020.04.03",
+    "cc-by-nc-nd"
+   ],
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7242301/",
+    null
+   ]
+  ],
+  "oa_status": "diamond",
+  "s2": "https://qims.amegroups.com/article/viewFile/41382/pdf"
+ },
+ {
+  "id": 59,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13833053.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R059.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.pdf",
+    "sha": "502002c77589cd94f28274341f917e83bd7d39fcf06a1fd02ccfedb2e2fa6bba",
+    "pages": 12,
+    "rel": "papers/R059.pdf"
+   },
+   {
+    "file": "R059.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13833053.1/PMC13833053.1.xml",
+    "sha": "12ae30a56c7e41f0d14cfb0e8e89493b6f8006b794a39474ceee19f00502b883",
+    "pages": null,
+    "rel": "papers/R059.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 60,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/RLI.0000000000001036",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/RLI.0000000000001036",
+    403
+   ],
+   [
+    "https://doi.org/10.5167/uzh-238558",
+    200
+   ],
+   [
+    "https://www.zora.uzh.ch/id/eprint/238558/",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.5167/uzh-238558",
+    null
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://doi.org/10.5167/uzh-238558"
+ },
+ {
+  "id": 61,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10667386.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R061.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.pdf",
+    "sha": "cadaad8c56dbf776e08f29028800d9d125a27e1dda1df38811e107935628d6cf",
+    "pages": 10,
+    "rel": "papers/R061.pdf"
+   },
+   {
+    "file": "R061.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.xml",
+    "sha": "e76cb1640bd7d8ea84803df381ad78f870f35ccf62c811ba5d961f03bcb9cbb5",
+    "pages": null,
+    "rel": "papers/R061.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 62,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12187092.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R062.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.pdf",
+    "sha": "5dfc326086f6b0134ef41590d87015973c7cdae874f58b8f5b3b491f7862d4f1",
+    "pages": 11,
+    "rel": "papers/R062.pdf"
+   },
+   {
+    "file": "R062.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12187092.1/PMC12187092.1.xml",
+    "sha": "0b111e797b3c95a756c832daee7b142d7f0629f078fbeb80bf3c977ea213ff58",
+    "pages": null,
+    "rel": "papers/R062.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 63,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12149702.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R063.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.pdf",
+    "sha": "239972c5bcb4c6ecc71b6b784230c705d35544fae2f93d964e2be6d982cbc309",
+    "pages": 11,
+    "rel": "papers/R063.pdf"
+   },
+   {
+    "file": "R063.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.xml",
+    "sha": "2acfd27bac9d8094ec9650039861a9d05fcc01ef2132de556437f5227578db60",
+    "pages": null,
+    "rel": "papers/R063.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 64,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10277293.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R064.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.pdf",
+    "sha": "7debaa3cd58b809e8f59fa89195cabe051c161abf7d0106e8bc1bcc93d5a5510",
+    "pages": 5,
+    "rel": "papers/R064.pdf"
+   },
+   {
+    "file": "R064.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.xml",
+    "sha": "32361138e0d37e2ada2932b027f1c4301056759314d62bd7696b7d98e5664fb5",
+    "pages": null,
+    "rel": "papers/R064.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 65,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1080/24699322.2019.1649075",
+    200
+   ],
+   [
+    "https://www.tandfonline.com/doi/pdf/10.1080/24699322.2019.1649075",
+    403
+   ],
+   [
+    "https://doi.org/10.1080/24699322.2019.1649075",
+    403
+   ],
+   [
+    "https://www.tandfonline.com/doi/pdf/10.1080/24699322.2019.1649075?needAccess=true",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.tandfonline.com/doi/pdf/10.1080/24699322.2019.1649075",
+    "https://doi.org/10.1080/24699322.2019.1649075",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "gold",
+  "s2": "https://www.tandfonline.com/doi/pdf/10.1080/24699322.2019.1649075"
+ },
+ {
+  "id": 66,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9885504.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R066.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.pdf",
+    "sha": "506d039998a88df8b9a87e52d32ebbd7ee7aabf980fc19d5c3137d979b668650",
+    "pages": 11,
+    "rel": "papers/R066.pdf"
+   },
+   {
+    "file": "R066.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9885504.1/PMC9885504.1.xml",
+    "sha": "c12d437c296e8c716d452160f3334c5c699713a74aac9c272d7ba607ca8a2eb7",
+    "pages": null,
+    "rel": "papers/R066.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 67,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/RCT.0000000000000736",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/RCT.0000000000000736",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 68,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC2795151.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R068.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.pdf",
+    "sha": "168e716bc1b32c89070a2fbff93e573ce98b7157b8304d1a6e3d528a8ac1d76c",
+    "pages": 11,
+    "rel": "papers/R068.pdf"
+   },
+   {
+    "file": "R068.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2795151.1/PMC2795151.1.xml",
+    "sha": "21ec7514966b61f5cfc010ac1392072c8a88b311b00a159d99d1ccc502b05c12",
+    "pages": null,
+    "rel": "papers/R068.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 69,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.4790695",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.4790695",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 70,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.4795133",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.4795133",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 71,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC2672181.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R071.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.pdf",
+    "sha": "062e24d34ef2bff818e4f405a8d55491e79d20440f0d234be4868d0a3f8bbdba",
+    "pages": 9,
+    "rel": "papers/R071.pdf"
+   },
+   {
+    "file": "R071.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2672181.1/PMC2672181.1.xml",
+    "sha": "619c6084e1dc22b94c73ea2ebb755b108fb82c765876fcd54a317bf395b1bbde",
+    "pages": null,
+    "rel": "papers/R071.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 72,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9955317.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R072.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.pdf",
+    "sha": "60fc54af8c721d8a1b183666e4cd38980d2d2f98889d50d0d8ffb24743c3c951",
+    "pages": 10,
+    "rel": "papers/R072.pdf"
+   },
+   {
+    "file": "R072.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.xml",
+    "sha": "702e23124a0f9634fb327b203fad3b1e1e00baaa7a08ef7efe4df38df8ff2780",
+    "pages": null,
+    "rel": "papers/R072.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 73,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10840999.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10840999.319/PMC10840999.319.xml",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/1361-6560/ad1b6a",
+    200
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840999/pdf/nihms-1957086.pdf",
+    403
+   ]
+  ],
+  "files": [
+   {
+    "file": "R073.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10840999.319/PMC10840999.319.xml",
+    "sha": "2cd9a69e79c9b9bd63e119cf928695e2a06435374e2db18b7f94257e7ab96e1f",
+    "pages": null,
+    "rel": "papers/R073.xml"
+   }
+  ],
+  "oa": [
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10840999/pdf/nihms-1957086.pdf",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/10840999",
+    null
+   ]
+  ],
+  "oa_status": "green"
+ },
+ {
+  "id": 74,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.3233/XST-221176",
+    200
+   ],
+   [
+    "https://doi.org/10.3233/XST-221176",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 75,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.clinimag.2015.04.007",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.clinimag.2015.04.007",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 76,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/1361-6560/aaca14",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/aaca14/pdf",
+    200
+   ],
+   [
+    "https://doi.org/10.1088/1361-6560/aaca14",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/aaca14/pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/aaca14/pdf",
+    "https://doi.org/10.1088/1361-6560/aaca14",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://iopscience.iop.org/article/10.1088/1361-6560/aaca14/pdf"
+ },
+ {
+  "id": 77,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/0031-9155/57/9/2803",
+    200
+   ],
+   [
+    "https://doi.org/10.1088/0031-9155/57/9/2803",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/0031-9155/57/9/2803/pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 78,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1111/1754-9485.13363",
+    200
+   ],
+   [
+    "https://doi.org/10.1111/1754-9485.13363",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 79,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.ejmp.2023.102599",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.ejmp.2023.102599",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 80,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9239489.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R080.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.pdf",
+    "sha": "5558e79f3f72a56b34d5a72cfd7570951f686dd24626e69e9c377a285083c25b",
+    "pages": 25,
+    "rel": "papers/R080.pdf"
+   },
+   {
+    "file": "R080.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.xml",
+    "sha": "5b2508b2af4035feefd0ec98fb38cbd86caba2d6879378bb6b4b0ca9abc37446",
+    "pages": null,
+    "rel": "papers/R080.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 81,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1364/OE.22.013380",
+    200
+   ],
+   [
+    "https://doi.org/10.1364/OE.22.013380",
+    200
+   ],
+   [
+    "https://doi.org/10.1364/oe.22.013380",
+    200
+   ],
+   [
+    "https://opg.optica.org/oe/fulltext.cfm?uri=oe-22-013380",
+    200
+   ],
+   [
+    "https://pdfs.semanticscholar.org/656f/5b5aabc58e9c8b8754f1dccc7f480eb83c4b.pdf",
+    202
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.1364/oe.22.013380",
+    "other-oa"
+   ]
+  ],
+  "oa_status": "gold",
+  "s2": "https://doi.org/10.1364/oe.22.013380"
+ },
+ {
+  "id": 82,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/1361-6560/acfa60",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/acfa60/pdf",
+    200
+   ],
+   [
+    "https://doi.org/10.1088/1361-6560/acfa60",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/acfa60/pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/acfa60/pdf",
+    "https://doi.org/10.1088/1361-6560/acfa60",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://iopscience.iop.org/article/10.1088/1361-6560/acfa60/pdf"
+ },
+ {
+  "id": 83,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1364/OE.522941",
+    200
+   ],
+   [
+    "https://doi.org/10.1364/OE.522941",
+    200
+   ],
+   [
+    "https://doi.org/10.1364/oe.522941",
+    200
+   ],
+   [
+    "https://opg.optica.org/oe/fulltext.cfm?uri=oe-522941",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.1364/oe.522941",
+    "other-oa"
+   ]
+  ],
+  "oa_status": "gold",
+  "s2": "https://doi.org/10.1364/oe.522941"
+ },
+ {
+  "id": 84,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.16225",
+    200
+   ],
+   [
+    "https://doi.org/10.1002/mp.16225",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 85,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/0031-9155/54/12/018",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/0031-9155/54/12/018/pdf",
+    200
+   ],
+   [
+    "https://doi.org/10.1088/0031-9155/54/12/018",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/0031-9155/54/12/018/pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://iopscience.iop.org/article/10.1088/0031-9155/54/12/018/pdf",
+    "https://doi.org/10.1088/0031-9155/54/12/018",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://iopscience.iop.org/article/10.1088/0031-9155/54/12/018/pdf"
+ },
+ {
+  "id": 86,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2967/jnmt.115.165175",
+    200
+   ],
+   [
+    "https://tech.snmjournals.org/content/jnmt/44/3/214.full.pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.2967/jnmt.115.165175",
+    200
+   ],
+   [
+    "https://tech.snmjournals.org/content/jnmt/44/3/214.full.pdf",
+    403
+   ],
+   [
+    "https://cris.maastrichtuniversity.nl/en/publications/7edcaf04-3ad1-4297-b97c-6d9f181a8e7a",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://tech.snmjournals.org/content/jnmt/44/3/214.full.pdf",
+    "https://doi.org/10.2967/jnmt.115.165175",
+    null
+   ],
+   [
+    null,
+    "https://cris.maastrichtuniversity.nl/en/publications/7edcaf04-3ad1-4297-b97c-6d9f181a8e7a",
+    "other-oa"
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://tech.snmjournals.org/content/jnmt/44/3/214.full.pdf"
+ },
+ {
+  "id": 87,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/1361-6560/adad2c",
+    200
+   ],
+   [
+    "https://doi.org/10.1088/1361-6560/adad2c",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/1361-6560/adad2c/pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R087.pdf",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6560/adad2c/pdf",
+    "sha": "872fa628196f46ab782b8c575a87112252d592713b4d6ba3b4d803eedcea17f5",
+    "pages": 14,
+    "rel": "papers/R087.pdf"
+   }
+  ],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.1088/1361-6560/adad2c",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "hybrid"
+ },
+ {
+  "id": 88,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11827681.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R088.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.pdf",
+    "sha": "f209238e7c3a410644b3eb27d1f32ae3df32cc3454090f74621b7b9af4644e06",
+    "pages": 7,
+    "rel": "papers/R088.pdf"
+   },
+   {
+    "file": "R088.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.xml",
+    "sha": "52aaea45139c46ac2a5047c950b6a4929ea01398b0e34371dec6061718baca13",
+    "pages": null,
+    "rel": "papers/R088.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 89,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/radiology.191.1.8134601",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/radiology.191.1.8134601",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 90,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/radiology.216.1.r00jn13185",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/radiology.216.1.r00jn13185",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 91,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.598606",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.598606",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 92,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/00004728-199901000-00001",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/00004728-199901000-00001",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 93,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/00004728-198102000-00026",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/00004728-198102000-00026",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 94,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.13299",
+    200
+   ],
+   [
+    "https://doi.org/10.1002/mp.13299",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 95,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1088/2057-1976/ac47fc",
+    200
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1088/2057-1976/ac47fc/pdf",
+    429
+   ],
+   [
+    "https://doi.org/10.1088/2057-1976/ac47fc",
+    429
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://iopscience.iop.org/article/10.1088/2057-1976/ac47fc/pdf",
+    "https://doi.org/10.1088/2057-1976/ac47fc",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://iopscience.iop.org/article/10.1088/2057-1976/ac47fc/pdf"
+ },
+ {
+  "id": 96,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1109/IEMBS.2007.4352937",
+    200
+   ],
+   [
+    "https://doi.org/10.1109/IEMBS.2007.4352937",
+    202
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed"
+ },
+ {
+  "id": 97,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8362147.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R097.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.pdf",
+    "sha": "5e0c72d5433a62b2f342b2476e3c5d0d7098d2c20099f2dcbdd27acfa1beef16",
+    "pages": 12,
+    "rel": "papers/R097.pdf"
+   },
+   {
+    "file": "R097.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8362147.1/PMC8362147.1.xml",
+    "sha": "0975389789ca3cec8da7327f8f5578e5f6e192276ab3bddb8d8ef99ed0d75e31",
+    "pages": null,
+    "rel": "papers/R097.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 98,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC5357182.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357182.1/PMC5357182.1.xml",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00261-016-0978-2.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s00261-016-0978-2",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R098.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5357182.1/PMC5357182.1.xml",
+    "sha": "295a30c5ee3f826a52d9403e3f1db6389e1400149114b66d5a5f73412e2c8f5d",
+    "pages": null,
+    "rel": "papers/R098.xml"
+   }
+  ],
+  "oa": [
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357182/",
+    null
+   ]
+  ],
+  "oa_status": "green"
+ },
+ {
+  "id": 99,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12625779.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R099.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.pdf",
+    "sha": "f1ca16240182f276e73e3f5079cb13aa1ba1120f87cb0d64d04a96bbf334b925",
+    "pages": 20,
+    "rel": "papers/R099.pdf"
+   },
+   {
+    "file": "R099.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12625779.1/PMC12625779.1.xml",
+    "sha": "808bba0f281684359e4729475f24dc26d0158859d15009479e54ed88b7fcc4a5",
+    "pages": null,
+    "rel": "papers/R099.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 100,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11109228.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11109228.1/PMC11109228.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11109228.1/PMC11109228.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R100.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11109228.1/PMC11109228.1.pdf",
+    "sha": "4abb1ad8b2a176da79f57617b8f5452aff38b7e43298d4af6b04a2c665bed2cd",
+    "pages": 11,
+    "rel": "papers/R100.pdf"
+   },
+   {
+    "file": "R100.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11109228.1/PMC11109228.1.xml",
+    "sha": "8c4cb521e163140507d17ddd8d4200bf6bc8c6cc924510381afb11bce33dfa25",
+    "pages": null,
+    "rel": "papers/R100.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 101,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC5689876.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R101.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.pdf",
+    "sha": "3002b800b3eaf6dd840834f633f9b36ba6f8d2aff325faabe97c1b8f67976ecf",
+    "pages": 9,
+    "rel": "papers/R101.pdf"
+   },
+   {
+    "file": "R101.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5689876.1/PMC5689876.1.xml",
+    "sha": "73de32bc829e60177ad21ab36bf407e0ff058749fb0b8fffcb780660095e9cc6",
+    "pages": null,
+    "rel": "papers/R101.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 102,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.acra.2023.04.007",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.acra.2023.04.007",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 103,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/RLI.0000000000000967",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/RLI.0000000000000967",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 104,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/AJR.21.26772",
+    200
+   ],
+   [
+    "https://doi.org/10.2214/AJR.21.26772",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 105,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC5714095.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R105.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.pdf",
+    "sha": "548b7c8bf69a790cbf9a8371fb53798cadd44d2c5649d2506bb001f186ceb7ac",
+    "pages": 8,
+    "rel": "papers/R105.pdf"
+   },
+   {
+    "file": "R105.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.xml",
+    "sha": "a5c8f5e54739ab129026471b33035ea1ddf6b79b3d4919107253eb33da63759d",
+    "pages": null,
+    "rel": "papers/R105.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 106,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s11282-023-00730-6.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s11282-023-00730-6",
+    200
+   ],
+   [
+    "https://kdu.repo.nii.ac.jp/record/2000165/files/kou621_fulltext.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R106.pdf",
+    "url": "https://kdu.repo.nii.ac.jp/record/2000165/files/kou621_fulltext.pdf",
+    "sha": "1a6e43e3cb8ae80c2b01bd391bec3c9f9dc6ced5b8fd9a577db2780efe036a7c",
+    "pages": 8,
+    "rel": "papers/R106.pdf"
+   }
+  ],
+  "oa": [
+   [
+    "https://kdu.repo.nii.ac.jp/record/2000165/files/kou621_fulltext.pdf",
+    "https://kdu.repo.nii.ac.jp/records/2000165",
+    null
+   ]
+  ],
+  "oa_status": "green"
+ },
+ {
+  "id": 107,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.14635",
+    200
+   ],
+   [
+    "https://doi.org/10.1002/mp.14635",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 108,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.16963",
+    200
+   ],
+   [
+    "https://doi.org/10.1002/mp.16963",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 109,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.4939061",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.4939061",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 110,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/RLI.0000000000000312",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/RLI.0000000000000312",
+    403
+   ],
+   [
+    "https://www.zora.uzh.ch/handle/20.500.14742/120824",
+    200
+   ],
+   [
+    "https://www.zora.uzh.ch/id/eprint/125634/",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://www.zora.uzh.ch/handle/20.500.14742/120824",
+    "other-oa"
+   ],
+   [
+    null,
+    "https://doi.org/10.5167/uzh-125634",
+    null
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://www.zora.uzh.ch/handle/20.500.14742/120824"
+ },
+ {
+  "id": 111,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9291315.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R111.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.pdf",
+    "sha": "ea1c9098a5438253143b78c53d5e7b25b0b1418c9485dbfd9f92f19ab90d5e90",
+    "pages": 10,
+    "rel": "papers/R111.pdf"
+   },
+   {
+    "file": "R111.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9291315.1/PMC9291315.1.xml",
+    "sha": "d9040f78d407d15fb1c0da447ad6099f369926d494f1b49cf4a65ad6f40f3bc7",
+    "pages": null,
+    "rel": "papers/R111.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 112,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1002/mp.13040",
+    200
+   ],
+   [
+    "https://epublications.marquette.edu/context/bioengin_fac/article/1612/viewcontent/GilatSchmidt_12116.pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1002/mp.13040",
+    403
+   ],
+   [
+    "https://epublications.marquette.edu/bioengin_fac/598",
+    200
+   ],
+   [
+    "https://epublications.marquette.edu/cgi/viewcontent.cgi?article=1612&context=bioengin_fac",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://epublications.marquette.edu/context/bioengin_fac/article/1612/viewcontent/GilatSchmidt_12116.pdf",
+    "https://epublications.marquette.edu/bioengin_fac/598",
+    null
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://epublications.marquette.edu/context/bioengin_fac/article/1612/viewcontent/GilatSchmidt_12116.pdf"
+ },
+ {
+  "id": 113,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1118/1.4752209",
+    200
+   ],
+   [
+    "https://doi.org/10.1118/1.4752209",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 114,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.ejmp.2024.103337",
+    200
+   ],
+   [
+    "https://www.physicamedica.com/article/S1120179724001327/pdf",
+    403
+   ],
+   [
+    "https://iris.unil.ch/bitstreams/16c5c251-460d-4e6b-9460-13d1338ecb7b/download",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.ejmp.2024.103337",
+    200
+   ],
+   [
+    "https://serval.unil.ch/notice/serval:BIB_2B572F1FDAAC",
+    200
+   ],
+   [
+    "https://iris.unil.ch/handle/iris/102912",
+    200
+   ],
+   [
+    "https://iris.unil.ch/server/api/core/bitstreams/16c5c251-460d-4e6b-9460-13d1338ecb7b/content",
+    200
+   ],
+   [
+    "https://serval.unil.ch/resource/serval%3ABIB_2B572F1FDAAC.P001/REF.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.physicamedica.com/article/S1120179724001327/pdf",
+    "https://doi.org/10.1016/j.ejmp.2024.103337",
+    "cc-by"
+   ],
+   [
+    "https://iris.unil.ch/bitstreams/16c5c251-460d-4e6b-9460-13d1338ecb7b/download",
+    "https://serval.unil.ch/notice/serval:BIB_2B572F1FDAAC",
+    "cc-by"
+   ],
+   [
+    null,
+    "https://iris.unil.ch/handle/iris/102912",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "hybrid",
+  "s2": "https://www.physicamedica.com/article/S1120179724001327/pdf"
+ },
+ {
+  "id": 115,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2174/1573405618666220816160544",
+    200
+   ],
+   [
+    "https://doi.org/10.2174/1573405618666220816160544",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 116,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.diii.2022.05.007",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.diii.2022.05.007",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.1016/j.diii.2022.05.007",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://doi.org/10.1016/j.diii.2022.05.007"
+ },
+ {
+  "id": 117,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8794993.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R117.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.pdf",
+    "sha": "aada1f87616c3006818e0cac453265fd7f5e737ef8602fc74d7e5967b0c3ed3c",
+    "pages": 11,
+    "rel": "papers/R117.pdf"
+   },
+   {
+    "file": "R117.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.xml",
+    "sha": "97308978eda07c373cb45d07327b2f8cab12c52f9e4735c7b9c80c528b731828",
+    "pages": null,
+    "rel": "papers/R117.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 118,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8794946.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R118.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.pdf",
+    "sha": "1621855d01bff81a62258d9ff49d3d9e654cf53495d6a6e7e0d56d6314a8ef44",
+    "pages": 9,
+    "rel": "papers/R118.pdf"
+   },
+   {
+    "file": "R118.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.xml",
+    "sha": "7229ab888e5ade978503ca85bcaa0903afdd3dd2b71cb89e113db54a2313a7f7",
+    "pages": null,
+    "rel": "papers/R118.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 119,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11008424.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11008424.319/PMC11008424.319.xml",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1117/12.3008777",
+    200
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11008424/pdf/nihms-1979353.pdf",
+    403
+   ]
+  ],
+  "files": [
+   {
+    "file": "R119.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11008424.319/PMC11008424.319.xml",
+    "sha": "0f0d1464eddf1af4dd4acec47473cb435b579a0161662602bcfa30ec37114c1a",
+    "pages": null,
+    "rel": "papers/R119.xml"
+   }
+  ],
+  "oa": [
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11008424/pdf/nihms-1979353.pdf",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/11008424",
+    null
+   ]
+  ],
+  "oa_status": "green"
+ },
+ {
+  "id": 120,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11116128.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11116128.1/PMC11116128.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11116128.1/PMC11116128.1.xml",
+    404
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1117/1.JMI.11.S1.S12803",
+    200
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116128/pdf/JMI-011-S12803.pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1117/1.JMI.11.S1.S12803",
+    200
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11116128/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11116128/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11116128/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116128/",
+    403
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11116128/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC11116128/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116128/",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116128/pdf/JMI-011-S12803.pdf",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/11116128",
+    null
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11116128/pdf/JMI-011-S12803.pdf"
+ },
+ {
+  "id": 121,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00247-019-04561-8.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s00247-019-04561-8",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s00247-019-04561-8",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00247-019-04561-8.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 122,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11213789.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R122.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.pdf",
+    "sha": "065a7ef1e6d0e5230e7af218a7fe04b9766b2ad7bd873fe0865586f417967b5a",
+    "pages": 10,
+    "rel": "papers/R122.pdf"
+   },
+   {
+    "file": "R122.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11213789.1/PMC11213789.1.xml",
+    "sha": "5641824c138c2fa1727389681a82500ba43c0b6e89ef70909730eb7ebfd08044",
+    "pages": null,
+    "rel": "papers/R122.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 123,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC6757090.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC6757090.1/PMC6757090.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC6757090.1/PMC6757090.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R123.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6757090.1/PMC6757090.1.pdf",
+    "sha": "152cfb9544857140b35ed9f0c7fcb89bf9b0021cfb7a87d3cb642e67a19ba385",
+    "pages": 11,
+    "rel": "papers/R123.pdf"
+   },
+   {
+    "file": "R123.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6757090.1/PMC6757090.1.xml",
+    "sha": "64bb9ea4096000500a6a5365d7fe1515a0b3fe82b5f9c0aebcb4ac51b4b047ca",
+    "pages": null,
+    "rel": "papers/R123.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 124,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8807451.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R124.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.pdf",
+    "sha": "5dab16268e84f3366ff49c4cbc975ac34e04b8c2c281026315a75ad336134a79",
+    "pages": 12,
+    "rel": "papers/R124.pdf"
+   },
+   {
+    "file": "R124.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.xml",
+    "sha": "68f9101f0dd3cfd93c7489182958487a7c72c18833a5e58976355441b99a7908",
+    "pages": null,
+    "rel": "papers/R124.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 125,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1097/RLI.0000000000000954",
+    200
+   ],
+   [
+    "https://doi.org/10.1097/RLI.0000000000000954",
+    403
+   ],
+   [
+    "https://cris.maastrichtuniversity.nl/en/publications/f5f77e10-3c3f-484a-9fef-541158414a28",
+    403
+   ],
+   [
+    "https://research.tue.nl/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf",
+    403
+   ],
+   [
+    "https://research.tue.nl/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf",
+    403
+   ],
+   [
+    "https://pure.tue.nl/ws/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R125.pdf",
+    "url": "https://pure.tue.nl/ws/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf",
+    "sha": "c3e82b4d531b9ce68998620e775faf10c82b2d0993c30361ebf3b726a0a89783",
+    "pages": 8,
+    "rel": "papers/R125.pdf"
+   }
+  ],
+  "oa": [
+   [
+    null,
+    "https://cris.maastrichtuniversity.nl/en/publications/f5f77e10-3c3f-484a-9fef-541158414a28",
+    "other-oa"
+   ],
+   [
+    null,
+    "https://research.tue.nl/files/305698088/A_New_Algorithm_for_Automatically_Calculating.2.pdf",
+    "other-oa"
+   ]
+  ],
+  "oa_status": "green",
+  "s2": "https://cris.maastrichtuniversity.nl/en/publications/f5f77e10-3c3f-484a-9fef-541158414a28"
+ },
+ {
+  "id": 126,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00330-021-08410-x.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s00330-021-08410-x",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s00330-021-08410-x",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00330-021-08410-x.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 127,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10252999.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10252999.1/PMC10252999.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10252999.1/PMC10252999.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R127.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10252999.1/PMC10252999.1.pdf",
+    "sha": "42b63f2de32a75de46285bfe4d87ed74d2711d32d071432da0164be4a1caaf4c",
+    "pages": 12,
+    "rel": "papers/R127.pdf"
+   },
+   {
+    "file": "R127.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10252999.1/PMC10252999.1.xml",
+    "sha": "0e33ef5433b47c99a5cc73d145d69545c43bb3359061049d8f057c9bdf3b297b",
+    "pages": null,
+    "rel": "papers/R127.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 128,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9299323.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R128.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.pdf",
+    "sha": "a705259dea24705bea35b88b77d5e31ece567794f7348558d179b4bee0d5e548",
+    "pages": 18,
+    "rel": "papers/R128.pdf"
+   },
+   {
+    "file": "R128.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9299323.1/PMC9299323.1.xml",
+    "sha": "052aa8b56b13e2fba5ddb1e4a9fde84a67e013f61a57ea7c506e54c9e8bdb048",
+    "pages": null,
+    "rel": "papers/R128.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 129,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1109/EMBC53108.2024.10782438",
+    200
+   ],
+   [
+    "https://doi.org/10.1109/EMBC53108.2024.10782438",
+    202
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 130,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10701985.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R130.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.pdf",
+    "sha": "4a0dad240bfd58dd5d776df22b76bfd21b3b3fe4dc392b7ae2ea4d152e700b8a",
+    "pages": 25,
+    "rel": "papers/R130.pdf"
+   },
+   {
+    "file": "R130.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10701985.1/PMC10701985.1.xml",
+    "sha": "47d5537b351d601d45c4082755fa9076ea465cde6f8e7b80b5b5550de09d64f9",
+    "pages": null,
+    "rel": "papers/R130.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 131,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12387721.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R131.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.pdf",
+    "sha": "03b55ccf34469de83bb02f1f28e25c239fefb2a4f8a78f0f61283a6f9594e963",
+    "pages": 18,
+    "rel": "papers/R131.pdf"
+   },
+   {
+    "file": "R131.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.xml",
+    "sha": "cb291b76ab43fceee148efcf39dade3449a1ccfcdefe046d4c25832cdbfe2982",
+    "pages": null,
+    "rel": "papers/R131.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 132,
+  "attempts": [
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00330-022-09233-0.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1007/s00330-022-09233-0",
+    200
+   ],
+   [
+    "https://doi.org/10.1007/s00330-022-09233-0",
+    200
+   ],
+   [
+    "https://link.springer.com/content/pdf/10.1007/s00330-022-09233-0.pdf",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 133,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10963826.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R133.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.pdf",
+    "sha": "9916adc4142951a52b9963bd48631c9a1dafd9910a46ab969c7f1129eaf762c7",
+    "pages": 15,
+    "rel": "papers/R133.pdf"
+   },
+   {
+    "file": "R133.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10963826.1/PMC10963826.1.xml",
+    "sha": "f668eda29967dd6940bd84572de45e413fdf602503ceb16ef26a533e018788e3",
+    "pages": null,
+    "rel": "papers/R133.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 134,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.ejmp.2025.104990",
+    200
+   ],
+   [
+    "https://doi.org/10.1016/j.ejmp.2025.104990",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 135,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12255762.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R135.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.pdf",
+    "sha": "08bc8bfa3aa1248ded2f0c35e97fa4b9a8d6b205790e310d98b818a13321e4f6",
+    "pages": 15,
+    "rel": "papers/R135.pdf"
+   },
+   {
+    "file": "R135.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.xml",
+    "sha": "c8014e18b62f2b899a3e9ed727b0089158c0e6f5afb1679d184a55c66c9d68ef",
+    "pages": null,
+    "rel": "papers/R135.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 136,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13749121.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13749121.1/PMC13749121.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13749121.1/PMC13749121.1.xml",
+    404
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1117/1.JMI.13.6.064501",
+    200
+   ],
+   [
+    "https://arxiv.org/pdf/2604.13021",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R136.pdf",
+    "url": "https://arxiv.org/pdf/2604.13021",
+    "sha": "20db15d95c38d2afca5660c6fb1c5ab9bc76ef6e0e10d01c5853290438ace3d7",
+    "pages": 19,
+    "rel": "papers/R136.pdf"
+   }
+  ],
+  "oa": [
+   [
+    null,
+    "https://doi.org/10.1117/1.jmi.13.6.064501",
+    "cc-by"
+   ],
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13749121/",
+    "cc-by"
+   ],
+   [
+    "https://arxiv.org/pdf/2604.13021",
+    "https://arxiv.org/abs/2604.13021",
+    null
+   ]
+  ],
+  "oa_status": "hybrid"
+ },
+ {
+  "id": 137,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.2214/AJR.26.36057",
+    200
+   ],
+   [
+    "https://doi.org/10.2214/AJR.26.36057",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 138,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC13082451.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC13082451.1/PMC13082451.1.xml",
+    200
+   ],
+   [
+    "https://www.nature.com/articles/s41586-026-10181-8.pdf",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1038/s41586-026-10181-8",
+    200
+   ],
+   [
+    "https://www.researchsquare.com/article/rs-4546309/latest.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R138.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13082451.1/PMC13082451.1.xml",
+    "sha": "3b83a4375e28e9319556e758c935de32085733dc60f44b5f4cae084eceb618b8",
+    "pages": null,
+    "rel": "papers/R138.xml"
+   },
+   {
+    "file": "R138.pdf",
+    "url": "https://www.researchsquare.com/article/rs-4546309/latest.pdf",
+    "sha": "247886a482be25031111ce03d7bb548756bb756d0daf18c8c556b632ce3991d0",
+    "pages": 32,
+    "rel": "papers/R138.pdf"
+   }
+  ],
+  "oa": [
+   [
+    "https://www.researchsquare.com/article/rs-4546309/latest.pdf",
+    "https://doi.org/10.21203/rs.3.rs-4546309/v1",
+    "cc-by"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13082451/pdf/nihms-2154622.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13082451/",
+    null
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11230513/pdf/nihpp-rs4546309v1.pdf",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/11230513",
+    "cc-by"
+   ],
+   [
+    "https://arxiv.org/pdf/2406.06512",
+    "http://arxiv.org/abs/2406.06512",
+    "cc-by"
+   ]
+  ],
+  "oa_status": "green"
+ },
+ {
+  "id": 139,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.artmed.2024.102814",
+    200
+   ],
+   [
+    "https://www.sciencedirect.com/science/article/pii/S0933365724000563/pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1016/j.artmed.2024.102814",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.sciencedirect.com/science/article/pii/S0933365724000563/pdf",
+    "https://doi.org/10.1016/j.artmed.2024.102814",
+    "cc-by-nc"
+   ]
+  ],
+  "oa_status": "hybrid",
+  "s2": "https://www.sciencedirect.com/science/article/pii/S0933365724000563/pdf"
+ },
+ {
+  "id": 140,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC11344824.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11344824.1/PMC11344824.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC11344824.1/PMC11344824.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R140.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11344824.1/PMC11344824.1.pdf",
+    "sha": "8d0c9dd3972a7f87535e6bc380c33986b61be0f91d4cb0fae438c905859fb329",
+    "pages": 12,
+    "rel": "papers/R140.pdf"
+   },
+   {
+    "file": "R140.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11344824.1/PMC11344824.1.xml",
+    "sha": "bacf93dbbebe3b3851d7060d442fe82264688db69013ccbfa57a4289195f9e76",
+    "pages": null,
+    "rel": "papers/R140.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 141,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10791738.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R141.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.pdf",
+    "sha": "8b87426c9750a71ce2c45b0cb2fe2c91c1cd8fb3fc2aaf724b78aa4a8d9d5f18",
+    "pages": 8,
+    "rel": "papers/R141.pdf"
+   },
+   {
+    "file": "R141.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.xml",
+    "sha": "a79ff1adbe8455f9b808e58d3eef5f3aa27f4641785f3e820f812e687d41497e",
+    "pages": null,
+    "rel": "papers/R141.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 142,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC9576130.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R142.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.pdf",
+    "sha": "12a3ffe1c5ec135dafb38c9303f78fdb244e4faa45565ffc0d955f2d69ef366c",
+    "pages": 14,
+    "rel": "papers/R142.pdf"
+   },
+   {
+    "file": "R142.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9576130.2/PMC9576130.2.xml",
+    "sha": "9a16ae42c029774eb860764b01b5436d839a73017225bccb54e25ab008a2c9f1",
+    "pages": null,
+    "rel": "papers/R142.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 143,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC12062347.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R143.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.pdf",
+    "sha": "f3f33ad9bfed62b3aac400c81fc22db641b9466070205f08927f3b4672ab4d4e",
+    "pages": 9,
+    "rel": "papers/R143.pdf"
+   },
+   {
+    "file": "R143.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12062347.1/PMC12062347.1.xml",
+    "sha": "6f23a91d11dc1e0625d4fb914b6d8654958e5a45bc9ce39dc5477c559194c2f2",
+    "pages": null,
+    "rel": "papers/R143.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 144,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1006/jbin.2001.1029",
+    200
+   ],
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1532046401910299/pdf",
+    403
+   ],
+   [
+    "https://doi.org/10.1006/jbin.2001.1029",
+    200
+   ]
+  ],
+  "files": [],
+  "oa": [
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1532046401910299/pdf",
+    "https://doi.org/10.1006/jbin.2001.1029",
+    null
+   ]
+  ],
+  "oa_status": "bronze",
+  "s2": "https://www.sciencedirect.com/science/article/pii/S1532046401910299/pdf"
+ },
+ {
+  "id": 145,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC2757457.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC2757457.1/PMC2757457.1.xml",
+    200
+   ],
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1016/j.jbi.2009.05.002",
+    200
+   ],
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1532046409000744/pdf",
+    403
+   ]
+  ],
+  "files": [
+   {
+    "file": "R145.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC2757457.1/PMC2757457.1.xml",
+    "sha": "bf8635f33e1bad4a9b16acf0c5c1fb4a60f22e74d9acd33a27caaa5416a80c28",
+    "pages": null,
+    "rel": "papers/R145.xml"
+   }
+  ],
+  "oa": [
+   [
+    "https://www.sciencedirect.com/science/article/pii/S1532046409000744/pdf",
+    "https://doi.org/10.1016/j.jbi.2009.05.002",
+    null
+   ],
+   [
+    null,
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2757457/",
+    null
+   ]
+  ],
+  "oa_status": "bronze"
+ },
+ {
+  "id": 146,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC5961822.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5961822.1/PMC5961822.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC5961822.1/PMC5961822.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R146.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5961822.1/PMC5961822.1.pdf",
+    "sha": "7b1f0799340f8aba244024b7ca391ccc18059394786fa35d58b9cd5966446a02",
+    "pages": 9,
+    "rel": "papers/R146.pdf"
+   },
+   {
+    "file": "R146.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5961822.1/PMC5961822.1.xml",
+    "sha": "f08d4e91540bc7ef17ea5e504b6fc35ace6d8541ffca9699eec70c2b5a4789d0",
+    "pages": null,
+    "rel": "papers/R146.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 147,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10499844.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R147.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.pdf",
+    "sha": "9854f7d4da0c1bbc08bafce2bb95f1381d4e2823731d75a167e275e765e63142",
+    "pages": 12,
+    "rel": "papers/R147.pdf"
+   },
+   {
+    "file": "R147.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10499844.1/PMC10499844.1.xml",
+    "sha": "9ae22c641256857397187bdf0150b741de7896c0afc4269c46d81e26b4ba3d21",
+    "pages": null,
+    "rel": "papers/R147.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 148,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC10844188.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.pdf",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.xml",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R148.pdf",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.pdf",
+    "sha": "c443a30edeac0239f089e74adfc8e52a4fd47f472e8531187a0d31916bcfe30c",
+    "pages": 12,
+    "rel": "papers/R148.pdf"
+   },
+   {
+    "file": "R148.xml",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.xml",
+    "sha": "faf14b66795ea622ced8f48cfe6eb2df3584768dee105ea5dc85641d0fb01e74",
+    "pages": null,
+    "rel": "papers/R148.xml"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 149,
+  "attempts": [
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMC8075450.",
+    200
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8075450.1/PMC8075450.1.pdf",
+    404
+   ],
+   [
+    "https://pmc-oa-opendata.s3.amazonaws.com/PMC8075450.1/PMC8075450.1.xml",
+    404
+   ],
+   [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8075450/fullTextXML",
+    "无有效正文"
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8075450/unicode",
+    200
+   ],
+   [
+    "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8075450/unicode",
+    "ParseError"
+   ],
+   [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075450/",
+    403
+   ],
+   [
+    "https://arxiv.org/pdf/2009.05128",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R149.pdf",
+    "url": "https://arxiv.org/pdf/2009.05128",
+    "sha": "17a250965570820440bd5872e548097ac612d9d2cbf5df1b0f65fa53d62de332",
+    "pages": 10,
+    "rel": "papers/R149.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 150,
+  "attempts": [
+   [
+    "https://api.openalex.org/works/https://doi.org/10.1148/ryai.260835",
+    200
+   ],
+   [
+    "https://doi.org/10.1148/ryai.260835",
+    403
+   ]
+  ],
+  "files": [],
+  "oa": [],
+  "oa_status": "closed",
+  "s2": ""
+ },
+ {
+  "id": 151,
+  "attempts": [
+   [
+    "https://aclanthology.org/D19-1410.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R151.pdf",
+    "url": "https://aclanthology.org/D19-1410.pdf",
+    "sha": "e2703128039850ba7e098bfc6c7d9f3f3e75e6318815c5dd90af71085b1d384e",
+    "pages": 11,
+    "rel": "papers/R151.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 152,
+  "attempts": [
+   [
+    "https://aclanthology.org/2021.emnlp-main.552.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R152.pdf",
+    "url": "https://aclanthology.org/2021.emnlp-main.552.pdf",
+    "sha": "b6bb8b5d1356095a02aae8e5e41265fde03f8f02101972e338bad0b7715f12fc",
+    "pages": 17,
+    "rel": "papers/R152.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 153,
+  "attempts": [
+   [
+    "https://aclanthology.org/2020.emnlp-main.365.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R153.pdf",
+    "url": "https://aclanthology.org/2020.emnlp-main.365.pdf",
+    "sha": "5f8275dc6f92dc6ce70f83cacede7c0b6d76bb8f8788c073d76d467d198542ff",
+    "pages": 14,
+    "rel": "papers/R153.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 154,
+  "attempts": [
+   [
+    "https://aclanthology.org/D18-1187.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R154.pdf",
+    "url": "https://aclanthology.org/D18-1187.pdf",
+    "sha": "a9d40c15a7fd4ba9cfdef381b847d0905c6e57cc8c62df352470e1ba4141fd67",
+    "pages": 11,
+    "rel": "papers/R154.pdf"
+   }
+  ],
+  "oa": []
+ },
+ {
+  "id": 155,
+  "attempts": [
+   [
+    "https://aclanthology.org/2021.naacl-main.416.pdf",
+    200
+   ]
+  ],
+  "files": [
+   {
+    "file": "R155.pdf",
+    "url": "https://aclanthology.org/2021.naacl-main.416.pdf",
+    "sha": "97a52e45d0670773580c044dbc22306cd20733a46e5f9d5112fa4ea382949f44",
+    "pages": 17,
+    "rel": "papers/R155.pdf"
+   }
+  ],
+  "oa": []
+ }
+]

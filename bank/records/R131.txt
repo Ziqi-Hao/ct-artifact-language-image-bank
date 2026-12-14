@@ -1,0 +1,67 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R131  |  Automated Task-Transfer Function Measurement for CT Image Quality Assessment Based on AAPM TG 233
+2025  Journal of imaging
+Anam, Choirul / Amilia, Riska / Naufal, Ariij / Hidayanto, Eko / Sutanto, Heri / Lubis, Lukmanda E / Fujibuchi, Toshioh / Dougherty, Geoff
+10.3390/jimaging11080277
+https://pubmed.ncbi.nlm.nih.gov/40863487/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  用于核对测量定义，不从短文本反推 TTF。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X131A · PubMed 摘要 · Abstract · 第 1 段，字符 766–935；另见 XML 前言区
+The software successfully located ROIs at all circular objects within each phantom and measured accurate TTF with various contrast-to-noise ratios (CNRs) of all phantoms.
+https://pubmed.ncbi.nlm.nih.gov/40863487/
+项目解读  用于核对测量定义，不从短文本反推 TTF。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  41bc94b54153266c8d52f8878c814b91f019c334a8b1790ff8ca6a290c0ee4e3
+
+papers/R131.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.pdf
+文件 SHA-256  03b55ccf34469de83bb02f1f28e25c239fefb2a4f8a78f0f61283a6f9594e963
+
+papers/R131.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12387721.1/PMC12387721.1.xml
+文件 SHA-256  cb291b76ab43fceee148efcf39dade3449a1ccfcdefe046d4c25832cdbfe2982
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R131
+
+R131-F01   Figure 1   体模与模拟   figures/R131-F01.jpg
+PDF 第 3 页 · Figure 1 / R131.xml #jimaging-11-00277-f001    
+
+R131-F02   Figure 2   混合图与标注   figures/R131-F02.jpg
+PDF 第 4 页 · Figure 2 / R131.xml #jimaging-11-00277-f002    
+
+R131-F03   Figure 3   混合图与标注   figures/R131-F03.jpg
+PDF 第 6 页 · Figure 3 / R131.xml #jimaging-11-00277-f003    
+
+R131-F04   Figure 4   混合图与标注   figures/R131-F04.jpg
+PDF 第 6 页 · Figure 4 / R131.xml #jimaging-11-00277-f004    
+
+R131-F05   Figure 5   方法与示意   figures/R131-F05.jpg
+PDF 第 7 页 · Figure 5 / R131.xml #jimaging-11-00277-f005    
+
+R131-F06   Figure 6   体模与模拟   figures/R131-F06.jpg
+PDF 第 8 页 · Figure 6 / R131.xml #jimaging-11-00277-f006    
+
+R131-F07   Figure 7   图表与统计   figures/R131-F07.jpg
+PDF 第 9 页 · Figure 7 / R131.xml #jimaging-11-00277-f007    
+
+R131-F08   Figure 8   体模与模拟   figures/R131-F08.jpg
+PDF 第 10 页 · Figure 8 / R131.xml #jimaging-11-00277-f008    
+
+R131-F09   Figure 9   图表与统计   figures/R131-F09.jpg
+PDF 第 11 页 · Figure 9 / R131.xml #jimaging-11-00277-f009    
+
+R131-F10   Figure 10   体模与模拟   figures/R131-F10.jpg
+PDF 第 12 页 · Figure 10 / R131.xml #jimaging-11-00277-f010    
+
+R131-F11   Figure 11   图表与统计   figures/R131-F11.jpg
+PDF 第 12 页 · Figure 11 / R131.xml #jimaging-11-00277-f011    
+
+R131-F12   Figure 12   体模与模拟   figures/R131-F12.jpg
+PDF 第 14 页 · Figure 12 / R131.xml #jimaging-11-00277-f012    
+
+R131-F13   Figure 13   图表与统计   figures/R131-F13.jpg
+PDF 第 14 页 · Figure 13 / R131.xml #jimaging-11-00277-f013    

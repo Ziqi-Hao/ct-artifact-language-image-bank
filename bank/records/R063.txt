@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R063  |  Model observer task-based assessment of computed tomography metal artifact reduction using a hip arthroplasty phantom
+2025  Medical physics
+Fong, Grant / Izen, Steven / Primak, Andrew / Obuchowski, Nancy / Karim, Wadih / Herts, Brian / Subhas, Naveen
+10.1002/mp.17817
+https://pubmed.ncbi.nlm.nih.gov/40221390/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  按检测任务写可见性，并明确标为体模，不生成患者诊断标签。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X063A · PubMed 摘要 · RESULTS · 第 4 段，字符 1–154；另见 XML 前言区
+CHO d' measurements using LG channels were less sensitive to artifacts than those using Gabor channels and were therefore selected for the LCD assessment.
+https://pubmed.ncbi.nlm.nih.gov/40221390/
+项目解读  按检测任务写可见性，并明确标为体模，不生成患者诊断标签。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  162e660d85bdfc5fba3ad620ab2dd02912e83b7ce68cc0bca089c87d9c1b4470
+
+papers/R063.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.pdf
+文件 SHA-256  239972c5bcb4c6ecc71b6b784230c705d35544fae2f93d964e2be6d982cbc309
+
+papers/R063.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12149702.1/PMC12149702.1.xml
+文件 SHA-256  2acfd27bac9d8094ec9650039861a9d05fcc01ef2132de556437f5227578db60
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R063
+
+R063-F01   FIGURE 1   体模与模拟   figures/R063-F01.jpg
+PDF 第 4 页 · FIGURE 1 / R063.xml #mp17817-fig-0001    
+
+R063-F02   FIGURE 2   体模与模拟   figures/R063-F02.jpg
+PDF 第 5 页 · FIGURE 2 / R063.xml #mp17817-fig-0002    
+
+R063-F03   FIGURE 3   体模与模拟   figures/R063-F03.jpg
+PDF 第 6 页 · FIGURE 3 / R063.xml #mp17817-fig-0003    
+
+R063-F04   FIGURE 4   图表与统计   figures/R063-F04.jpg
+PDF 第 6 页 · FIGURE 4 / R063.xml #mp17817-fig-0004    
+
+R063-F05   FIGURE 5   体模与模拟   figures/R063-F05.jpg
+PDF 第 7 页 · FIGURE 5 / R063.xml #mp17817-fig-0005    
+
+R063-F06   FIGURE 6   图表与统计   figures/R063-F06.jpg
+PDF 第 8 页 · FIGURE 6 / R063.xml #mp17817-fig-0006    
+
+R063-F07   FIGURE 7   图表与统计   figures/R063-F07.jpg
+PDF 第 8 页 · FIGURE 7 / R063.xml #mp17817-fig-0007    
+
+R063-F08   FIGURE 8   图表与统计   figures/R063-F08.jpg
+PDF 第 10 页 · FIGURE 8 / R063.xml #mp17817-fig-0008    

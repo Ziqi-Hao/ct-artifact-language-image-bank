@@ -1,0 +1,37 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R105  |  CT Dental Artifact: Comparison of an Iterative Metal Artifact Reduction Technique with Weighted Filtered Back-Projection
+2017  Acta radiologica open
+Diehn, Felix E / Michalak, Gregory J / DeLone, David R / Kotsenas, Amy L / Lindell, E Paul / Campeau, Norbert G / Halaweish, Ahmed F / McCollough, Cynthia H / Fletcher, Joel G
+10.1177/2058460117743279
+https://pubmed.ncbi.nlm.nih.gov/29225924/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  比较校正前后是否有新影、残留或消失；缺失对照时记录未知。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 110 条。均未确认为逐句引文。
+
+X105A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 1–157；另见 XML 前言区
+Dental hardware produces streak artifacts on computed tomography (CT) images reconstructed with the standard weighted filtered back projection (wFBP) method.
+https://pubmed.ncbi.nlm.nih.gov/29225924/
+项目解读  比较校正前后是否有新影、残留或消失；缺失对照时记录未知。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  a1ebef1ba966daa049709de2422b69c4b6687213a546e06ff15cc7129bd4151f
+
+papers/R105.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.pdf
+文件 SHA-256  548b7c8bf69a790cbf9a8371fb53798cadd44d2c5649d2506bb001f186ceb7ac
+
+papers/R105.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC5714095.1/PMC5714095.1.xml
+文件 SHA-256  a5c8f5e54739ab129026471b33035ea1ddf6b79b3d4919107253eb33da63759d
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R105
+
+R105-F01   Fig. 1.   方法与示意   figures/R105-F01.jpg
+PDF 第 3 页 · Fig. 1. / R105.xml #fig1-2058460117743279    
+
+R105-F02   Fig. 2.   CT 影像示例   figures/R105-F02.jpg
+PDF 第 6 页 · Fig. 2. / R105.xml #fig2-2058460117743279    V043
+
+R105-F03   Fig. 3.   CT 影像示例   figures/R105-F03.jpg
+PDF 第 6 页 · Fig. 3. / R105.xml #fig3-2058460117743279    V044

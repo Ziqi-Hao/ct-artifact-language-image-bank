@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R118  |  Comparison of low-contrast detectability between uniform and anatomically realistic phantoms-influences on CT image quality assessment
+2022  European radiology
+Conzelmann, Juliane / Genske, Ulrich / Emig, Arthur / Scheel, Michael / Hamm, Bernd / Jahnke, Paul
+10.1007/s00330-021-08248-3
+https://pubmed.ncbi.nlm.nih.gov/34476563/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  同一目标改变背景复杂度，检验模型会不会只依赖颗粒线索。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X118A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 1–138；另见 XML 前言区
+To evaluate the effects of anatomical phantom structure on task-based image quality assessment compared with a uniform phantom background.
+https://pubmed.ncbi.nlm.nih.gov/34476563/
+项目解读  同一目标改变背景复杂度，检验模型会不会只依赖颗粒线索。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  1d618ccac2a7b25ec6c7604e9758c679283bdb4ed055d62eaff7c6be914df19c
+
+papers/R118.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.pdf
+文件 SHA-256  1621855d01bff81a62258d9ff49d3d9e654cf53495d6a6e7e0d56d6314a8ef44
+
+papers/R118.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8794946.1/PMC8794946.1.xml
+文件 SHA-256  7229ab888e5ade978503ca85bcaa0903afdd3dd2b71cb89e113db54a2313a7f7
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R118
+
+R118-F01   Fig. 1   体模与模拟   figures/R118-F01.jpg
+PDF 第 3 页 · Fig. 1 / R118.xml #Fig1    V045
+
+R118-F02   Fig. 2   图表与统计   figures/R118-F02.jpg
+PDF 第 4 页 · Fig. 2 / R118.xml #Fig2    
+
+R118-F03   Fig. 3   体模与模拟   figures/R118-F03.jpg
+PDF 第 4 页 · Fig. 3 / R118.xml #Fig3    
+
+R118-F04   Fig. 4   图表与统计   figures/R118-F04.jpg
+PDF 第 6 页 · Fig. 4 / R118.xml #Fig4    
+
+R118-F05   Fig. 5   图表与统计   figures/R118-F05.jpg
+PDF 第 6 页 · Fig. 5 / R118.xml #Fig5    
+
+R118-F06   Fig. 6   图表与统计   figures/R118-F06.jpg
+PDF 第 7 页 · Fig. 6 / R118.xml #Fig6    

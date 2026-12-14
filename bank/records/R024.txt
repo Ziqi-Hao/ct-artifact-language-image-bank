@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R024  |  The ACR Medical Image Quality Assessment System (MIQAS): A Unified Approach to Image Quality Assessment in Radiology
+2026  Journal of the American College of Radiology
+Larson, David B. / Kazerooni, Ella A. / Wandtke, Ben C. / Amurao, Maxwell / Davenport, Matthew S. / Newell, Mary S. / Pittman, Sarah M. / Purysko, Andrei S. / Scuderi, Anthony J. / Bhargavan-Chatfield, Mythreyi
+10.1016/j.jacr.2025.11.002
+https://pubmed.ncbi.nlm.nih.gov/41379064/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  先写检查目标，再写各项限制和综合判断。五级综合质量与单项伪影程度含义不同，保留原始量表。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 272 条。均未确认为逐句引文。
+
+X024A · PubMed 摘要 · Abstract · 第 1 段，字符 1177–1320
+For "bounded" image quality factors that involve trade-offs with cost or risk-such as radiation dose in CT-the goal is "adequate" image quality.
+https://pubmed.ncbi.nlm.nih.gov/41379064/
+项目解读  先写检查目标，再写各项限制和综合判断。五级综合质量与单项伪影程度含义不同，保留原始量表。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  719919523602828bbccead3e82d68adbf5e4013a90942282a71d34ecc75808c8

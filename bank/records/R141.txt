@@ -1,0 +1,31 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R141  |  Information extraction from weakly structured radiological reports with natural language queries
+2024  European radiology
+Dada, Amin / Ufer, Tim Leon / Kim, Moon / Hasin, Max / Spieker, Nicola / Forsting, Michael / Nensa, Felix / Egger, Jan / Kleesiek, Jens
+10.1007/s00330-023-09977-3
+https://pubmed.ncbi.nlm.nih.gov/37505252/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  用同一目标的不同问题测试是否取回正确部位和极性。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X141A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 1–179；另见 XML 前言区
+Provide physicians and researchers an efficient way to extract information from weakly structured radiology reports with natural language processing (NLP) machine learning models.
+https://pubmed.ncbi.nlm.nih.gov/37505252/
+项目解读  用同一目标的不同问题测试是否取回正确部位和极性。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  13cd8ee3c7e9d524e8ff8774b68469ecfe3ad8191d47308000d01c548ac2511b
+
+papers/R141.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.pdf
+文件 SHA-256  8b87426c9750a71ce2c45b0cb2fe2c91c1cd8fb3fc2aaf724b78aa4a8d9d5f18
+
+papers/R141.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10791738.1/PMC10791738.1.xml
+文件 SHA-256  a79ff1adbe8455f9b808e58d3eef5f3aa27f4641785f3e820f812e687d41497e
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R141
+
+R141-F01   Graphical Abstract   方法与示意   figures/R141-F01.png
+PDF 第 2 页 · Graphical Abstract    

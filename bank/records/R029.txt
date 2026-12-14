@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R029  |  Automated image quality assessment for chest CT scans
+2018  Medical Physics
+Reeves, Anthony P. / Xie, Yiting / Liu, Shuang
+10.1002/mp.12729
+https://pubmed.ncbi.nlm.nih.gov/29239005/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  将背景噪声、组织信号与强度校准分开，给每个参考区标注解剖来源，保留胸部筛查的研究背景。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X029A · PubMed 摘要 · METHODS · 第 2 段，字符 56–170
+an automated quality assessment method is presented that characterizes image noise and image intensity calibration.
+https://pubmed.ncbi.nlm.nih.gov/29239005/
+项目解读  将背景噪声、组织信号与强度校准分开，给每个参考区标注解剖来源，保留胸部筛查的研究背景。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  46a58f14f8d2981a166e480c5d26747dc08f9a68e5cf9f43aed0ed7c444e21ee

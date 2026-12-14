@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R093  |  Evaluation of a preprocessing algorithm for truncated CT projections
+1981  Journal of computer assisted tomography
+Herman, G T / Lewitt, R M
+10.1097/00004728-198102000-00026
+https://pubmed.ncbi.nlm.nih.gov/7240488/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  增加采集几何或投影证据字段，区别于文件裁剪。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X093A · PubMed 摘要 · Abstract · 第 1 段，字符 359–407
+and secondarily by dose reduction considerations.
+https://pubmed.ncbi.nlm.nih.gov/7240488/
+项目解读  增加采集几何或投影证据字段，区别于文件裁剪。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  bf6b83fe4b82b341b7506ddb7e6a0a4c708a64bf6fdd5f1464c6224cc0e680ba

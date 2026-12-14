@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R114  |  Assessment of temporal resolution and detectability of moving objects in CT: A task-based image quality study
+2024  Physica medica : PM : an international journal devoted to the applications of physics to medicine and biology : official journal of the Italian Association of Biomedical Physics (AIFB)
+Monnin, P / Rotzinger, D / Viry, A / Vitzthum, V / Racine, D
+10.1016/j.ejmp.2024.103337
+https://pubmed.ncbi.nlm.nih.gov/38552274/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  固定目标尺寸和对比度，对照运动与模糊程度。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 130 条。均未确认为逐句引文。
+
+X114A · PubMed 摘要 · Abstract · 第 1 段，字符 129–237
+A shortcoming in the assessment of image quality for imaging protocols where motion blur can therefore occur.
+https://pubmed.ncbi.nlm.nih.gov/38552274/
+项目解读  固定目标尺寸和对比度，对照运动与模糊程度。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  68118881ac789006f4237c54749482bb023c25c87431980169c95512e4aeb606

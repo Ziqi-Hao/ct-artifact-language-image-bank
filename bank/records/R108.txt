@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R108  |  Direct estimation of the noise power spectrum from patient data to generate synthesized CT noise for denoising network training
+2024  Medical physics
+Han, Minah / Baek, Jongduk
+10.1002/mp.16963
+https://pubmed.ncbi.nlm.nih.gov/38289987/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  标注噪声来源和合成方式，比较真实与合成纹理。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X108A · PubMed 摘要 · BACKGROUND · 第 1 段，字符 1–161
+Developing a deep-learning network for denoising low-dose CT (LDCT) images necessitates paired computed tomography (CT) images acquired at different dose levels.
+https://pubmed.ncbi.nlm.nih.gov/38289987/
+项目解读  标注噪声来源和合成方式，比较真实与合成纹理。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  87619a1fc9542e6db7b3d31628a68f35767a9ce88804109d902253041518326b

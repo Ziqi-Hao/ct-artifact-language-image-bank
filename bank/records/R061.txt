@@ -1,0 +1,40 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R061  |  Metal artifact reduction in patients with total hip replacements: evaluation of clinical photon counting CT using virtual monoenergetic images
+2023  European radiology
+Schreck, Julian / Laukamp, Kai Roman / Niehoff, Julius Henning / Michael, Arwed Elias / Boriesosdick, Jan / Wöltjen, Matthias Michael / Kröger, Jan Robert / Reimer, Robert P / Grunz, Jan-Peter / Borggrefe, Jan / Lennartz, Simon
+10.1007/s00330-023-09879-4
+https://pubmed.ncbi.nlm.nih.gov/37436505/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  用假体附近的目标组织写重建前后对照。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X061A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 1–164；另见 XML 前言区
+To investigate photon-counting CT (PCCT)-derived virtual monoenergetic images (VMI) for artifact reduction in patients with unilateral total hip replacements (THR).
+https://pubmed.ncbi.nlm.nih.gov/37436505/
+项目解读  用假体附近的目标组织写重建前后对照。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  171cfe811b10fe933df9e1d92f6047a03dcc64e5808e85495172a70386dca600
+
+papers/R061.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.pdf
+文件 SHA-256  cadaad8c56dbf776e08f29028800d9d125a27e1dda1df38811e107935628d6cf
+
+papers/R061.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10667386.1/PMC10667386.1.xml
+文件 SHA-256  e76cb1640bd7d8ea84803df381ad78f870f35ccf62c811ba5d961f03bcb9cbb5
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R061
+
+R061-F01   Fig. 1   CT 影像示例   figures/R061-F01.jpg
+PDF 第 3 页 · Fig. 1 / R061.xml #Fig1    
+
+R061-F02   Fig. 2   图表与统计   figures/R061-F02.jpg
+PDF 第 6 页 · Fig. 2 / R061.xml #Fig2    
+
+R061-F03   Fig. 3   图表与统计   figures/R061-F03.jpg
+PDF 第 7 页 · Fig. 3 / R061.xml #Fig3    
+
+R061-F04   Fig. 4   CT 影像示例   figures/R061-F04.jpg
+PDF 第 8 页 · Fig. 4 / R061.xml #Fig4    V031

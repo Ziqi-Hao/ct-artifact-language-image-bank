@@ -1,0 +1,45 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R023  |  Low-dose computed tomography perceptual image quality assessment
+2025  Medical Image Analysis
+Lee, Wonkyeong / Wagner, Fabian / Galdran, Adrian / Shi, Yongyi / Xia, Wenjun / Wang, Ge / Mou, Xuanqin / Ahamed, Md. Atik / Imran, Abdullah Al Zubaer / Oh, Ji Eun / Kim, Kyungsang / Baek, Jong Tak / Lee, Dongheon / Hong, Boohwi / Tempelman, Philip / Lyu, Donghang / Kuiper, Adrian / van Blokland, Lars / Calisto, Maria Baldeon / Hsieh, Scott / Han, Minah / Baek, Jongduk / Maier, Andreas / Wang, Adam / Gold, Garry Evan / Choi, Jang-Hwan
+10.1016/j.media.2024.103343
+https://pubmed.ncbi.nlm.nih.gov/39265362/
+获取状态  PDF 正文  机构库 PDF。
+记录批次  2026-12-13
+项目用途  研究包含 1,000 张有阅片评分的图像。借鉴读者评分的对齐方式，不能把总体分数拆成特定伪影真值。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X023A · PubMed 摘要 · Abstract · 第 1 段，字符 920–1099；另见 PDF 第 1 页
+we organized the Low-dose Computed Tomography Perceptual Image Quality Assessment Challenge in conjunction with the Medical Image Computing and Computer Assisted Intervention 2023.
+https://pubmed.ncbi.nlm.nih.gov/39265362/
+项目解读  研究包含 1,000 张有阅片评分的图像。借鉴读者评分的对齐方式，不能把总体分数拆成特定伪影真值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  053629b65fb454b9a780885fce0eacc08c95706ac246d90f14a033d972ea0ef0
+
+papers/R023.pdf
+https://dsp.tecnalia.com/bitstreams/963c9661-b219-4fae-9f97-666f2532d967/download
+文件 SHA-256  80fe663f30536b5c60fb0579a5a283dcf309d14aff04b83dfae6d7e3c5ede9e4
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R023
+
+R023-F01   Fig. 1   体模与模拟   figures/R023-F01.png
+PDF 第 4 页 · Fig. 1    V022
+
+R023-F02   Fig. 2   图表与统计   figures/R023-F02.png
+PDF 第 5 页 · Fig. 2    
+
+R023-F03   Fig. 3   图表与统计   figures/R023-F03.png
+PDF 第 5 页 · Fig. 3    
+
+R023-F04   Fig. 4   图表与统计   figures/R023-F04.png
+PDF 第 7 页 · Fig. 4    
+
+R023-F05   Fig. 5   体模与模拟   figures/R023-F05.png
+PDF 第 8 页 · Fig. 5    V023
+
+R023-F06   Fig. 6   图表与统计   figures/R023-F06.png
+PDF 第 8 页 · Fig. 6    
+
+R023-F07   Fig. 7   图表与统计   figures/R023-F07.png
+PDF 第 9 页 · Fig. 7    

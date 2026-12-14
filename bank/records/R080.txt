@@ -1,0 +1,61 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R080  |  Sparsity-based method for ring artifact elimination in computed tomography
+2022  PloS one
+Selim, Mona / Rashed, Essam A / Atiea, Mohammed A / Kudo, Hiroyuki
+10.1371/journal.pone.0268410
+https://pubmed.ncbi.nlm.nih.gov/35763462/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  用作算法背景。将可见环线和计算分解出的分量区分开。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 75 条。均未确认为逐句引文。
+
+X080A · PubMed 摘要 · Abstract · 第 1 段，字符 187–327；另见 XML 前言区
+In this paper, based on the compressed sensing theory, we propose a method for eliminating the ring artifact during the image reconstruction.
+https://pubmed.ncbi.nlm.nih.gov/35763462/
+项目解读  用作算法背景。将可见环线和计算分解出的分量区分开。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  5a1d619a9307c0805a0b245c17572e0f8171d5a237666e08b5743a4b3432a360
+
+papers/R080.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.pdf
+文件 SHA-256  5558e79f3f72a56b34d5a72cfd7570951f686dd24626e69e9c377a285083c25b
+
+papers/R080.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9239489.1/PMC9239489.1.xml
+文件 SHA-256  5b2508b2af4035feefd0ec98fb38cbd86caba2d6879378bb6b4b0ca9abc37446
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R080
+
+R080-F01   Fig 1   方法与示意   figures/R080-F01.jpg
+PDF 第 2 页 · Fig 1 / R080.xml #pone.0268410.g001    
+
+R080-F02   Fig 2   体模与模拟   figures/R080-F02.jpg
+PDF 第 12 页 · Fig 2 / R080.xml #pone.0268410.g002    
+
+R080-F03   Fig 3   体模与模拟   figures/R080-F03.jpg
+PDF 第 13 页 · Fig 3 / R080.xml #pone.0268410.g003    
+
+R080-F04   Fig 4   体模与模拟   figures/R080-F04.jpg
+PDF 第 14 页 · Fig 4 / R080.xml #pone.0268410.g004    
+
+R080-F05   Fig 5   体模与模拟   figures/R080-F05.jpg
+PDF 第 15 页 · Fig 5 / R080.xml #pone.0268410.g005    
+
+R080-F06   Fig 6   体模与模拟   figures/R080-F06.jpg
+PDF 第 16 页 · Fig 6 / R080.xml #pone.0268410.g006    
+
+R080-F07   Fig 7   体模与模拟   figures/R080-F07.jpg
+PDF 第 17 页 · Fig 7 / R080.xml #pone.0268410.g007    
+
+R080-F08   Fig 8   图表与统计   figures/R080-F08.jpg
+PDF 第 19 页 · Fig 8 / R080.xml #pone.0268410.g008    
+
+R080-F09   Fig 9   体模与模拟   figures/R080-F09.jpg
+PDF 第 20 页 · Fig 9 / R080.xml #pone.0268410.g009    
+
+R080-F10   Fig 10   体模与模拟   figures/R080-F10.jpg
+PDF 第 17 页 · Fig 10 / R080.xml #pone.0268410.g010    
+
+R080-F11   Fig 11   体模与模拟   figures/R080-F11.jpg
+PDF 第 19 页 · Fig 11 / R080.xml #pone.0268410.g011    

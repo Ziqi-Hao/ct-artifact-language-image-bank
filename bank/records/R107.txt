@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R107  |  A Benchmark for automatic noise measurement in clinical computed tomography
+2021  Medical physics
+Ahmad, Moiz / Jacobsen, Megan C / Thomas, M Allan / Chen, Henry S / Layman, Rick R / Jones, A Kyle
+10.1002/mp.14635
+https://pubmed.ncbi.nlm.nih.gov/33283284/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  保存参考区域和比较方法，不能用背景颗粒句充当测量值。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X107A · PubMed 摘要 · METHODS · 第 2 段，字符 1–110
+Reference values of noise were established in a public image dataset of 82 contrast-enhanced abdomen CT exams.
+https://pubmed.ncbi.nlm.nih.gov/33283284/
+项目解读  保存参考区域和比较方法，不能用背景颗粒句充当测量值。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  3ff850a83553efb0355395f0bcfd21087ca8d9db60aa6df6a8c73785a861f6c3

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R074  |  Non-convex optimization based optimal bone correction for various beam-hardening artifacts in CT imaging
+2022  Journal of X-ray science and technology
+Tang, Shaojie / Huang, Tonggang / Qiao, Zhiwei / Li, Baolei / Xu, Yuanfei / Mou, Xuanqin / Fan, Jiulun
+10.3233/XST-221176
+https://pubmed.ncbi.nlm.nih.gov/35599528/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  记录骨性端点、宽暗带和局部阴影，避免只匹配“硬化”二字。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X074A · PubMed 摘要 · Abstract · 第 1 段，字符 257–376
+The simultaneous emergence of various beam-hardening artifacts degrades the diagnostic accuracy of CT images in clinics.
+https://pubmed.ncbi.nlm.nih.gov/35599528/
+项目解读  记录骨性端点、宽暗带和局部阴影，避免只匹配“硬化”二字。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  c02f3546cf43e9afa0b252b9d5d70ce6e79b5112db737e67ce112bbec147d2ba

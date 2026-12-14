@@ -1,0 +1,79 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R138  |  Merlin: a computed tomography vision-language foundation model and dataset
+2026  Nature
+Blankemeier, Louis / Kumar, Ashwin / Cohen, Joseph Paul / Liu, Jiaming / Liu, Longchao / Van Veen, Dave / Gardezi, Syed Jamal Safdar / Yu, Hongkun / Paschali, Magdalini / Chen, Zhihong / Delbrouck, Jean-Benoit / Reis, Eduardo / Holland, Robbie / Truyts, Cesar / Bluethgen, Christian / Wu, Yufu / Lian, Long / Jensen, Malte Engmann Kjeldskov / Ostmeier, Sophie / Varma, Maya / Valanarasu, Jeya Maria Jose / Fang, Zhongnan / Huo, Zepeng / Nabulsi, Zaid / Ardila, Diego / Weng, Wei-Hung / Junior, Edson Amaro / Ahuja, Neera / Fries, Jason / Shah, Nigam H / Zaharchuk, Greg / Willis, Marc / Yala, Adam / Johnston, Andrew / Boutin, Robert D / Wentland, Andrew / Langlotz, Curtis P / Hom, Jason / Gatidis, Sergios / Chaudhari, Akshay S
+10.1038/s41586-026-10181-8
+https://pubmed.ncbi.nlm.nih.gov/41781626/
+获取状态  XML 正文  以 NIHMS2154622 作者稿为准。附题名不同的 Research Square 预印本 PDF，摘要有差异。
+记录批次  2026-12-13
+项目用途  阅读数据配对方式，区别体积级和单层证据。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X138A · 作者稿摘要 · NIHMS2154622 · Abstract，Merlin 训练数据段
+a 3D VLM that leverages both structured electronic health records (EHR) and unstructured radiology reports for pretraining
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13082451/
+项目解读  阅读数据配对方式，区别体积级和单层证据。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  3f82150e8f4610b094d8f3e229bf111bfe0cf4735aac74a9b5fc7e91eefd140d
+
+papers/R138.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC13082451.1/PMC13082451.1.xml
+文件 SHA-256  3b83a4375e28e9319556e758c935de32085733dc60f44b5f4cae084eceb618b8
+
+papers/R138.pdf
+https://www.researchsquare.com/article/rs-4546309/latest.pdf
+文件 SHA-256  247886a482be25031111ce03d7bb548756bb756d0daf18c8c556b632ce3991d0
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R138
+
+R138-F01   Figure 1:   未核图   待补图
+R138.xml #F1  作者稿缺图，不以同文预印本图替换。  
+
+R138-F02   Figure 2:   未核图   待补图
+R138.xml #F2  作者稿缺图，不以同文预印本图替换。  
+
+R138-F03   Figure 3:   未核图   待补图
+R138.xml #F3  作者稿缺图，不以同文预印本图替换。  
+
+R138-F04   Figure 4:   未核图   待补图
+R138.xml #F4  作者稿缺图，不以同文预印本图替换。  
+
+R138-F05   Figure 5:   未核图   待补图
+R138.xml #F5  作者稿缺图，不以同文预印本图替换。  
+
+R138-F06   Figure 6:   未核图   待补图
+R138.xml #F6  作者稿缺图，不以同文预印本图替换。  
+
+R138-F07   Figure 7:   未核图   待补图
+R138.xml #F7  作者稿缺图，不以同文预印本图替换。  
+
+R138-F08   Figure 8:   未核图   待补图
+R138.xml #F8  作者稿缺图，不以同文预印本图替换。  
+
+R138-F09   Figure 9:   未核图   待补图
+R138.xml #F9  作者稿缺图，不以同文预印本图替换。  
+
+R138-P01   预印本 Fig. 1   混合图与标注   figures/R138-P01.png
+PDF 第 7 页 · 预印本 Fig. 1    
+
+R138-P02   预印本 Fig. 2   图表与统计   figures/R138-P02.png
+PDF 第 8 页 · 预印本 Fig. 2    
+
+R138-P03   预印本 Fig. 3   混合图与标注   figures/R138-P03.png
+PDF 第 10 页 · 预印本 Fig. 3    
+
+R138-P04   预印本 Fig. 4   混合图与标注   figures/R138-P04.png
+PDF 第 11 页 · 预印本 Fig. 4    
+
+R138-P05   预印本 Fig. 5   图表与统计   figures/R138-P05.png
+PDF 第 12 页 · 预印本 Fig. 5    
+
+R138-P06   预印本 Fig. 6   混合图与标注   figures/R138-P06.png
+PDF 第 13 页 · 预印本 Fig. 6    
+
+R138-P07   预印本 Fig. 7   混合图与标注   figures/R138-P07.png
+PDF 第 15 页 · 预印本 Fig. 7    
+
+R138-P08   预印本 Fig. 8   文档与其他   figures/R138-P08.png
+PDF 第 32 页 · 预印本 Fig. 8    

@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R117  |  Assessment of task-based image quality for abdominal CT protocols linked with national diagnostic reference levels
+2022  European radiology
+Viry, Anaïs / Aberle, Christoph / Lima, Thiago / Treier, Reto / Schindera, Sebastian T / Verdun, Francis R / Racine, Damien
+10.1007/s00330-021-08185-1
+https://pubmed.ncbi.nlm.nih.gov/34327581/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  按腹部任务和检查协议区分评价条件。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X117A · PubMed 摘要 · OBJECTIVES · 第 1 段，字符 88–187；另见 XML 前言区
+To establish a relationship between diagnostic reference levels (DRLs) and task-based image quality.
+https://pubmed.ncbi.nlm.nih.gov/34327581/
+项目解读  按腹部任务和检查协议区分评价条件。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  6f56fced39f7103c7626ee90d78db773de454170bcb82d1f06d609c4496a6382
+
+papers/R117.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.pdf
+文件 SHA-256  aada1f87616c3006818e0cac453265fd7f5e737ef8602fc74d7e5967b0c3ed3c
+
+papers/R117.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8794993.1/PMC8794993.1.xml
+文件 SHA-256  97308978eda07c373cb45d07327b2f8cab12c52f9e4735c7b9c80c528b731828
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R117
+
+R117-F01   Fig. 1   体模与模拟   figures/R117-F01.jpg
+PDF 第 3 页 · Fig. 1 / R117.xml #Fig1    
+
+R117-F02   Fig. 2   图表与统计   figures/R117-F02.jpg
+PDF 第 5 页 · Fig. 2 / R117.xml #Fig2    
+
+R117-F03   Fig. 3   图表与统计   figures/R117-F03.jpg
+PDF 第 5 页 · Fig. 3 / R117.xml #Fig3    
+
+R117-F04   Fig. 4   图表与统计   figures/R117-F04.jpg
+PDF 第 8 页 · Fig. 4 / R117.xml #Fig4    
+
+R117-F05   Fig. 5   图表与统计   figures/R117-F05.jpg
+PDF 第 8 页 · Fig. 5 / R117.xml #Fig5    

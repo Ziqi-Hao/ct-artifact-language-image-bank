@@ -1,0 +1,1085 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="other" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Med Phys</journal-id><journal-id journal-id-type="iso-abbrev">Med Phys</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0425746</journal-id><journal-id journal-id-type="publisher-id">MP</journal-id><journal-title-group><journal-title>Medical Physics</journal-title></journal-title-group><issn pub-type="ppub">0094-2405</issn><issn pub-type="epub">2473-4209</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7496341</article-id><article-id pub-id-type="pmcid-ver">PMC7496341.1</article-id><article-id pub-id-type="pmcaid">7496341</article-id><article-id pub-id-type="pmcaiid">7496341</article-id><article-id pub-id-type="pmid">32406534</article-id><article-id pub-id-type="doi">10.1002/mp.14231</article-id><article-id pub-id-type="publisher-id">MP14231</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>DIAGNOSTIC IMAGING (IONIZING AND NON‐IONIZING)</subject><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></subj-group></article-categories><title-group><article-title>CT metal artifact reduction algorithms: Toward a framework for objective performance assessment</article-title><alt-title alt-title-type="right-running-head">CT MAR: Objective performance assessment</alt-title><alt-title alt-title-type="left-running-head">Vaishnav <italic toggle="yes">et al</italic>.</alt-title></title-group><contrib-group><contrib id="mp14231-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Vaishnav</surname><given-names initials="JY">J. Y.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="mp14231-curr-0001">
+<sup>3</sup>
+</xref><address><email>jvaishnav@us.medical.canon</email></address></contrib><contrib id="mp14231-cr-0002" contrib-type="author"><name name-style="western"><surname>Ghammraoui</surname><given-names initials="B">B.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mp14231-cr-0003" contrib-type="author"><name name-style="western"><surname>Leifer</surname><given-names initials="M">M.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mp14231-cr-0004" contrib-type="author"><name name-style="western"><surname>Zeng</surname><given-names initials="R">R.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mp14231-cr-0005" contrib-type="author"><name name-style="western"><surname>Jiang</surname><given-names initials="L">L.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mp14231-cr-0006" contrib-type="author"><name name-style="western"><surname>Myers</surname><given-names initials="KJ">K. J.</given-names></name><xref ref-type="aff" rid="mp14231-aff-0002">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="mp14231-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Diagnostic X‐Ray Systems Branch</named-content>
+<named-content content-type="organisation-division">Office of In Vitro Diagnostic Devices and Radiological Health, Center for Devices and Radiological Health</named-content>
+<institution>United States Food &amp; Drug Administration</institution>
+<named-content content-type="street">10903 New Hampshire Ave.</named-content>
+<city>Silver Spring</city>
+<named-content content-type="country-part">MD</named-content>
+<postal-code>20993</postal-code>
+<country country="US">USA</country>
+</aff><aff id="mp14231-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Division of Imaging, Diagnostics, and Software Reliability, Office of Science and Engineering Laboratories</named-content>
+<named-content content-type="organisation-division">Center for Devices and Radiological Health</named-content>
+<institution>United States Food &amp; Drug Administration</institution>
+<named-content content-type="street">10903 New Hampshire Ave.</named-content>
+<city>Silver Spring</city>
+<named-content content-type="country-part">MD</named-content>
+<postal-code>20993</postal-code>
+<country country="US">USA</country>
+</aff><aff id="mp14231-curr-0001">
+<label><sup>3</sup></label>
+<institution>Canon Medical Systems, USA, Inc.</institution>
+<named-content content-type="street">2441 Michelle Drive</named-content>
+<city>Tustin</city>
+<named-content content-type="country-part">CA</named-content>
+<postal-code>92780</postal-code>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label>Author to whom correspondence should be addressed. Electronic mail: <email>jvaishnav@us.medical.canon</email>.</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>6</month><year>2020</year></pub-date><pub-date pub-type="ppub"><month>8</month><year>2020</year></pub-date><volume>47</volume><issue>8</issue><issue-id pub-id-type="pmc-issue-id">365322</issue-id><issue-id pub-id-type="doi">10.1002/mp.v47.8</issue-id><fpage>3344</fpage><lpage>3355</lpage><history><date date-type="received"><day>12</day><month>8</month><year>2019</year></date><date date-type="rev-recd"><day>05</day><month>4</month><year>2020</year></date><date date-type="accepted"><day>29</day><month>4</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>09</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>25</day><month>09</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2020-09-26 00:41:53.427"><day>26</day><month>09</month><year>2020</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Published 2020. This article is a U.S. Government work and is in the public domain in the USA. Medical Physics published by Wiley Periodicals LLC on behalf of American Association of Physicists in Medicine.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MP-47-3344.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MP-47-3344.pdf"/><abstract><sec id="mp14231-sec-0001"><title>Purpose</title><p>Although several metal artifact reduction (MAR) algorithms for computed tomography (CT) scanning are commercially available, no quantitative, rigorous, and reproducible method exists for assessing their performance. The lack of assessment methods poses a challenge to regulators, consumers, and industry. We explored a phantom‐based framework for assessing an important aspect of MAR performance: how applying MAR in the presence of metal affects model observer performance at a low‐contrast detectability (LCD) task This work is, to our knowledge, the first model observer–based framework for the evaluation of MAR algorithms in the published literature.</p></sec><sec id="mp14231-sec-0002"><title>Methods</title><p>We designed a numerical head phantom with metal implants. In order to incorporate an element of randomness, the phantom included a rotatable inset with an inhomogeneous background. We generated simulated projection data for the phantom. We applied two variants of a simple MAR algorithm, sinogram inpainting, to the projection data, that we reconstructed using filtered backprojection. To assess how MAR affected observer performance, we examined the detectability of a signal at the center of a region of interest (ROI) by a channelized Hotelling observer (CHO). As a figure of merit, we used the area under the ROC curve (AUC).</p></sec><sec id="mp14231-sec-0003"><title>Results</title><p>We used simulation to test our framework on two variants of the MAR technique of sinogram inpainting. We found that our method was able to resolve the difference in two different MAR algorithms’ effect on LCD task performance, as well as the difference in task performances when MAR was applied, vs not.</p></sec><sec id="mp14231-sec-0004"><title>Conclusion</title><p>We laid out a phantom‐based framework for objective assessment of how MAR impacts low‐contrast detectability, that we tested on two MAR algorithms. Our results demonstrate the importance of testing MAR performance over a range of object and imaging parameters, since applying MAR does not always improve the quality of an image for a given diagnostic task. Our framework is an initial step toward developing a more comprehensive objective assessment method for MAR, which would require developing additional phantoms and methods specific to various clinical applications of MAR, and increasing study efficiency.</p></sec></abstract><abstract abstract-type="short" id="mp14231-abs-0002"><p>
+<inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:title="image" xlink:href="MP-47-3344-g005.jpg"/>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="mp14231-kwd-0001">computed tomography</kwd><kwd id="mp14231-kwd-0002">metal artifact reduction</kwd><kwd id="mp14231-kwd-0003">performance evaluation</kwd><kwd id="mp14231-kwd-0004">validation</kwd></kwd-group><counts><fig-count count="4"/><table-count count="2"/><page-count count="12"/><word-count count="10280"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.9.0 mode:remove_FC converted:11.09.2020</meta-value></custom-meta></custom-meta-group></article-meta></front><body id="mp14231-body-0001"><sec id="mp14231-sec-0005"><label>1</label><title>INTRODUCTION</title><p>Metal objects in computed tomography (CT) scans generate streaks known as metal artifacts. These artifacts arise from a variety of physical phenomena; mainly, beam hardening, partial volume effects, and missing projection data due to the presence of highly attenuating objects.<xref rid="mp14231-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref>, <xref rid="mp14231-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref>, <xref rid="mp14231-bib-0003" ref-type="ref">
+<sup>3</sup>
+</xref> Artifacts can obscure or mimic pathology, impeding detection and diagnosis of disease. Artifacts can also interfere with the radiation therapy process.<xref rid="mp14231-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref>, <xref rid="mp14231-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref>
+</p><p>Many common implanted medical devices contain metal, including hip and knee replacements, surgical clips, dental fillings, coils, and wires. The prevalence of implanted devices is increasing; for example, between 2000 and 2010, the number of total hip replacement procedures in the United States for patients between ages 45–54 jumped 205%, from 138 700 (2000) to 310 800 (2010).<xref rid="mp14231-bib-0006" ref-type="ref">
+<sup>6</sup>
+</xref> In 2014, 2.5 million Americans had an artificial hip.<xref rid="mp14231-bib-0007" ref-type="ref">
+<sup>7</sup>
+</xref> The use of CT is increasing as well. In 1980, about 3 million CT scans per year were obtained in the United Sttaes; by 2006, that number had risen to 62 million.<xref rid="mp14231-bib-0008" ref-type="ref">
+<sup>8</sup>
+</xref>
+</p><p>Concomitant with the increasing clinical significance of CT metal artifacts, an increasing number of medical device manufacturers have sought regulatory clearance from the United States Food and Drug Administration (USFDA) to market medical devices with performance claims related to the severity of metal artifacts present in CT images. Such devices have included CT metal artifact reduction (MAR) algorithms.<xref rid="mp14231-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>, <xref rid="mp14231-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref>, <xref rid="mp14231-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref>, <xref rid="mp14231-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>, <xref rid="mp14231-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>
+</p><p>As part of the premarket review of Class II devices with imaging indications, USFDA assesses the devices’ performance, often including artifact performance, relative to the performance of previously cleared, “predicate” devices.</p><p>In view of the large number of devices whose performance is tied to the level of metal artifact present in CT images, the lack of standardizable, reproducible methods for assessing claims related to CT artifacts poses a challenge to USFDA. Such validation methods would enable manufacturers to make claims about their device performance, and clinicians to diagnose with a better understanding of device limitations. In this work, we have explored a framework for task‐based assessment of MAR performance, which we have developed further for a single important aspect of CT MAR performance: How MAR impacts the detectability of low‐contrast lesions in the vicinity of metal implants.</p><sec id="mp14231-sec-0006"><label>1.1</label><title>CT metal artifact reduction — background</title><p>The first MAR techniques were based on sinogram inpainting.<xref rid="mp14231-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="mp14231-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="mp14231-bib-0016" ref-type="ref">
+<sup>16</sup>
+</xref> Sinogram inpainting remains the reference method for MAR, involving replacement of sinogram data corrupted by high‐attenuation areas with data linearly interpolated from nearby projections. Because the use of this method removes all information in the metal projections, it can lead to loss of contrast at metal–tissue interfaces, as well as at any edges that the removed projections crossed. Interpolation of projections also implicitly assumes that that the object has similar attenuation in all directions. When this assumption is violated — as it is in any actual clinical scenario — new artifacts can appear in the reconstructed image. In this article, we use sinogram inpainting to test our assessment framework for MAR algorithms.</p><p>Sinogram inpainting depends on segmentation of the projection data corrupted by metal. Initial segmentation can be performed on either images or sinograms; the two choices lead to two different subclasses of methods. Sinogram‐based projection interpolation<xref rid="mp14231-bib-0014" ref-type="ref">
+<sup>14</sup>
+</xref>, <xref rid="mp14231-bib-0017" ref-type="ref">
+<sup>17</sup>
+</xref>, <xref rid="mp14231-bib-0018" ref-type="ref">
+<sup>18</sup>
+</xref> uses the sinogram to segment the metal. Image‐domain projection completion<xref rid="mp14231-bib-0019" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="mp14231-bib-0020" ref-type="ref">
+<sup>20</sup>
+</xref>, <xref rid="mp14231-bib-0021" ref-type="ref">
+<sup>21</sup>
+</xref> first segments the metal in image space, then forward projects the segmented metal pixels to identify and remove the projections corrupted by metal, and replace them with interpolated data. While segmentation of metal in image space followed by forward projection is more involved than segmentation directly in projection space, the segmentation can be more accurate. We will use our framework to assess the performance of these two methods.</p><p>Although our article uses basic sinogram inpainting to test our assessment framework, many more recent MAR methods exist, including variants of sinogram inpainting intended to improve accuracy.<xref rid="mp14231-bib-0022" ref-type="ref">
+<sup>22</sup>
+</xref>, <xref rid="mp14231-bib-0023" ref-type="ref">
+<sup>23</sup>
+</xref> We refer the reader to Refs. <xref rid="mp14231-bib-0024" ref-type="ref">
+<sup>24</sup>
+</xref>, <xref rid="mp14231-bib-0025" ref-type="ref">
+<sup>25</sup>
+</xref> for a review of newer methods, including iterative methods that include feedback mechanisms in their operation on image and projection data.<xref rid="mp14231-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="mp14231-bib-0027" ref-type="ref">
+<sup>27</sup>
+</xref>, <xref rid="mp14231-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref>, <xref rid="mp14231-bib-0029" ref-type="ref">
+<sup>29</sup>
+</xref>
+</p><p>Dual‐energy CT, a technique that uses two different x‐ray spectra to image an object, also has applications in metal artifact reduction. Dual energy can generate virtual monochromatic images for specific photon energies. Generation of these virtual monochromatic images can potentially reduce metal artifacts by mitigating the beam hardening effects that arise from polychromatic x‐ray spectra. Although some studies have demonstrated the utility of dual‐energy imaging for MAR,<xref rid="mp14231-bib-0030" ref-type="ref">
+<sup>30</sup>
+</xref>, <xref rid="mp14231-bib-0031" ref-type="ref">
+<sup>31</sup>
+</xref>, <xref rid="mp14231-bib-0032" ref-type="ref">
+<sup>32</sup>
+</xref> others have reported that the use of dual energy in the presence of metal objects can introduce new streaks that obscure anatomical structures, or compromise the contrast to noise ratio.<xref rid="mp14231-bib-0033" ref-type="ref">
+<sup>33</sup>
+</xref>, <xref rid="mp14231-bib-0034" ref-type="ref">
+<sup>34</sup>
+</xref>
+</p><p>Each of the major CT manufacturers markets a MAR algorithm. Other algorithms are distributed for research use only: Table <xref rid="mp14231-tbl-0001" ref-type="table">1</xref> lists some of the MAR algorithms available in the US.</p><table-wrap id="mp14231-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Some commonly used metal artifact reduction (MAR) algorithms and their United States Food and Drug Administration (USFDA) clearance information (if available).</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Manufacturer</th><th align="center" rowspan="1" colspan="1">Algorithm</th><th align="center" rowspan="1" colspan="1">USFDA 510(k) number (if available)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Canon Medical</td><td align="left" rowspan="1" colspan="1">SEMAR</td><td align="center" rowspan="1" colspan="1">K132222<xref rid="mp14231-bib-0010" ref-type="ref">
+<sup>10</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">General Electric Healthcare</td><td align="left" rowspan="1" colspan="1">SmartMAR<xref rid="mp14231-bib-0035" ref-type="ref">
+<sup>35</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">K163213<xref rid="mp14231-bib-0013" ref-type="ref">
+<sup>13</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Hitachi</td><td align="left" rowspan="1" colspan="1">HiMAR</td><td align="left" rowspan="1" colspan="1">K163528<xref rid="mp14231-bib-0036" ref-type="ref">
+<sup>36</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Philips Healthcare</td><td align="left" rowspan="1" colspan="1">O‐MAR</td><td align="left" rowspan="1" colspan="1">K160743<xref rid="mp14231-bib-0012" ref-type="ref">
+<sup>12</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Siemens Healthineers</td><td align="left" rowspan="1" colspan="1">MARIS<xref rid="mp14231-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">K130901<xref rid="mp14231-bib-0011" ref-type="ref">
+<sup>11</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">Siemens Healthineers</td><td align="left" rowspan="1" colspan="1">iMAR</td><td align="left" rowspan="1" colspan="1">K142584<xref rid="mp14231-bib-0009" ref-type="ref">
+<sup>9</sup>
+</xref>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">reVISION radiology</td><td align="left" rowspan="1" colspan="1">Metal deletion technique<xref rid="mp14231-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref>
+</td><td align="left" rowspan="1" colspan="1">N/A–research use only</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>Although regulatory review of CT MAR algorithms is an area of ongoing USFDA effort, and this paper focuses on the assessment of MAR performance, a related area of concern is the large number of devices containing metal, with associated labeling identifying the devices as “CT compatible.” Meaningful objective assessment of MAR performance involves indirect measurement of the severity of metal artifacts, and similar methods could therefore apply to providing more precise and useful definitions of “CT compatiblity” claims. USFDA often encounters such claims in brachytherapy,<xref rid="mp14231-bib-0038" ref-type="ref">
+<sup>38</sup>
+</xref> which involves the introduction of radioactive sources into patients’ bodies via applicators. Treatment planning uses CT and MR scans. Since dose gradients are large in brachytherapy and slight shifts in anatomy can result in large changes in dose, applicators must be <italic toggle="yes">in situ</italic> during those scans. If the applicators generate significant artifacts, the accuracy of the reconstruction and the dose calculations have the potential to be affected. Although multiple major manufacturers market radiation therapy applicators with claims that their devices are CT compatible, no standard definition exists for this term. As a side note, radiation therapy is also a primary area in which CT MAR algorithms find application; metal artifacts may be particularly detrimental in proton therapy, where streaks on images can lead to incorrect target coverage and delineation of organs at risk.<xref rid="mp14231-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref>
+</p><p>The term “CT compatible” is not limited to radiation therapy devices, appearing in the labeling of EEG electrodes, needle positioning systems, patient head positioners, and a variety of other devices: A recent Google search of “CT compatible” returned over 64 000 results, despite the fact that no standard definition of this term exists.<xref rid="mp14231-bib-0039" ref-type="ref">
+<sup>39</sup>
+</xref>
+</p><p>Task‐based methods for assessment of MAR algorithms could be easily adapted to provide some objective evaluation of claims of “CT compatibility,” an application for which a regulatory need exists across different device types. Objective assessment of metal artifacts in MRI is also of interest.<xref rid="mp14231-bib-0040" ref-type="ref">
+<sup>40</sup>
+</xref> Although the nature of metal artifacts is different for MRI, general objective assessment frameworks developed for metal artifacts in CT could potentially find applications for other modalities as well.</p></sec><sec id="mp14231-sec-0007"><label>1.2</label><title>Measuring metal artifact reduction: methods, limitations, and applications</title><p>A variety of methods have appeared in literature for measuring image quality in the presence of artifacts. These methods typically fall into one of three main categories: (a) rating scale experiments using human observers; (b) the definition and calculation from images of quantitative metrics related to artifact severity; (c) task‐based studies. In this section, we discuss the advantages and drawbacks of each method.</p><sec id="mp14231-sec-0008"><label>1.2.1</label><title>Rating scale experiments using human observers</title><p>Most literature that assesses the severity of metal artifacts has relied on subjective scoring of clinical images by human observers.<xref rid="mp14231-bib-0015" ref-type="ref">
+<sup>15</sup>
+</xref>, <xref rid="mp14231-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="mp14231-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref>, <xref rid="mp14231-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref>, <xref rid="mp14231-bib-0041" ref-type="ref">
+<sup>41</sup>
+</xref>, <xref rid="mp14231-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref> The majority of such assessments have required human observers to evaluate images generated with and without MAR, and rate the images on a 5‐point Likert scale for either overall image quality or diagnostic utility. Others have used human assessments of artifact severity, with readers asked to score the most severe image artifact. In both types of experiments, the ratings yield numerical results allowing direct comparison of images with and without MAR, as well as significance testing.</p><p>An obvious advantage of human observers rating clinical images is that this setup closely resembles actual clinical practice. Rating scales distinguishing, for example, “excellent image quality with full diagnostic interpretablility” vs “good image quality allowing diagnostic interpretablility,” are also easy for patients and physicians to understand.</p><p>In addition to the expense and time involved in human studies, the disadvantage of this setup is the inherent subjectivity involved in image interpretation and assessment by humans. The subjectivity leads to inter‐ as well as intra‐observer variability: Two readers with different preferences might rank the same clinical image very differently, and even a single reader might rank the same image differently on two readings, if reader learning or fatigue are factors. In addition, human assessments are difficult to standardize or reproduce.</p><p>Additionally, in studies that generate rankings of general image quality, the image quality may not correspond directly to the suitability of an image for a given clinical task. For example, application of a MAR algorithm might reduce streaks far from an implant, yielding an image perceived as being high quality, but might reduce the detectability of lesions near a metal–tissue interface. Similarly, measurements of streak severity may not correspond directly to diagnostic utility, and also the score depends only on one of many artifacts which may be present.</p><p>Due to these limitations, USFDA believes that the use of rating scale methods is unlikely to be sufficient evidence to validate specific, and particularly quantitative, claims of artifact reduction.</p></sec><sec id="mp14231-sec-0009"><label>1.2.2</label><title>Quantitative metrics calculated from images</title><p>In lieu of rating‐scale experiments, some studies have estimated MAR performance via calculation of quantitative metrics directly from the images.</p><p>Many of these methods used phantoms with removable metal parts, enabling acquisition of images with and without metal. Such setups enable pixel‐by‐pixel comparison of the HU values<xref rid="mp14231-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref>, <xref rid="mp14231-bib-0026" ref-type="ref">
+<sup>26</sup>
+</xref>, <xref rid="mp14231-bib-0037" ref-type="ref">
+<sup>37</sup>
+</xref> (or quantities such as water equivalent thickness, derived from the HU values<xref rid="mp14231-bib-0005" ref-type="ref">
+<sup>5</sup>
+</xref>) of the MAR‐corrected images or ROIs to those in the true metal‐free images. The ROI placement can focus on regions of the image that challenge the MAR algorithm.</p><p>Methods involving the pixel‐by‐pixel calculation of differences between images fall into a category of metrics called “fidelity metrics.” An advantage is their standardizability and reproducibility. A disadvantage is that image fidelity lacks a straightforward relationship to image quality for a specific task.<xref rid="mp14231-bib-0043" ref-type="ref">
+<sup>43</sup>
+</xref>, <xref rid="mp14231-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref> Fidelity‐based methods are sensitive to small changes in scale or orientation of objects, while being insensitive to tradeoffs between noise and resolution, so that two very different images can have the same fidelity.<xref rid="mp14231-bib-0044" ref-type="ref">
+<sup>44</sup>
+</xref> The most significant shortcoming of fidelity methods, however, is that they do not involve the actual clinical task which a reader will perform on the image. Despite having only one value of the fidelity metric, an image might be suitable for one clinical task, while being unsuitable for another.</p><p>Another quantitative method<xref rid="mp14231-bib-0004" ref-type="ref">
+<sup>4</sup>
+</xref> has been the use of the HU value of the brightest streak artifact as a metric. Others<xref rid="mp14231-bib-0045" ref-type="ref">
+<sup>45</sup>
+</xref> have counted the total number of pixels above a threshold in the MAR‐corrected images. While these approaches yield estimates of the severity of artifacts, they do not necessarily provide a measure of the overall utility of an image for a specific diagnostic task.</p><p>Still other work has defined an “artifact index”<xref rid="mp14231-bib-0046" ref-type="ref">
+<sup>46</sup>
+</xref> based on local standard deviation, or used measurements of overall image noise.<xref rid="mp14231-bib-0028" ref-type="ref">
+<sup>28</sup>
+</xref> While the noise, or changes in the noise due to application of MAR yield information about local or global image texture, they do not provide a definitive metric of image quality for a given task; for example, smoothing an image, while reducing the standard deviation of an image, can also blur the edges of a lesion.</p><p>We note that in most of the references cited above, the calculated metrics were combined with human rating scale methods, so that although both types of methods had shortcomings individually, their combination provided more meaningful information.</p></sec><sec id="mp14231-sec-0010"><label>1.2.3</label><title>Task‐based evaluation</title><p>Task‐based observer experiments are common as assessment tools in CT and other imaging fields, and can use either human or model observers. Such methods most often focus on an observer’s ability to detect, discriminate between, localize, or estimate some property of signals. Task‐based methods require defining a task representative of a clinical task, selecting an observer, and analyzing the observer’s performance on the task, that provides an objective metric of the image quality that is also relevant to clinical scenarios. We are aware of at least one study<xref rid="mp14231-bib-0047" ref-type="ref">
+<sup>47</sup>
+</xref> that included a task‐based evaluation of the effect of MAR on low‐contrast detectability on an arthroplasty phantom. The study used human observers. We elected to use model observers due to their comparative advantages in cost, standardizability, and reproducibility. We describe our framework in Section <xref rid="mp14231-sec-0011" ref-type="sec">2</xref>; to our knowledge, it is the first model observer–based framework for evaluation of MAR algorithms in the published literature.</p><p>The USFDA, the medical device industry, patients, and practitioners would all benefit from a standardizable method of assessing device performance with respect to metal artifacts. Task‐based assessments of image quality constitute a rigorous approach to the evaluation of imaging system performance.<xref rid="mp14231-bib-0048" ref-type="ref">
+<sup>48</sup>
+</xref> We have laid out and explored the feasibility of a framework that uses computer model observers to quantitatively estimate the effect of MAR algorithms on the low‐contrast detectability of lesions in the vicinity of metal implants. In particular, we designed a numerical phantom that generates simulated metal artifacts. We used a channelized Hotelling observer (CHO) to perform a lesion detection task on the numerical phantom. We demonstrated that the framework could provide an objective, reproducible, and quantitative method of assessing how MAR impacts observer performance on an LCD task.</p></sec></sec></sec><sec id="mp14231-sec-0011"><label>2</label><title>MATERIALS AND METHODS</title><p>Our objective was to lay out a method by which we could estimate the effect of MAR on an observer’s performance at an LCD task. We also required that our framework provide the uncertainty associated with the detectability measurement, with that uncertainty being sufficiently low as to allow resolution of differences in task performance when MAR was applied, vs when it was not, in addition to differences in task performance when different MAR algorithms were applied.</p><p>Task‐based assessments of an ensemble of images require selecting a task, an observer, and a figure of merit. In this section, we provide details of these three components of our assessment.</p><sec id="mp14231-sec-0012"><label>2.1</label><title>Task</title><p>A principal clinical task related to MAR is detection of lesions in the presence of hip implants, dental fillings, cochlear implants, deep brain stimulators, and other objects containing metal. In trauma situations, including battlefields, metal artifacts also arise from bullets or shrapnel.<xref rid="mp14231-bib-0049" ref-type="ref">
+<sup>49</sup>
+</xref>, <xref rid="mp14231-bib-0050" ref-type="ref">
+<sup>50</sup>
+</xref> We focused on assessing how MAR affects an observer’s performance at detecting low‐contrast lesions in the presence of metal artifacts.</p><p>Signal detection is one of only several clinically relevant tasks for which an observer’s performance may be impacted by the application of MAR. Other clinical tasks performed in the presence of MAR include segmentation of organs in radiation therapy applications, and assessment of metal‐bone interfaces in orthopedics. Ideally, a framework for assessing MAR performance for a specific clinical task should use a study assessing the effect of MAR on an observer’s performance at the appropriate type of task.</p><p>We designed a digital reference object; a numerical phantom that resembled a human head. The anthropomorphic aspects of the phantom are somewhat incidental; the phantom was not intended to be directly representative of a specific clinical situation, but rather to incorporate strongly attenuating metal in some geometries that loosely mimic some commonly found clinical ones — for example, oral lesions can be obscured by metal artifacts resulting from dental fillings.</p><p>The phantom (schematic in Fig. <xref rid="mp14231-fig-0001" ref-type="fig">1</xref>) includes teeth with metal fillings, as well as two disks (corresponding to metal rods on a physical phantom) in the positions of cochlear implants, and two in the position of deep brain stimulators. In the middle of this phantom is a rotatable inset. The signal, when present, is a disk located at the phantom center. On a physical phantom, this signal would be a removable rod. We selected a range of signal contrasts that permitted us to examine the full range of observer performance; the lowest contrast we examined was nearly undetectable by the observer; the highest contrast was easily detectable. Although we did not examine negative contrast signals, negative contrasts can also be clinically relevant in many situations; our framework does not change for negative contrast signals.</p><fig fig-type="Figure" xml:lang="en" id="mp14231-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p> Schematic of phantom. The phantom consists of an sk, an inner disk, and a rotatable inset (interior of the red dashed circle) with an inhomogeneous, lumpy background. The curved red arrow indicates that the inset rotates. The phantom contains metal in locations that are motivated by dental fillings, cochlear implants, and deep brain stimulators. At the phantom center (white arrow) is a low‐contrast signal. This signal corresponds to an interchangeable rod, so it replaces the lumpy background rather than being added to it. Rotating the inset to a different, random angle at each acquisition randomizes the background as well as the relative position of artifacts, avoiding overtraining the observer on a particular phantom configuration. All metal objects outside the inset are at fixed positions. Signal detection studies use the region of interest indicated by the green dashed square. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.wileyonlinelibrary.com/">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="MP-47-3344-g001.jpg"/></fig><p>The inset has inhomogeneous attenuation, generating a lumpy background on the image. Various methods exist for generating such inhomogeneity in a real phantom: An example of a phantom capable of generating multiple realizations of a random, textured background for use in observer studies occurs in the
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-1"><mml:mrow><mml:msup><mml:mi>M</mml:mi><mml:mn>3</mml:mn></mml:msup><mml:mi>R</mml:mi></mml:mrow></mml:math>
+framework.<xref rid="mp14231-bib-0051" ref-type="ref">
+<sup>51</sup>
+</xref> In this case, 3D printing could generate a textured inset that could be rotated between acquisitions. Alternately, the inclusion of movable objects within the phantom could make the phantom dynamic, yielding a different image with each acquisition.</p><p>For each material in the phantom, we adapted publicly available software<xref rid="mp14231-bib-0052" ref-type="ref">
+<sup>52</sup>
+</xref> to interpolate values of the energy‐dependent attenuation <italic toggle="yes">μ</italic>(<italic toggle="yes">E</italic>) from data in the NIST XCOM photon cross section library.<xref rid="mp14231-bib-0053" ref-type="ref">
+<sup>53</sup>
+</xref> For convenience, this phantom consists of geometric primitives: disks and Gaussians centered at various radii. The Radon transform of each of these objects is analytic — a useful feature in numerical simulation of the projection data. Table <xref rid="mp14231-tbl-0002" ref-type="table">2</xref> describes the geometric primitives that make up the phantom.</p><table-wrap id="mp14231-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Phantom parameters. The center of the phantom corresponds to (0 cm, 0 cm).</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="center" rowspan="1" colspan="1">Disk</th><th align="center" rowspan="1" colspan="1">Coordinates of center (cm)</th><th align="center" rowspan="1" colspan="1">Radius (cm)</th><th align="center" rowspan="1" colspan="1">Attenuation</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Outer disk</td><td align="left" rowspan="1" colspan="1">(0,0)</td><td align="char" char="." rowspan="1" colspan="1">12</td><td align="left" rowspan="1" colspan="1">Bone</td></tr><tr><td align="left" rowspan="1" colspan="1">Inner disk</td><td align="left" rowspan="1" colspan="1">(0,0)</td><td align="char" char="." rowspan="1" colspan="1">10</td><td align="left" rowspan="1" colspan="1">Water</td></tr><tr><td align="left" rowspan="1" colspan="1">Inset</td><td align="left" rowspan="1" colspan="1">(0,0)</td><td align="char" char="." rowspan="1" colspan="1">5.9</td><td align="left" rowspan="1" colspan="1">1.05 × water</td></tr><tr><td align="left" rowspan="1" colspan="1">Teeth</td><td align="left" rowspan="1" colspan="1">(7 cos (<italic toggle="yes">nπ</italic>/11),9 sin (<italic toggle="yes">nπ</italic>/11)), <italic toggle="yes">n</italic> = 0,1,…,11</td><td align="char" char="." rowspan="1" colspan="1">0.7</td><td align="left" rowspan="1" colspan="1">Iron</td></tr><tr><td align="left" rowspan="1" colspan="1">Cochlear implants</td><td align="left" rowspan="1" colspan="1">(±11, 0)</td><td align="char" char="." rowspan="1" colspan="1">0.6</td><td align="left" rowspan="1" colspan="1">Iron</td></tr><tr><td align="left" rowspan="1" colspan="1">Deep brain implants</td><td align="left" rowspan="1" colspan="1">(±1, −5.1), rotate with inset</td><td align="char" char="." rowspan="1" colspan="1">0.3</td><td align="left" rowspan="1" colspan="1">Iron</td></tr><tr><td align="left" rowspan="1" colspan="1">Dental fillings</td><td align="left" rowspan="1" colspan="1">Same as teeth</td><td align="char" char="." rowspan="1" colspan="1">0.2</td><td align="left" rowspan="1" colspan="1">Iron</td></tr><tr><td align="left" rowspan="1" colspan="1">Signal (when present)</td><td align="left" rowspan="1" colspan="1">(0,0)</td><td align="char" char="." rowspan="1" colspan="1">0.5</td><td align="left" rowspan="1" colspan="1">(1.00–1.06) × background</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>We experimented with various different metals, and also with removing projection data directly rather than simulating metal. Ultimately to balance realism with simplicity and also create artifacts strong enough to challenge the MAR algorithms, we selected the strongest attenuator (iron) for all metal in the phantom.</p><p>The attenuation of the lumpy background is a sum of <italic toggle="yes">N</italic> Gaussians, <disp-formula id="mp14231-disp-0001"><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-2"><mml:mrow><mml:munderover><mml:mo>∑</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>N</mml:mi></mml:munderover><mml:msub><mml:mi>μ</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:msup><mml:mi>e</mml:mi><mml:mrow><mml:mrow><mml:mo>-</mml:mo><mml:mi>π</mml:mi><mml:mo stretchy="false">|</mml:mo><mml:mi mathvariant="bold">r</mml:mi><mml:mo>-</mml:mo></mml:mrow><mml:msub><mml:mi mathvariant="bold">r</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:msup><mml:mo stretchy="false">|</mml:mo><mml:mn>2</mml:mn></mml:msup><mml:mo stretchy="false">/</mml:mo><mml:msubsup><mml:mi>w</mml:mi><mml:mi>i</mml:mi><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:msup></mml:mrow></mml:math></disp-formula>
+where <bold>r</bold> = (<italic toggle="yes">x</italic>,<italic toggle="yes">y</italic>),
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-3"><mml:msub><mml:mi mathvariant="bold">r</mml:mi><mml:mi mathvariant="bold">i</mml:mi></mml:msub></mml:math>
+,
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-4"><mml:msub><mml:mi>w</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+, and
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-5"><mml:msub><mml:mi>μ</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+determine the centers, widths, and amplitudes of each Gaussian, respectively. We have selected <italic toggle="yes">N</italic> = 20,
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-6"><mml:mrow><mml:msub><mml:mi>w</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mn>1.3</mml:mn><mml:mspace width="0.166667em"/><mml:mo>+</mml:mo><mml:mspace width="0.166667em"/><mml:mn>2</mml:mn><mml:mi>R</mml:mi></mml:mrow></mml:math>
+with <italic toggle="yes">R</italic>∼<italic toggle="yes">N</italic>(0,1) a normally distributed random variable, and
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-7"><mml:msub><mml:mi mathvariant="bold">r</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+also random, with the constraint that
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-8"><mml:mrow><mml:msub><mml:mi>r</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>&lt;</mml:mo><mml:mn>4.9</mml:mn></mml:mrow></mml:math>
+, to keep the lumps confined within the inset radius. The lumps rotate with the inset. The amplitude of each lump is
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-9"><mml:mrow><mml:msub><mml:mi>μ</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msub><mml:mi>μ</mml:mi><mml:mi mathvariant="italic">water</mml:mi></mml:msub><mml:mo>×</mml:mo><mml:mn>1.5</mml:mn><mml:mi>R</mml:mi></mml:mrow></mml:math>
+, where <italic toggle="yes">R</italic>∼<italic toggle="yes">N</italic>(−1,1).</p><p>Using this phantom, we generated projection data that we reconstructed with FBP only, MAR 1, and MAR 2, respectively. The task that an observer performed was determining whether a signal was present at the center of the phantom. We generated each image with the inset oriented at a random angle, corresponding to the rotation of the phantom inset between acquisitions. We introduce this random component in order to prevent overtraining the model observer on a particular pattern of streak artifacts.</p><p>The phantom contains a removable disk signal at the center. The signal can be either present (in which case it is a homogeneous disk at the center) or absent (in which case the surrounding lumpy background is present at the center). At each value of imaging parameters examined, we generated 1000 512 × 512 images, with the inset at a different, random angle for each acquisition. From each image, we extracted a 121 × 121 pixel ROI centered on the origin, with the signal at the ROI center. (To make the study more efficient, when using a physical phantom, it would also be possible to make use of ROIs at other locations or values of <italic toggle="yes">z</italic>).</p></sec><sec id="mp14231-sec-0013"><label>2.2</label><title>Simulating metal artifacts</title><p>Having designed the phantom in Fig. <xref rid="mp14231-fig-0001" ref-type="fig">1</xref>, the next task is to simulate x‐ray projection data using the phantom. Metal artifacts in CT arise from a variety of physical phenomena<xref rid="mp14231-bib-0001" ref-type="ref">
+<sup>1</sup>
+</xref>, <xref rid="mp14231-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref> whose net effect is to corrupt the projection data, resulting in the breakdown of a linear relationship between the log‐attenuation and the measured projections. Since the goal of our study was to demonstrate the feasibility of using our framework of MAR evaluation, we used the simplest possible simulation containing the basic physics of metal artifact generation.</p><p>We generated noisy projection data<xref rid="mp14231-bib-0002" ref-type="ref">
+<sup>2</sup>
+</xref>, <xref rid="mp14231-bib-0054" ref-type="ref">
+<sup>54</sup>
+</xref>, <xref rid="mp14231-bib-0055" ref-type="ref">
+<sup>55</sup>
+</xref> including constant scatter, Poisson noise, and normally distributed electronic readout noise. We generated a tube spectrum from Siemens’ online x‐ray spectrum–generating tool<xref rid="mp14231-bib-0056" ref-type="ref">
+<sup>56</sup>
+</xref> for a tube voltage of 120 kVp. To generate attenuation maps of the phantom, for each material present, we adapted publicly available software<xref rid="mp14231-bib-0052" ref-type="ref">
+<sup>52</sup>
+</xref> to interpolate values of the energy‐dependent attenuation <italic toggle="yes">μ</italic>(<italic toggle="yes">E</italic>) from data in the NIST XCOM photon cross section library.<xref rid="mp14231-bib-0053" ref-type="ref">
+<sup>53</sup>
+</xref> We reconstructed the resulting sinograms using filtered backprojection (FBP) and a Ram‐Lak filter as implemented in <sc>matlab</sc>.<xref rid="mp14231-bib-0057" ref-type="ref">
+<sup>57</sup>
+</xref> Note that because the phantom consists entirely of geometric primitives (disks and Gaussians) whose Radon transforms are analytic, fully analytic reconstruction is possible.</p></sec><sec id="mp14231-sec-0014"><label>2.3</label><title>Metal artifact reduction methods</title><p>The MAR algorithms we implemented were two simple variants of sinogram inpainting, described in Section <xref rid="mp14231-sec-0005" ref-type="sec">I</xref>. We denote these methods MAR 1 and MAR 2. In MAR 1, we segmented the metal from the sinogram. In MAR 2, we segmented the reconstructed image to identify the metal, then forward projected the metal pixels to identify the corresponding data on the sinogram. The metal pixels on the sinogram were then replaced by values interpolated from the remaining data.</p><p>As our MAR algorithms were rudimentary, we selected the threshold for metal segmentation manually, for parameters (dose, signal amplitude) in the middle of our parameter space. These thresholds were not set to automatically adapt to changing parameters. Segmentation algorithms can be sensitive to noise as well as to absolute CT number. With changes in dose, we anticipated that MAR 1 might fail completely, providing the opportunity to check whether our assessment method was able to correctly identify this failure.</p></sec><sec id="mp14231-sec-0015"><label>2.4</label><title>Observer</title><p>We reviewed the use of model observers in CT image quality assessment in Ref. <xref rid="mp14231-bib-0058" ref-type="ref">58</xref>. For an overview of channelized model observers, we refer the reader to Ref. <xref rid="mp14231-bib-0048" ref-type="ref">48</xref>. To summarize briefly, channelized observers perform feature extraction on images, reducing high‐dimensional image data to a few relevant features. Each channel is an image corresponding to a feature, and the channel output is the scalar product of that channel with the image.</p><p>To determine signal detectability, we applied a channelized Hotelling observer (CHO), described on pp. 936–937 of Ref. <xref rid="mp14231-bib-0048" ref-type="ref">48</xref>. The CHO is designed for binary discrimination tasks such as, in this case, detection of a lesion at the center of the phantom. The goal is to classify each image as belonging to class 1 (lesion absent) or class 2 (lesion present). The signal is known exactly, and the background, while known exactly, is both spatially inhomogeneous and rotated to a random angle for each acquisition (see Fig. <xref rid="mp14231-fig-0001" ref-type="fig">1</xref>).</p><p>We refer the reader to<xref rid="mp14231-bib-0048" ref-type="ref">
+<sup>48</sup>
+</xref>, <xref rid="mp14231-bib-0058" ref-type="ref">
+<sup>58</sup>
+</xref> for information about different options for channels. While USFDA does not specify the particular model observer or types of channels that manufacturers should use in demonstrations of imaging CT performance, the observer and channels should be motivated by human performance. In this case we have elected to use ten dense difference of Gaussian (DDOG) channels; DDOG channels have been validated against human performance, with which they correlate well, following noise regularization.<xref rid="mp14231-bib-0059" ref-type="ref">
+<sup>59</sup>
+</xref> We determined the number of channels by investigating AUC as a function of channel number. We found that the task in this situation was a low‐order one, for which the AUC was above 0.5 only for the first seven channels, so that the use of ten channels was sufficient. In Section <xref rid="mp14231-sec-0016" ref-type="sec">2.E</xref> we discuss the AUC as a measure of observer performance.</p></sec><sec id="mp14231-sec-0016"><label>2.5</label><title>Figure of merit</title><p>The AUC is a common summary figure of merit for observer performance. Here, we describe the estimation of the AUC. After extracting ROIs from each image, as shown in Fig. <xref rid="mp14231-fig-0001" ref-type="fig">1</xref>, the ROI pixel values were cast as a <italic toggle="yes">q</italic>,× 1 column vector, <bold>g</bold>. Define <italic toggle="yes">p</italic>≪<italic toggle="yes">q</italic> as the number of channels. The weights defining each channel were collected into respective columns of a <italic toggle="yes">q</italic> × <italic toggle="yes">p</italic> channel matrix, <bold>U</bold>, which upon application to each image yielded a <italic toggle="yes">p</italic> × 1 channel output vector
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-10"><mml:mrow><mml:mi mathvariant="bold">v</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msup><mml:mi mathvariant="bold">U</mml:mi><mml:mi>T</mml:mi></mml:msup><mml:mi mathvariant="bold">g</mml:mi></mml:mrow></mml:math>
+. In our study,
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-11"><mml:mrow><mml:mi>q</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msup><mml:mn>121</mml:mn><mml:mn>2</mml:mn></mml:msup><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mn>14</mml:mn><mml:mspace width="0.166667em"/><mml:mn>641</mml:mn></mml:mrow></mml:math>
+and <italic toggle="yes">p</italic> = 10.</p><p>Following the notation and methods of Wunderlich and Noo,<xref rid="mp14231-bib-0060" ref-type="ref">
+<sup>60</sup>
+</xref> we denote the means and covariance matrices of
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-12"><mml:msub><mml:mi mathvariant="bold">v</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+(<italic toggle="yes">i</italic> = 1,2) as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-13"><mml:msub><mml:mi mathvariant="bold-italic">μ</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+and
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-14"><mml:msub><mml:mi mathvariant="normal">Σ</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+, respectively. Define
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-15"><mml:mrow><mml:mi mathvariant="normal">Δ</mml:mi><mml:mi mathvariant="bold-italic">μ</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msub><mml:mi>μ</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo>-</mml:mo><mml:msub><mml:mi>μ</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>.</mml:mo></mml:mrow></mml:math>
+In addition, let
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-16"><mml:mrow><mml:mover><mml:mi mathvariant="normal">Σ</mml:mi><mml:mo>¯</mml:mo></mml:mover><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:msub><mml:mi mathvariant="normal">Σ</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>+</mml:mo><mml:msub><mml:mi mathvariant="normal">Σ</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo stretchy="false">/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math>
+. In this notation, the template for a CHO is
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-17"><mml:mrow><mml:mi mathvariant="bold">w</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msup><mml:mover><mml:mi mathvariant="normal">Σ</mml:mi><mml:mo>¯</mml:mo></mml:mover><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup><mml:mi mathvariant="normal">Δ</mml:mi><mml:mi mathvariant="bold-italic">μ</mml:mi></mml:mrow></mml:math>
+. We assumed that
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-18"><mml:mrow><mml:msub><mml:mi mathvariant="normal">Σ</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msub><mml:mi mathvariant="normal">Σ</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mi mathvariant="normal">Σ</mml:mi></mml:mrow></mml:math>
+, simplifying the CHO template to <disp-formula id="mp14231-disp-0002"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-19"><mml:mrow><mml:mi mathvariant="bold">w</mml:mi><mml:mo>=</mml:mo><mml:msup><mml:mi mathvariant="normal">Σ</mml:mi><mml:mrow><mml:mo>-</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msup><mml:mi mathvariant="normal">Δ</mml:mi><mml:mi mathvariant="bold-italic">μ</mml:mi><mml:mo>.</mml:mo></mml:mrow></mml:math></disp-formula>
+</p><p>To classify an image with a channel output vector <bold>v</bold>, the CHO starts by generating a test statistic,
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-20"><mml:mrow><mml:mi>t</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msup><mml:mi mathvariant="bold">w</mml:mi><mml:mi>T</mml:mi></mml:msup><mml:mi mathvariant="bold">v</mml:mi></mml:mrow></mml:math>
+. We assume that the test statistic <italic toggle="yes">t</italic>, is normally distributed for each class. In the presence of strong artifacts, the assumption that <italic toggle="yes">t</italic> remains normal requires some justification. The majority of the streak artifacts are nonrandom in our experiment, as they arise from implants with fixed locations relative to the signal and background. These artifacts contribute to the image at the signal location in a deterministic way. As a result, the randomness of the test statistic is primarily influenced by the statistical variations in the pixel values due to the photon counting noise at the detector, which is transferred to the image domain during the reconstruction process. There is also a contribution to the randomness in the image values at the signal location from the variation in streaks due to the random rotation of the two high‐contrast implants</p><p>The test statistic <italic toggle="yes">t</italic> is a weighted sum of image values in the area of the expected signal. As per the Central Limit Theorem, the sum of a large number of random variables is asymptotically Gaussian, even in the case of as few as ten random values, and regardless of the probability distribution functions of those variables.</p><p>The observer signal to noise ratio (SNR), a figure of merit related to the AUC, is then <disp-formula id="mp14231-disp-0003"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-21"><mml:mrow><mml:msup><mml:mtext>SNR</mml:mtext><mml:mn>2</mml:mn></mml:msup><mml:mo>=</mml:mo><mml:mfrac><mml:mrow><mml:mo stretchy="false">|</mml:mo><mml:msub><mml:mover accent="true"><mml:mi>t</mml:mi><mml:mo stretchy="false">¯</mml:mo></mml:mover><mml:mn>1</mml:mn></mml:msub><mml:mo>-</mml:mo><mml:msub><mml:mover accent="true"><mml:mi>t</mml:mi><mml:mo stretchy="false">¯</mml:mo></mml:mover><mml:mn>2</mml:mn></mml:msub><mml:msup><mml:mo stretchy="false">|</mml:mo><mml:mn>2</mml:mn></mml:msup></mml:mrow><mml:mrow><mml:mfrac><mml:mn>1</mml:mn><mml:mn>2</mml:mn></mml:mfrac><mml:mfenced close=")" open="(" separators=""><mml:msubsup><mml:mi>σ</mml:mi><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:mo>+</mml:mo><mml:msubsup><mml:mi>σ</mml:mi><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mn>2</mml:mn></mml:msub></mml:mrow><mml:mn>2</mml:mn></mml:msubsup></mml:mfenced></mml:mrow></mml:mfrac></mml:mrow></mml:math></disp-formula>
+with the AUC then being <disp-formula id="mp14231-disp-0004"><label>(3)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-22"><mml:mrow><mml:mtext>AUC</mml:mtext><mml:mo>=</mml:mo><mml:mi mathvariant="normal">Φ</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mtext>SNR</mml:mtext><mml:mo stretchy="false">/</mml:mo><mml:msqrt><mml:mn>2</mml:mn></mml:msqrt><mml:mo stretchy="false">)</mml:mo><mml:mo>,</mml:mo></mml:mrow></mml:math></disp-formula>
+where Φ(<italic toggle="yes">x</italic>) is the cumulative distribution function for the standard normal distribution (see p. 819 of Ref. <xref rid="mp14231-bib-0048" ref-type="ref">48</xref>).</p><p>In practice, estimates of the AUC use a finite set of images. The finiteness of the image set can introduce bias in the estimate.<xref rid="mp14231-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref>, <xref rid="mp14231-bib-0062" ref-type="ref">
+<sup>62</sup>
+</xref>, <xref rid="mp14231-bib-0063" ref-type="ref">
+<sup>63</sup>
+</xref> We now consider two methods of estimating the AUC that provide upper and lower bounds on the bias: The resubstitution and hold‐out methods. In general, resubstitution estimates of the AUC are positively biased, and are higher than the AUC for an infinitely trained CHO, whereas estimates obtained via hold‐out are lower.<xref rid="mp14231-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref> Using both methods, and identifying the value of AUC to which they converge as the number of images becomes infinite, can provide an unbiased estimate of the AUC.<xref rid="mp14231-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref>
+</p><p>The first method we examine is the resubstitution method, which uses the same
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-23"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+images for training and testing the observer. Resubstitution uses the full
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-24"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+images to compute all terms in Eq. (<xref rid="mp14231-disp-0003" ref-type="disp-formula">2</xref>), which yields the AUC via Eq. (<xref rid="mp14231-disp-0004" ref-type="disp-formula">3</xref>). While resubstitution has the advantage of simplicity and efficiency, because one does not need to partition the data set, the result is positively biased due to re‐use of the data and the finiteness of the image set.<xref rid="mp14231-bib-0064" ref-type="ref">
+<sup>64</sup>
+</xref>
+</p><p>The second strategy, called the hold‐out method, uses independent image sets for training and testing, with the training set containing
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-25"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+images and the test set containing the remaining
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-26"><mml:mrow><mml:mi>N</mml:mi><mml:mo>-</mml:mo><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:mrow></mml:math>
+images, where <italic toggle="yes">N</italic> is the total size of the image set.</p><p>Estimating the AUC using the hold‐out method requires calculating different terms of the SNR in Eq. (<xref rid="mp14231-disp-0003" ref-type="disp-formula">2</xref>) using either the training set or the test set. Training the observer, that is, calculating the Hotelling template in Eq. (<xref rid="mp14231-disp-0002" ref-type="disp-formula">1</xref>) uses only the training images. Testing the observer means applying this template to the images in the test set, that is, calculating the test statistics
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-27"><mml:mrow><mml:msub><mml:mi>t</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msup><mml:mi mathvariant="bold">w</mml:mi><mml:mi>T</mml:mi></mml:msup><mml:msub><mml:mi mathvariant="bold">v</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>i</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>2</mml:mn><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow></mml:math>
+with the
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-28"><mml:msub><mml:mi mathvariant="bold">v</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:math>
+computed using only the test images. Eqs. (<xref rid="mp14231-disp-0003" ref-type="disp-formula">2</xref>) and (<xref rid="mp14231-disp-0004" ref-type="disp-formula">3</xref>) then yield the AUC.</p><p>The resubstitution and hold‐out results together generate an “antler plot” (Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>), a version of the “learning curve” used to examine the performance of machine learning classifiers.<xref rid="mp14231-bib-0063" ref-type="ref">
+<sup>63</sup>
+</xref> The antler plot shows the AUC estimated via the resubstitution and hold‐out methods as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-29"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+varies from 25 to 1000. At each value of signal contrast, we averaged AUC results over 50 different image sets, selected randomly; the error bars indicate the standard deviation over these 50 measurements. As expected,<xref rid="mp14231-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref>, <xref rid="mp14231-bib-0062" ref-type="ref">
+<sup>62</sup>
+</xref> the AUC obtained by both methods has power‐law dependence on
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-30"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+. The resubstitution method demonstrates positive bias, whereas the hold‐out method is slightly negatively biased. Denote the value of the AUC to which the resubstitution and holdout methods converge as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-31"><mml:mrow><mml:msub><mml:mi>N</mml:mi><mml:mi>t</mml:mi></mml:msub><mml:mo stretchy="false">→</mml:mo><mml:mi>∞</mml:mi></mml:mrow></mml:math>
+as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-32"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+— this would be the unbiased AUC calculated from an infinite number of images. We can obtain an estimate of
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-33"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+by fitting the antler plot data to lines;
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-34"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+is the <italic toggle="yes">y</italic>‐intercept of both lines, at which the resubstitution and hold‐out methods converge as the training set becomes large.</p><fig fig-type="Figure" xml:lang="en" id="mp14231-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p> These plots compare observer performance at a signal detection task with no metal artifact reduction (MAR) (red), MAR 1 (green), and MAR 2 (black). The two plots in (a) and (b) are “antler plots”<xref rid="mp14231-bib-0061" ref-type="ref">
+<sup>61</sup>
+</xref>, <xref rid="mp14231-bib-0062" ref-type="ref">
+<sup>62</sup>
+</xref> demonstrating variation of area under the ROC curve (AUC) with
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-35"><mml:mrow><mml:mn>1</mml:mn><mml:mo stretchy="false">/</mml:mo><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:mrow></mml:math>
+, the size of the training set (using the hold‐out method) or the size of the image set (using resubstitution). The signal amplitudes are 1.01 (a) and 1.03 (b) times background. We include both figures in order to demonstrate that as the separation between AUC values changes, one might need different numbers of images to establish the existence of a statistically significant difference in performance. The error bars shown are the standard deviation of the values over 50 repetitions of the measurement. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.wileyonlinelibrary.com/">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="MP-47-3344-g002.jpg"/></fig><p>Note that the appropriate size of
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-36"><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub></mml:math>
+depends on the specific claims that an investigator wishes to make. For example, resolving the large difference between MAR 2 and FBP performance is easier than resolving the finer difference between MAR 2 and MAR 1 performance. Establishing any performance differences is more difficult at lower signal contrast [Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>(a)] than at higher signal contrast [Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>(b)], where the performances are better separated.</p><p>To gain an overall understanding of performance, generating antler plots for a few different values of signal amplitude is helpful. For example, in Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>(b), resubstitution with 100 images is enough to resolve differences. In Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>(a), closer to 500 images would be required.</p></sec></sec><sec id="mp14231-sec-0017"><label>3</label><title>RESULTS</title><p>Using the antler plot formalism and methods in Section <xref rid="mp14231-sec-0011" ref-type="sec">2</xref>, we generated detectability curves (Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>). These curves are the final product of our framework for MAR assessment, summarizing the performance of our CHO on two different MAR algorithms as well as FBP alone, over a range of signal amplitudes [Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(a)] and radiation doses [Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(b)] . The error bars are smaller than the markers.</p><fig fig-type="Figure" xml:lang="en" id="mp14231-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p> Detectability curves, demonstrating variation of area under the ROC curve with (a) the amplitude of the disk signal relative to the background, dose fixed at 1e6 a.u., and (b) dose, signal amplitude fixed at 1.03 times background. Dashed lines indicate equivalent points. The data in green demonstrate the nonlinearity of metal artifact reduction algorithms, in terms of performance vs dose. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.wileyonlinelibrary.com/">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="MP-47-3344-g003.jpg"/></fig><p>Each point on the curves was calculated by extrapolating the resubstitution and holdout arms of the antler plot to
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-37"><mml:mrow><mml:mn>1</mml:mn><mml:mo stretchy="false">/</mml:mo><mml:msub><mml:mi>N</mml:mi><mml:mi>T</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mn>0</mml:mn></mml:mrow></mml:math>
+and calculating the intercepts, denoted as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-38"><mml:msubsup><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>h</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msubsup></mml:math>
+. Each measurement was repeated 50 times using random image sets.
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-39"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+was then estimated as (
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-40"><mml:mrow><mml:mrow><mml:mo stretchy="false">⟨</mml:mo><mml:msubsup><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>r</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msubsup><mml:mo stretchy="false">⟩</mml:mo></mml:mrow><mml:mo>+</mml:mo><mml:mrow><mml:mo stretchy="false">⟨</mml:mo><mml:msubsup><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>h</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msubsup><mml:mo stretchy="false">⟩</mml:mo></mml:mrow><mml:mrow><mml:mo stretchy="false">)</mml:mo><mml:mo stretchy="false">/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:mrow></mml:math>
+, where the angle brackets denote the mean over the 50 repetitions.</p><p>To estimate the error, we calculated contributions from bias and variance. The maximum error due to bias was estimated as one half the difference between the values of
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-41"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+obtained by the resubstitution and holdout methods:
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-42"><mml:mrow><mml:msub><mml:mi>ϵ</mml:mi><mml:mi>b</mml:mi></mml:msub><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:mrow><mml:mo stretchy="false">|</mml:mo><mml:msubsup><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>r</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msubsup><mml:mo>-</mml:mo><mml:msubsup><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>h</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:msubsup><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:mo stretchy="false">/</mml:mo><mml:mn>2</mml:mn></mml:mrow></mml:math>
+. The error due to variance
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-43"><mml:msub><mml:mi>ϵ</mml:mi><mml:mi>v</mml:mi></mml:msub></mml:math>
+was estimated using the standard deviation of the mean of
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-44"><mml:msub><mml:mtext>AUC</mml:mtext><mml:mi>∞</mml:mi></mml:msub></mml:math>
+over 50 repetitions. The root‐mean‐square error <italic toggle="yes">ε</italic> was calculated as
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-45"><mml:mrow><mml:mi>ϵ</mml:mi><mml:mspace width="0.166667em"/><mml:mo>=</mml:mo><mml:mspace width="0.166667em"/><mml:msqrt><mml:mrow><mml:msubsup><mml:mi>ϵ</mml:mi><mml:mi>b</mml:mi><mml:mn>2</mml:mn></mml:msubsup><mml:mo>+</mml:mo><mml:msubsup><mml:mi>ϵ</mml:mi><mml:mi>v</mml:mi><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:msqrt></mml:mrow></mml:math>
+, to include contributions from bias and variance. The errors are of the order
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-46"><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>-</mml:mo><mml:mn>3</mml:mn></mml:mrow></mml:msup></mml:math>
+and are too small to be visible on Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>.</p><p>Note that, although sufficient for this framework, error bars calculated in this manner underestimate the true error, as the samples used to calculate the standard deviation are actually correlated. A more thorough error analysis would make use of a multireader, multicase variance analysis involving model observers trained on separate image sets, and tested on an independent set of images. The USFDA has published a software tool to assist with the setup of such analyses.<xref rid="mp14231-bib-0065" ref-type="ref">
+<sup>65</sup>
+</xref>
+</p><p>The curves in Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(a) show the AUC as a function of signal amplitude. The results are as expected. At all values of the signal amplitude, both MAR algorithms improve the detectability of signals. At all values of signal amplitude, MAR 2 (image‐based metal segmentation) outperforms MAR 1 (sinogram‐based metal segmentation), with statistically significant differences in the results.</p><p>However, when we vary the dose (right), we see that the above observation does not hold for all doses. For a range of doses, the application of MAR 1 in fact degrades the image as compared to FBP. The failure of MAR 1 occurs because MAR 1 attempts to segment metal projections in sinogram space, a process that is very sensitive to image noise. A threshold that is satisfactory at one level of dose quickly breaks down at other doses until at different noise levels, the thresholding is unable to identify metal pixels, and MAR 1 has no effect on the image at all. By looking at the images corrected by MAR 1 (Fig. <xref rid="mp14231-fig-0004" ref-type="fig">4</xref>), the breakdown is visually obvious — and our performance assessment framework is able to identify it.</p><fig fig-type="Figure" xml:lang="en" id="mp14231-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p> This figure illustrates the detectability data laid out in Fig. <xref rid="mp14231-fig-0002" ref-type="fig">2</xref>. These images show the performance of filtered backprojection, metal artifact reduction 1 (MAR 1), and MAR 2 at three different doses (a–c). MAR 1 involves sinogram‐based thresholding; the procedure is more robust to changing signal amplitude, but is fairly sensitive to changes in image noise. At intermediate doses, MAR 1 begins to introduce artifacts, before failing completely in Panel (c). MAR 2 performance, in contrast, increases as the dose goes up. The detectability curves identify these features. [Color figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.wileyonlinelibrary.com/">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="MP-47-3344-g004.jpg"/></fig><p>An unusual feature of this setup is that we do not expect an AUC equal to 0.5 when the signal amplitude is equal to the background, that is on the left hand side of the plots in Figs. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(a)–<xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(b). The lumps are Gaussian with random widths, whereas the signal is a homogeneous disk. Even when the signal amplitude is equal to the mean background, a small but discriminable difference exists between the signal present and signal absent case, and the observer is capable of identifying this difference.</p></sec><sec id="mp14231-sec-0018"><label>4</label><title>DISCUSSION</title><p>We have explored a potential framework for assessing MAR algorithm performance by developing phantoms for clinical tasks that are potentially affected by MAR, examining how MAR affects a model observer’s task performance, and statistically analyzing the results. In particular, we have explored the feasibility of this framework for LCD tasks, by using computer model observers to examine the effect of two sinogram inpainting algorithms on model observer performance. Our results showed that the observer’s task performance in the presence of MAR was strongly dependent on object and imaging parameters, suggesting that MAR algorithm validation should cover the full range parameters over which algorithm performance is indicated. Our model observer‐based framework for assessing MAR performance was able to successfully detect the failure of the MAR algorithms as we changed parameters.</p><p>Data obtained via model observer frameworks may be useful as partial support for labeling claims on MAR performance. For example, for MAR 2, the data in Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(b) might support a statement like “In a simulation study based on a numerical head phantom with metal implants, MAR 2 improved low‐contrast signal detectability over a range of signal amplitudes and doses as compared to both MAR 1 and FBP alone.”</p><p>The data in Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>(b), which show a maximum AUC difference of approximately 0.2 between FBP and MAR 2 might also support the addition of more quantitative statements such as “MAR 2 improved the AUC by up to 0.2 over FBP alone.” (A quantitative comparison to MAR 1 might be misleading, since over a range of doses, MAR 1 did not perform as well as FBP.)</p><p>The quantitative results were consistent with the results we would have expected based on visual assessment of the images. To more completely characterize the effect of a MAR algorithm on signal detectability, we recommend that investigators present the full performance curves as functions of object and imaging parameters, such as signal amplitude and dose. As illustrated by the results in Fig. <xref rid="mp14231-fig-0003" ref-type="fig">3</xref>, presenting the entire detectability curve provides a more complete understanding of each MAR algorithm’s performance characteristics, as well as an understanding of the particular parameters at which any comparison is made. A summary statistic for the difference in algorithm performance based on the difference in the areas under these curves might be a useful alternative to point‐based measures; however, the development of such a statistic would require further investigation. Another important point is that MAR algorithms may work well far from metal–tissue interfaces, while obscuring details in an image that are close to metal objects. A methodology such as the one described in this paper might allow detailed exploration of those limitations, and development of either appropriate performance claims or disclaimers.</p><p>Although the main forms of CHO channels have been extensively validated against human performance, little work has been done in the area of validating CHO channels in situations where the image has strongly oriented features (streaks). Further investigation along these lines would be valuable.</p><p>We would envision that an investigator intending to make claims regarding MAR performance would be responsible for validating the results of simulation studies with a limited dataset using actual images of a physical phantom, to demonstrate that the simulation is representative of actual device performance. Clinical images could also be a useful supplement.</p><p>At present, our framework is simulation based and therefore the need for many images is not a problem. Practically, however, CT scanners are not designed to allow repeated scans of a phantom in a short period. To make our framework practical using real data, we would want to obtain statistically significant results using tens of images. Many options exist to optimize the framework we describe in this paper to be less burdensome. For example, if the phantom is designed with multiple signals in the inset, multiple ROIs could be obtained from a single acquisition. Careful consideration would have to be devoted to the size of the ROIs vs the size of the signals, as well as the selection of ROIs. ROIs could also be extracted at different <italic toggle="yes">z</italic> positions.</p><p>In the context of validation of radiation dose reduction by iterative reconstruction algorithms, Popescu and Myers<xref rid="mp14231-bib-0066" ref-type="ref">
+<sup>66</sup>
+</xref> have demonstrated that the use of signal localization tasks is potentially much more efficient than the use of signal detection tasks.</p><p>The application of iterative reconstruction algorithms can sometimes result in metal artifact reduction, despite the algorithms not having been designed with that specific purpose in mind.<xref rid="mp14231-bib-0042" ref-type="ref">
+<sup>42</sup>
+</xref> The fundamentals of our framework for assessing MAR are independent of the nature of the MAR algorithm; a similar framework could be applied to assess whether iterative reconstruction can enhance low‐contrast detectability in the vicinity of metal, as compared to FBP.</p><p>Although we have designed our methods with multidetector CT in mind, it is likely that the general framework can be adapted for use in dental cone beam CT, particularly since we used a head phantom.</p><p>We note that while some clinical tasks that MAR potentially impacts involve detection of low‐contrast lesions — for example, detection of malignant rectal lymph nodes in the presence of hip implants; oral lesions in the presence of artifacts from dental fillings — others do not. In the context of radiation therapy, for example, MAR is applied to segmenting organs — a task that depends on the precise delineation of the organ boundaries, as opposed to LCD. In some orthopedic applications, accurate reconstruction of the bone–metal interface is a priority. A complete task‐based framework for MAR evaluation would include multiple phantoms and tasks reflecting multiple clinical scenarios, as well as analysis methods.</p><p>The USFDA envisions public and validated tools supporting the types of analyses described in this paper. These tools would include digital phantoms, models of the imaging physics, and methods for analyzing the resulting images and generating metrics of image quality. Some of these tools, especially the statistical analysis tools, are amenable to standardization, while others, like the phantom, might require customization to reflect a particular vendor’s hardware or MAR algorithm. Although manufacturers’ individual MAR algorithms are proprietary, phantoms, models of the observer, and statistical analysis of the results can exist outside of the competitive space, so that the potential exists for collaboration on shared development, dissemination, and validation of better phantoms and accurate simulation tools. Collaborations of this type could potentially lead to increased reliance on simulation tools for system evaluation and future regulatory decision‐making. The development of such simulation tools is a priority to USFDA.<xref rid="mp14231-bib-0067" ref-type="ref">
+<sup>67</sup>
+</xref>, <xref rid="mp14231-bib-0068" ref-type="ref">
+<sup>68</sup>
+</xref>, <xref rid="mp14231-bib-0069" ref-type="ref">
+<sup>69</sup>
+</xref>
+</p><p>The utility of image quality assessment in the presence of metal artifacts extends beyond the evaluation of MAR algorithm performance, and has the potential to provide more precise information about artifact generation than the plethora of “CT compatibility” claims presently made regarding medical devices containing metal. Such assessments would be valuable to vendors and to consumers of the devices.</p></sec><sec id="mp14231-sec-0019"><label>5</label><title>CONCLUSIONS</title><p>We explored the feasibility of a potential task‐based framework for the objective assessment of the effect of CT MAR algorithms on low‐contrast detectability, which is an important component of overall MAR performance. Other phantoms, tasks, and analysis methods could be developed to assess other aspects of MAR performance.</p><p>We tested our framework on two sinogram inpainting algorithms: Sinogram‐based and image‐based projection completion. Our framework involved the use of a signal detection task in the presence of a variable background, the application of a model observer validated against human performance, and ROC‐based methods for statistical analysis of the results.</p><p>We demonstrated that our method was able to distinguish observer performance in the presence of MAR from that when MAR was not used. Furthermore, the method was able to distinguish observer performance in the presence of two different MAR algorithms. We also found that MAR algorithms do not always enhance the detectability of low‐contrast lesions in the presence of metal. Rather, the degree to which they improved this task‐specific aspect of image quality depended sensitively on parameters like signal amplitude and dose, and that if applied in incorrect parameter regimes, MAR could in fact degrade lesion detectability.</p><p>The USFDA encourages the use of simulation as partial support for claims regarding artifact reduction. Simulation offers the advantage that large numbers of images, and new, complex objects are available. However, in some cases, simulation results may need to be validated with a dataset based on actual phantom images; additional work is required to optimize the framework in this paper to be suitable for use with practical numbers of real phantom images. Many options exist for this optimization, including the use of search tasks, which can potentially yield the same statistical power using fewer images.<xref rid="mp14231-bib-0066" ref-type="ref">
+<sup>66</sup>
+</xref>
+</p></sec><sec sec-type="COI-statement" id="mp14231-sec-0021"><title>CONFLICT OF INTEREST</title><p>This work was performed when JYV was employed at the USFDA. The authors have no relevant conflict of interest to disclose.</p></sec></body><back><ack id="mp14231-sec-0020"><title>ACKNOWLEDGMENTS</title><p>The mention of commercial entities, or commercial products, their sources, or their use in connection with material reported herein is not to be construed as either an actual or implied endorsement of such entities or products by the Department of Health and Human Services or the U.S. Food and Drug Administration. M. Leifer acknowledges funding by an appointment to the Research Participation Program at the Center for Device and Radiological Health administered by the Oak Ridge Institute for Science and Education through an interagency agreement between the U.S. Department of Energy and U.S. Food and Drug Administration. The authors wish to acknowledge Colin Versteeg, who was also funded by an appointment to the Program.</p></ack><ref-list content-type="cited-references" id="mp14231-bibl-0001"><title>References</title><ref id="mp14231-bib-0001"><label>1</label><mixed-citation publication-type="book" id="mp14231-cit-0001">
+<string-name name-style="western">
+<surname>Bushberg</surname>
+<given-names>JT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seibert</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leidholdt</surname>
+<given-names>EM</given-names>
+</string-name> Jr., <string-name name-style="western">
+<surname>Boone</surname>
+<given-names>JM</given-names>
+</string-name>. <source xml:lang="en">The Essential Physics of Medical Imaging</source>, 2nd edition. <publisher-loc>Philadelphia</publisher-loc>: <publisher-name>Lippincott Williams &amp; Wilkins</publisher-name>; <year>2002</year>.</mixed-citation></ref><ref id="mp14231-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="mp14231-cit-0002">
+<string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuyts</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dupont</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchal</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suetens</surname>
+<given-names>P.</given-names>
+</string-name>
+<article-title>Metal streak artifacts in X‐ray computed tomography: a simulation study</article-title>. <source xml:lang="en">IEEE Trans Nucl Sci</source>. <year>1999</year>;<volume>46</volume>:<fpage>691</fpage>–<lpage>696</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="mp14231-cit-0003">
+<string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuyts</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dupont</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchal</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suetens</surname>
+<given-names>P.</given-names>
+</string-name>
+<article-title>Reduction of metal streak artifacts in x‐ray computed tomography using a transmission maximum a posteriori algorithm</article-title>. <source xml:lang="en">IEEE Trans Nucl Sci</source>. <year>2000</year>;<volume>47</volume>:<fpage>977</fpage>–<lpage>981</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="mp14231-cit-0004">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kerns</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nute</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>An evaluation of three commercially available metal artifact reduction methods for CT imaging</article-title>. <source xml:lang="en">Phys Med Biol</source>. <year>2015</year>;<volume>60</volume>:<fpage>1047</fpage>.<pub-id pub-id-type="pmid">25585685</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1088/0031-9155/60/3/1047</pub-id><pub-id pub-id-type="pmcid">PMC4311882</pub-id></mixed-citation></ref><ref id="mp14231-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="mp14231-cit-0005">
+<string-name name-style="western">
+<surname>Andersson</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dahlgren</surname>
+<given-names>CV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reizenstein</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahnesjò</surname>
+<given-names>A.</given-names>
+</string-name>
+<string-name name-style="western">
+<surname>Thunberg</surname>
+<given-names>P.</given-names>
+</string-name>
+<article-title>Evaluation of two commercial CT metal artifact reduction algorithms for use in proton radiotherapy treatment planning in the head and neck area</article-title>. <source xml:lang="en">Med Phys</source>. <year>2018</year>;<volume>45</volume>:<fpage>4329</fpage>–<lpage>4344</lpage>.<pub-id pub-id-type="pmid">30076784</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mp.13115</pub-id></mixed-citation></ref><ref id="mp14231-bib-0006"><label>6</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0006">
+<string-name name-style="western">
+<surname>Wolford</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palso</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bercovitz</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Hospitalization for total hip replacement among inpatients aged 45 and over: United States, 2000‐2010</article-title>. NCHS data brief, no 186, Technical report,National Center for Health Statistics, Hyattsville MD; <year>2015</year>.<pub-id pub-id-type="pmid">25714040</pub-id></mixed-citation></ref><ref id="mp14231-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="mp14231-cit-0007">
+<string-name name-style="western">
+<surname>Kremers</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larson</surname>
+<given-names>DR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crowson</surname>
+<given-names>CS</given-names>
+</string-name>, et al. <article-title>Prevalence of total hip and knee replacement in the United States</article-title>. <source xml:lang="en">J Bone Joint Surg</source>. <year>2015</year>;<volume>97</volume>:<fpage>1386</fpage>.<pub-id pub-id-type="pmid">26333733</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2106/JBJS.N.01141</pub-id><pub-id pub-id-type="pmcid">PMC4551172</pub-id></mixed-citation></ref><ref id="mp14231-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="mp14231-cit-0008">
+<string-name name-style="western">
+<surname>Brenner</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>EJ.</given-names>
+</string-name>
+<article-title>Computed tomography ‐ an increasing source of radiation exposure</article-title>. <source xml:lang="en">N Engl J Med</source>. <year>2007</year>;<volume>357</volume>:<fpage>2277</fpage>–<lpage>2284</lpage>.<pub-id pub-id-type="pmid">18046031</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMra072149</pub-id></mixed-citation></ref><ref id="mp14231-bib-0009"><label>9</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0009">
+<collab collab-type="authors">Siemens Medical Systems, Inc.</collab>
+<article-title>510(k) Summary for iMAR</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K142584">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K142584</ext-link>; <year>2015</year>.</mixed-citation></ref><ref id="mp14231-bib-0010"><label>10</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0010">
+<collab collab-type="authors">Toshiba Medical Systems Corporation</collab>
+. <article-title>510(k) Summary for the Aquilion ONE Vision</article-title>, V6.0. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K132222">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K132222</ext-link>; <year>2013</year>.</mixed-citation></ref><ref id="mp14231-bib-0011"><label>11</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0011">
+<collab collab-type="authors">Siemens Medical Systems, Inc</collab>
+. <article-title>510(k) Summary for the Somatom Definition AS Open</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K130901">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K130901</ext-link>; <year>2014</year>.</mixed-citation></ref><ref id="mp14231-bib-0012"><label>12</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0012">
+<collab collab-type="authors">Philips Medical Systems (Cleveland), Inc</collab>
+. <article-title>510(k) Summary for Philips Ingenuity CT</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K160743">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K160743</ext-link>; <year>2016</year>.</mixed-citation></ref><ref id="mp14231-bib-0013"><label>13</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0013">
+<collab collab-type="authors">GE Medical Systems, L.L.C.</collab>
+<article-title>510(k) Summary for Revolution CT</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K163213">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K163213</ext-link>; <year>2016</year>.</mixed-citation></ref><ref id="mp14231-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="mp14231-cit-0014">
+<string-name name-style="western">
+<surname>Glover</surname>
+<given-names>GH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pelc</surname>
+<given-names>NJ.</given-names>
+</string-name>
+<article-title>An algorithm for the reduction of metal clip artifacts in CT reconstructions</article-title>. <source xml:lang="en">Med Phys</source>. <year>1981</year>;<volume>8</volume>:<fpage>799</fpage>–<lpage>807</lpage>.<pub-id pub-id-type="pmid">7322078</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.595032</pub-id></mixed-citation></ref><ref id="mp14231-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="mp14231-cit-0015">
+<string-name name-style="western">
+<surname>Kalender</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hebel</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebersberger</surname>
+<given-names>J.</given-names>
+</string-name>
+<article-title>Reduction of CT artifacts caused by metallic implants</article-title>. <source xml:lang="en">Radiology</source>. <year>1987</year>;<volume>164</volume>:<fpage>576</fpage>–<lpage>577</lpage>.<pub-id pub-id-type="pmid">3602406</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1148/radiology.164.2.3602406</pub-id></mixed-citation></ref><ref id="mp14231-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="mp14231-cit-0016">
+<string-name name-style="western">
+<surname>Karimi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cosman</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wald</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martz</surname>
+<given-names>H.</given-names>
+</string-name>
+<article-title>Segmentation of artifacts and anatomy in CT metal artifact reduction</article-title>. <source xml:lang="en">Med Phys</source>. <year>2012</year>;<volume>39</volume>:<fpage>5857</fpage>–<lpage>5868</lpage>.<pub-id pub-id-type="pmid">23039624</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.4749931</pub-id></mixed-citation></ref><ref id="mp14231-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="mp14231-cit-0017">
+<string-name name-style="western">
+<surname>Veldkamp</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joemai</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Molen</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geleijns</surname>
+<given-names>J.</given-names>
+</string-name>
+<article-title>Development and validation of segmentation and interpolation techniques in sinograms for metal artifact suppression in CT</article-title>. <source xml:lang="en">Med Phys</source>. <year>2010</year>;<volume>37</volume>:<fpage>620</fpage>–<lpage>628</lpage>.<pub-id pub-id-type="pmid">20229871</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.3276777</pub-id></mixed-citation></ref><ref id="mp14231-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="mp14231-cit-0018">
+<string-name name-style="western">
+<surname>Hinderling</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rùegsegger</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anliker</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dietschi</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Computed tomography reconstruction from hollow projections: an application to in vivo evaluation of artificial hip joints</article-title>. <source xml:lang="en">J Comput Assist Tomogr</source>. <year>1979</year>;<volume>3</volume>:<fpage>52</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="pmid">422792</pub-id></mixed-citation></ref><ref id="mp14231-bib-0019"><label>19</label><mixed-citation publication-type="book" id="mp14231-cit-0019">
+<string-name name-style="western">
+<surname>Klotz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kalender</surname>
+<given-names>WA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sokiransky</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Felsenberg</surname>
+<given-names>D</given-names>
+</string-name>. <chapter-title>Algorithms for the reduction of CT artifacts caused by metallic implants</chapter-title> In: <source xml:lang="en">Medical Imaging IV: PACS Systems Design and Evaluation</source>, volume 1234, <publisher-loc>Bellingham, WA</publisher-loc>: <publisher-name>International Society for Optics and Photonics</publisher-name>; <year>1990</year>:<fpage>642</fpage>–<lpage>651</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="mp14231-cit-0020">
+<string-name name-style="western">
+<surname>Mahnken</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raupach</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wildberger</surname>
+<given-names>JE</given-names>
+</string-name>, et al. <article-title>A new algorithm for metal artifact reduction in computed tomography: in vitro and in vivo evaluation after total hip replacement</article-title>. <source xml:lang="en">Invest Radiol</source>. <year>2003</year>;<volume>38</volume>:<fpage>769</fpage>–<lpage>775</lpage>.<pub-id pub-id-type="pmid">14627894</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.rli.0000086495.96457.54</pub-id></mixed-citation></ref><ref id="mp14231-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="mp14231-cit-0021">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robeltson</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whiting</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bae</surname>
+<given-names>KT.</given-names>
+</string-name>
+<article-title>X‐ray CT metal artifact reduction using wavelets: an application for imaging total hip prostheses</article-title>. <source xml:lang="en">IEEE Trans Med Imaging</source>. <year>2000</year>;<volume>19</volume>:<fpage>1238</fpage>–<lpage>1247</lpage>.<pub-id pub-id-type="pmid">11212372</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/42.897816</pub-id></mixed-citation></ref><ref id="mp14231-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="mp14231-cit-0022">
+<string-name name-style="western">
+<surname>Prell</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kyriakou</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Struffert</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D“orfler</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kalender</surname>
+<given-names>W.</given-names>
+</string-name>
+<article-title>Metal artifact reduction for clipping and coiling in interventional C‐arm CT</article-title>. <source xml:lang="en">Am J Neuroradiol</source>. <year>2010</year>;<volume>31</volume>:<fpage>634</fpage>–<lpage>639</lpage>.<pub-id pub-id-type="pmid">19942707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3174/ajnr.A1883</pub-id><pub-id pub-id-type="pmcid">PMC7964233</pub-id></mixed-citation></ref><ref id="mp14231-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="mp14231-cit-0023">
+<string-name name-style="western">
+<surname>Meyer</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raupach</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lell</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kachelriess</surname>
+<given-names>M.</given-names>
+</string-name>
+<article-title>Normalized metal artifact reduction (NMAR) in computed tomography</article-title>. <source xml:lang="en">Med Phys</source>. <year>2010</year>;<volume>37</volume>:<fpage>5482</fpage>–<lpage>5493</lpage>.<pub-id pub-id-type="pmid">21089784</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.3484090</pub-id></mixed-citation></ref><ref id="mp14231-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="mp14231-cit-0024">
+<string-name name-style="western">
+<surname>Gjesteby</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Metal artifact reduction in CT: where are we after four decades</article-title>? <source xml:lang="en">IEEE Access</source>. <year>2016</year>;<volume>4</volume>:<fpage>5826</fpage>–<lpage>5849</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="mp14231-cit-0025">
+<string-name name-style="western">
+<surname>Desai</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulkarni</surname>
+<given-names>L.</given-names>
+</string-name>
+<article-title>Comprehensive survey on metal artifact reduction methods in computed tomography images</article-title>. <source xml:lang="en">Int J Rough Sets Data Anal</source>. <year>2015</year>;<volume>2</volume>:<fpage>92</fpage>–<lpage>114</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="mp14231-cit-0026">
+<string-name name-style="western">
+<surname>Lemmens</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faul</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuyts</surname>
+<given-names>J.</given-names>
+</string-name>
+<article-title>Suppression of metal artifacts in CT using a reconstruction procedure that combines MAP and projection completion</article-title>. <source xml:lang="en">IEEE Trans Med Imaging</source>. <year>2009</year>;<volume>28</volume>:<fpage>250</fpage>–<lpage>260</lpage>.<pub-id pub-id-type="pmid">19188112</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/TMI.2008.929103</pub-id></mixed-citation></ref><ref id="mp14231-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="mp14231-cit-0027">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xing</surname>
+<given-names>L.</given-names>
+</string-name>
+<article-title>Metal artifact reduction in x‐ray computed tomography (CT) by constrained optimization</article-title>. <source xml:lang="en">Med Phys</source>. <year>2011</year>;<volume>38</volume>:<fpage>701</fpage>–<lpage>711</lpage>.<pub-id pub-id-type="pmid">21452707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.3533711</pub-id><pub-id pub-id-type="pmcid">PMC3033877</pub-id></mixed-citation></ref><ref id="mp14231-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="mp14231-cit-0028">
+<string-name name-style="western">
+<surname>Morsbach</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bickelhaupt</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wanner</surname>
+<given-names>GA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krauss</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alkadhi</surname>
+<given-names>H.</given-names>
+</string-name>
+<article-title>Reduction of metal artifacts from hip prostheses on CT images of the pelvis: value of iterative reconstructions</article-title>. <source xml:lang="en">Radiology</source>. <year>2013</year>;<volume>268</volume>:<fpage>237</fpage>–<lpage>244</lpage>.<pub-id pub-id-type="pmid">23513244</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1148/radiol.13122089</pub-id></mixed-citation></ref><ref id="mp14231-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="mp14231-cit-0029">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>CT metal artifact reduction method based on improved image segmentation and sinogram in‐painting</article-title>. <source xml:lang="en">Math Probl Eng</source>. <year>2012</year>;<volume>2012</volume>:<fpage>1</fpage>–<lpage>18</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="mp14231-cit-0030">
+<string-name name-style="western">
+<surname>Guggenberger</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winklhofer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osterhoff</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Metallic artefact reduction with monoenergetic dual‐energy CT: systematic ex vivo evaluation of posterior spinal fusion implants from various vendors and different spine levels</article-title>. <source xml:lang="en">Eur Radiol</source>. <year>2012</year>;<volume>22</volume>:<fpage>2357</fpage>–<lpage>2364</lpage>.<pub-id pub-id-type="pmid">22645043</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00330-012-2501-7</pub-id></mixed-citation></ref><ref id="mp14231-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="mp14231-cit-0031">
+<string-name name-style="western">
+<surname>Coupal</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mallinson</surname>
+<given-names>PI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McLaughlin</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicolaou</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munk</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ouellette</surname>
+<given-names>H.</given-names>
+</string-name>
+<article-title>Peering through the glare: using dual‐energy CT to overcome the problem of metal artefacts in bone radiology</article-title>. <source xml:lang="en">Skeletal Radiol</source>. <year>2014</year>;<volume>43</volume>:<fpage>567</fpage>–<lpage>575</lpage>.<pub-id pub-id-type="pmid">24435711</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00256-013-1802-5</pub-id></mixed-citation></ref><ref id="mp14231-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="mp14231-cit-0032">
+<string-name name-style="western">
+<surname>Filograna</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magarelli</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leone</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Value of monoenergetic dual‐energy CT (DECT) for artefact reduction from metallic orthopedic implants in post‐mortem studies</article-title>. <source xml:lang="en">Skeletal Radiol</source>. <year>2015</year>;<volume>44</volume>:<fpage>1287</fpage>–<lpage>1294</lpage>.<pub-id pub-id-type="pmid">25962510</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00256-015-2155-z</pub-id></mixed-citation></ref><ref id="mp14231-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="mp14231-cit-0033">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>YE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>KK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>KW.</given-names>
+</string-name>
+<article-title>Metal artifact reduction software used with abdominopelvic dual‐energy CT of patients with metal hip prostheses: assessment of image quality and clinical feasibility</article-title>. <source xml:lang="en">Am J Roentgenol</source>. <year>2014</year>;<volume>203</volume>:<fpage>788</fpage>–<lpage>795</lpage>.<pub-id pub-id-type="pmid">25247944</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2214/AJR.13.10980</pub-id></mixed-citation></ref><ref id="mp14231-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="mp14231-cit-0034">
+<string-name name-style="western">
+<surname>Kuchenbecker</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faby</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sawall</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lell</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kachelriess</surname>
+<given-names>M.</given-names>
+</string-name>
+<article-title>Dual energy CT: how well can pseudo‐monochromatic imaging reduce metal artifacts</article-title>? <source xml:lang="en">Med Phys</source>. <year>2015</year>;<volume>42</volume>:<fpage>1023</fpage>–<lpage>1036</lpage>.<pub-id pub-id-type="pmid">25652515</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.4905106</pub-id></mixed-citation></ref><ref id="mp14231-bib-0035"><label>35</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0035">
+<string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Method and apparatus for the reduction of artifacts in computed tomography images</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.patentlens.net/patentlens/patent/US_7444010/en/">http://www.patentlens.net/patentlens/patent/US_7444010/en/</ext-link>; <year>2008</year>.</mixed-citation></ref><ref id="mp14231-bib-0036"><label>36</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0036">
+<collab collab-type="authors">Hitachi Medical Systems America Inc</collab>
+. <article-title>510(k) Summary for the HITACHI Supria Whole‐body X‐ray CT System Phase 3</article-title>; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.accessdata.fda.gov/cdrh_docs/pdf16/K163528.pdf">http://www.accessdata.fda.gov/cdrh_docs/pdf16/K163528.pdf</ext-link>; <year>2016</year>.</mixed-citation></ref><ref id="mp14231-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="mp14231-cit-0037">
+<string-name name-style="western">
+<surname>Boas</surname>
+<given-names>FE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fleischmann</surname>
+<given-names>D.</given-names>
+</string-name>
+<article-title>Evaluation of two iterative techniques for reducing metal artifacts in computed tomography</article-title>. <source xml:lang="en">Radiology</source>. <year>2011</year>;<volume>259</volume>:<fpage>894</fpage>–<lpage>902</lpage>.<pub-id pub-id-type="pmid">21357521</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1148/radiol.11101782</pub-id></mixed-citation></ref><ref id="mp14231-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="mp14231-cit-0038">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noel</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Clinical evaluation of a commercial orthopedic metal artifact reduction tool for CT simulations in radiation therapy</article-title>. <source xml:lang="en">Med Phys</source>. <year>2012</year>;<volume>39</volume>:<fpage>7507</fpage>–<lpage>7517</lpage>.<pub-id pub-id-type="pmid">23231300</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.4762814</pub-id><pub-id pub-id-type="pmcid">PMC3618095</pub-id></mixed-citation></ref><ref id="mp14231-bib-0039"><label>39</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0039">
+<article-title>Google search on character string “ CT compatible</article-title> . Accessed: 2018‐02‐22.</mixed-citation></ref><ref id="mp14231-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="mp14231-cit-0040">
+<string-name name-style="western">
+<surname>Kolind</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacKay</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munk</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiang</surname>
+<given-names>Q‐S.</given-names>
+</string-name>
+<article-title>Quantitative evaluation of metal artifact reduction techniques</article-title>. <source xml:lang="en">J Magn Reson Imaging</source>. <year>2004</year>;<volume>20</volume>:<fpage>487</fpage>–<lpage>495</lpage>.<pub-id pub-id-type="pmid">15332257</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jmri.20144</pub-id></mixed-citation></ref><ref id="mp14231-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="mp14231-cit-0041">
+<string-name name-style="western">
+<surname>Bal</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spies</surname>
+<given-names>L.</given-names>
+</string-name>
+<article-title>Metal artifact reduction in CT using tissue‐class modeling and adaptive prefiltering</article-title>. <source xml:lang="en">Med Phys</source>. <year>2006</year>;<volume>33</volume>:<fpage>2852</fpage>.<pub-id pub-id-type="pmid">16964861</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.2218062</pub-id></mixed-citation></ref><ref id="mp14231-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="mp14231-cit-0042">
+<string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuyts</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dupont</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marchal</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suetens</surname>
+<given-names>P.</given-names>
+</string-name>
+<article-title>An iterative maximum‐likelihood polychromatic algorithm for CT</article-title>. <source xml:lang="en">IEEE Trans Med Imaging</source>. <year>2001</year>;<volume>20</volume>:<fpage>999</fpage>–<lpage>1008</lpage>.<pub-id pub-id-type="pmid">11686446</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/42.959297</pub-id></mixed-citation></ref><ref id="mp14231-bib-0043"><label>43</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0043">
+<string-name name-style="western">
+<surname>Silverstein</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farrell</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>The relationship between image fidelity and image quality</article-title>. In: <italic toggle="yes">Proceedings, International Conference on Image Processing</italic>, volume 1, IEEE; <year>1996</year>:<fpage>881</fpage>–<lpage>884</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0044"><label>44</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0044">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bovik</surname>
+<given-names>AC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Why is image quality assessment so difficult</article-title>? In: <italic toggle="yes">Acoustics, Speech, and Signal Processing (ICASSP)</italic>, 2002 IEEE International Conference on, volume 4, pages IV‐3313. IEEE; <year>2002</year>.</mixed-citation></ref><ref id="mp14231-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="mp14231-cit-0045">
+<string-name name-style="western">
+<surname>Bolstad</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flatabo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aadnevik</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dalehaug</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vetti</surname>
+<given-names>N.</given-names>
+</string-name>
+<article-title>Metal artifact reduction in CT, a phantom study: subjective and objective evaluation of four commercial metal artifact reduction algorithms when used on three different orthopedic metal implants</article-title>. <source xml:lang="en">Acta Radiol</source>. <year>2018</year>;<volume>59</volume>:<fpage>1110</fpage>–<lpage>1118</lpage>.<pub-id pub-id-type="pmid">29310445</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0284185117751278</pub-id></mixed-citation></ref><ref id="mp14231-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="mp14231-cit-0046">
+<string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>Q.</given-names>
+</string-name>
+<article-title>Value and clinical application of orthopedic metal artifact reduction algorithm in CT scans after orthopedic metal implantation</article-title>. <source xml:lang="en">Kor J Radiol</source>. <year>2017</year>;<volume>18</volume>:<fpage>526</fpage>–<lpage>535</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3348/kjr.2017.18.3.526</pub-id><pub-id pub-id-type="pmcid">PMC5390622</pub-id><pub-id pub-id-type="pmid">28458605</pub-id></mixed-citation></ref><ref id="mp14231-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="mp14231-cit-0047">
+<string-name name-style="western">
+<surname>Subhas</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polster</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Obuchowski</surname>
+<given-names>NA</given-names>
+</string-name>, et al. <article-title>Imaging of arthroplasties: improved image quality and lesion detection with iterative metal artifact reduction, a new CT metal artifact reduction technique</article-title>. <source xml:lang="en">Am J Roentgenol</source>. <year>2016</year>;<volume>207</volume>:<fpage>378</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">27186794</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2214/AJR.15.15850</pub-id></mixed-citation></ref><ref id="mp14231-bib-0048"><label>48</label><mixed-citation publication-type="book" id="mp14231-cit-0048">
+<string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myers</surname>
+<given-names>KJ</given-names>
+</string-name>. <source xml:lang="en">Foundations of Image Science</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Wiley</publisher-name>; <year>2004</year>.</mixed-citation></ref><ref id="mp14231-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="mp14231-cit-0049">
+<string-name name-style="western">
+<surname>Wani</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramzan</surname>
+<given-names>AU</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shoib</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Stray bullet: an accidental killer during riot control</article-title>. <source xml:lang="en">Surg Neurol Int</source>. <year>2011</year>;<volume>2</volume>:<fpage>122</fpage>.<pub-id pub-id-type="pmid">22022659</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.4103/2152-7806.84769</pub-id><pub-id pub-id-type="pmcid">PMC3198307</pub-id></mixed-citation></ref><ref id="mp14231-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="mp14231-cit-0050">
+<string-name name-style="western">
+<surname>Hanpeter</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demetriades</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asensio</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berne</surname>
+<given-names>TV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Velmahos</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murray</surname>
+<given-names>J.</given-names>
+</string-name>
+<article-title>Helical computed tomographic scan in the evaluation of mediastinal gunshot wounds</article-title>. <source xml:lang="en">J Trauma Acute Care Surg</source>. <year>2000</year>;<volume>49</volume>:<fpage>689</fpage>–<lpage>695</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/00005373-200010000-00017</pub-id><pub-id pub-id-type="pmid">11038087</pub-id></mixed-citation></ref><ref id="mp14231-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="mp14231-cit-0051">
+<string-name name-style="western">
+<surname>Hesterman</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kupinski</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clarkson</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HH.</given-names>
+</string-name>
+<article-title>Hardware assessment using the multi‐module, multi‐resolution system (M3R): a signal‐detection study</article-title>. <source xml:lang="en">Med Phys</source>. <year>2007</year>;<volume>34</volume>:<fpage>3034</fpage>–<lpage>3044</lpage>.<pub-id pub-id-type="pmid">17822011</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.2745920</pub-id><pub-id pub-id-type="pmcid">PMC2471875</pub-id></mixed-citation></ref><ref id="mp14231-bib-0052"><label>52</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0052">
+<string-name name-style="western">
+<surname>Alvarez</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>A Matlab function to compute the attenuation coefficient</article-title>, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.aprendtech.com/blog/Post2/xraymu.html">http://www.aprendtech.com/blog/Post2/xraymu.html</ext-link>; <year>2011</year>.</mixed-citation></ref><ref id="mp14231-bib-0053"><label>53</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0053">
+<string-name name-style="western">
+<surname>Berger</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seltzer</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>XCOM Photon Cross Sections</article-title>, volume 3; <year>1999</year>.</mixed-citation></ref><ref id="mp14231-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="mp14231-cit-0054">
+<string-name name-style="western">
+<surname>LaRiviére</surname>
+<given-names>PJ.</given-names>
+</string-name>
+<article-title>Penalized‐likelihood sinogram smoothing for low‐dose CT</article-title>. <source xml:lang="en">Med Phys</source>. <year>2005</year>;<volume>32</volume>:<fpage>1676</fpage>–<lpage>1683</lpage>.<pub-id pub-id-type="pmid">16013726</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.1915015</pub-id></mixed-citation></ref><ref id="mp14231-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="mp14231-cit-0055">
+<string-name name-style="western">
+<surname>Mehranian</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ay</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rahmim</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaidi</surname>
+<given-names>H.</given-names>
+</string-name>
+<article-title>3D prior image constrained projection completion for X‐ray CT metal artifact reduction</article-title>. <source xml:lang="en">IEEE Trans Nucl Sci</source>. <year>2013</year>;<volume>60</volume>:<fpage>3318</fpage>–<lpage>3332</lpage>.</mixed-citation></ref><ref id="mp14231-bib-0056"><label>56</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0056">
+<collab collab-type="authors">Siemens Healthineers</collab>
+. <article-title>Online tool for the simulation of X‐ray Spectra</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.oem-products.siemens.com/x-ray-spectra-simulation">https://www.oem‐products.siemens.com/x‐ray‐spectra‐simulation</ext-link>; 2016.</mixed-citation></ref><ref id="mp14231-bib-0057"><label>57</label><mixed-citation publication-type="book" id="mp14231-cit-0057">
+<collab collab-type="authors">MATLAB</collab>
+. <source xml:lang="en">Release</source>. <publisher-loc>Natick, MA, USA</publisher-loc>: <publisher-name>The MathWorks, Inc.</publisher-name>; <year>2017b</year>.</mixed-citation></ref><ref id="mp14231-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="mp14231-cit-0058">
+<string-name name-style="western">
+<surname>Vaishnav</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jung</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popescu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myers</surname>
+<given-names>K.</given-names>
+</string-name>
+<article-title>Objective assessment of image quality and dose reduction in CT iterative reconstruction</article-title>. <source xml:lang="en">Med Phys</source>. <year>2014</year>;<volume>41</volume>:<fpage>071904</fpage>.<pub-id pub-id-type="pmid">24989382</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.4881148</pub-id></mixed-citation></ref><ref id="mp14231-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="mp14231-cit-0059">
+<string-name name-style="western">
+<surname>Abbey</surname>
+<given-names>CK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>HH.</given-names>
+</string-name>
+<article-title>Human and model‐observer performance in ramp‐spectrum noise: effects of regularization and object variability</article-title>. <source xml:lang="en">J Opt Soc Am A</source>. <year>2001</year>;<volume>18</volume>:<fpage>473</fpage>–<lpage>488</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1364/josaa.18.000473</pub-id><pub-id pub-id-type="pmcid">PMC2943344</pub-id><pub-id pub-id-type="pmid">11265678</pub-id></mixed-citation></ref><ref id="mp14231-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="mp14231-cit-0060">
+<string-name name-style="western">
+<surname>Wunderlich</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gallas</surname>
+<given-names>BD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heilbrun</surname>
+<given-names>ME.</given-names>
+</string-name>
+<article-title>Exact confidence intervals for channelized Hotelling observer performance in image quality studies</article-title>. <source xml:lang="en">IEEE Trans Med Imaging</source>. <year>2015</year>;<volume>34</volume>:<fpage>453</fpage>–<lpage>464</lpage>.<pub-id pub-id-type="pmid">25265629</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/TMI.2014.2360496</pub-id><pub-id pub-id-type="pmcid">PMC5542023</pub-id></mixed-citation></ref><ref id="mp14231-bib-0061"><label>61</label><mixed-citation publication-type="book" id="mp14231-cit-0061">
+<string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yousef</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>W</given-names>
+</string-name>. <chapter-title>Finite training of radiologists and statistical learning machines: parallel lessons</chapter-title> In:<person-group person-group-type="editor"><name name-style="western"><surname>Wolbarst</surname><given-names>AB</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Hendee</surname><given-names>WR</given-names></name></person-group>, <person-group person-group-type="editor"><name name-style="western"><surname>Mossman</surname><given-names>KL</given-names></name></person-group>, eds. <source xml:lang="en">Advances in Medical Physics 2008</source>. Chapter 9. <publisher-loc>Madison, WI</publisher-loc>: <publisher-name>Medical Physics Publishing</publisher-name>; <year>2008</year>:<fpage>129</fpage>–<fpage>141</fpage>.</mixed-citation></ref><ref id="mp14231-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="mp14231-cit-0062">
+<string-name name-style="western">
+<surname>Myers</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>W.</given-names>
+</string-name>
+<article-title>Special Section guest editorial: pioneers in medical imaging: honoring the memory of Robert F. Wagner</article-title>. <source xml:lang="en">J Med Imaging</source>. <year>2014</year>;<volume>1</volume>:<fpage>031001</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1117/1.JMI.1.3.031001</pub-id><pub-id pub-id-type="pmcid">PMC4489347</pub-id><pub-id pub-id-type="pmid">26158043</pub-id></mixed-citation></ref><ref id="mp14231-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="mp14231-cit-0063">
+<string-name name-style="western">
+<surname>Chan</surname>
+<given-names>H‐P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sahiner</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>RF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrick</surname>
+<given-names>N.</given-names>
+</string-name>
+<article-title>Classifier design for computer‐aided diagnosis: effects of finite sample size on the mean performance of classical and neural network classifiers</article-title>. <source xml:lang="en">Med Phys</source>. <year>1999</year>;<volume>26</volume>:<fpage>2654</fpage>–<lpage>2668</lpage>.<pub-id pub-id-type="pmid">10619251</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.598805</pub-id></mixed-citation></ref><ref id="mp14231-bib-0064"><label>64</label><mixed-citation publication-type="book" id="mp14231-cit-0064">
+<string-name name-style="western">
+<surname>Fukunaga</surname>
+<given-names>K.</given-names>
+</string-name>
+<source xml:lang="en">Introduction to Statistical Pattern Recognition</source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>Academic Press</publisher-name>; <year>2013</year>.</mixed-citation></ref><ref id="mp14231-bib-0065"><label>65</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0065">
+<collab collab-type="authors">iMRMC software</collab>
+. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://github.com/DIDSR/iMRMC">https://github.com/DIDSR/iMRMC</ext-link>.</mixed-citation></ref><ref id="mp14231-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="mp14231-cit-0066">
+<string-name name-style="western">
+<surname>Popescu</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myers</surname>
+<given-names>KJ.</given-names>
+</string-name>
+<article-title>CT image assessment by low contrast signal detectability evaluation with unknown signal location</article-title>. <source xml:lang="en">Med Phys</source>. <year>2013</year>;<volume>40</volume>:<fpage>111908</fpage>.<pub-id pub-id-type="pmid">24320441</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1118/1.4824055</pub-id></mixed-citation></ref><ref id="mp14231-bib-0067"><label>67</label><mixed-citation publication-type="miscellaneous" id="mp14231-cit-0067">
+<string-name name-style="western">
+<surname>Gottlieb</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>How FDA Plans to Help Consumers Capitalize on Advances in Science</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.fda.gov/NewsEvents/Newsroom/FDAVoices/ucm612016.htm">https://www.fda.gov/NewsEvents/Newsroom/FDAVoices/ucm612016.htm</ext-link>; <year>2016</year>. Accessed: 2018‐02‐22.</mixed-citation></ref><ref id="mp14231-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="mp14231-cit-0068">
+<string-name name-style="western">
+<surname>Faris</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shuren</surname>
+<given-names>J.</given-names>
+</string-name>
+<string-name name-style="western">
+<surname>An</surname>
+<given-names>FDA</given-names>
+</string-name>
+<article-title>viewpoint on unique considerations for medical‐device clinical trials</article-title>. <source xml:lang="en">N Engl J Med</source>. <year>2017</year>;<volume>376</volume>:<fpage>1350</fpage>–<lpage>1357</lpage>.<pub-id pub-id-type="pmid">28379790</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMra1512592</pub-id></mixed-citation></ref><ref id="mp14231-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="mp14231-cit-0069">
+<string-name name-style="western">
+<surname>Badano</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graff</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Badal</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Evaluation of digital breast tomosynthesis as replacement of full‐field digital mammography using an in silico imaging trial: digital breast tomosynthesis as replacement of full‐field digital mammography</article-title>. <source xml:lang="en">JAMA Netw Open</source>. <year>2018</year>;<volume>1</volume>:<fpage>e185474</fpage>–<lpage>e185474</lpage>.<pub-id pub-id-type="pmid">30646401</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jamanetworkopen.2018.5474</pub-id><pub-id pub-id-type="pmcid">PMC6324392</pub-id></mixed-citation></ref></ref-list></back></article>

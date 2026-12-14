@@ -1,0 +1,54 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R002  |  CT artifacts: causes and reduction techniques
+2012  Imaging in Medicine
+Boas, F Edward / Fleischmann, Dominik
+10.2217/iim.12.13
+https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html
+获取状态  网页正文  网页正文转纯文本，图表请回源查看。
+记录批次  2026-12-13
+项目用途  先标起点、方向、条带宽度，再记录可能机制。在有植入物的图上也允许同时记录其他异常。
+实际关联  原型主题
+原型主题关联 925 条，候选复核 35 条。均未确认为逐句引文。
+
+X002A · 网页摘要 · Abstract 首句
+Artifacts are commonly encountered in clinical CT and may obscure or simulate pathology.
+https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html
+项目解读  先标起点、方向、条带宽度，再记录可能机制。在有植入物的图上也允许同时记录其他异常。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  92d8b2f49f757b132cf04c86ba88cc62cc23a21b2ac70822b22b1629b9ad10fd
+
+papers/R002.txt
+https://www.openaccessjournals.com/articles/ct-artifacts-causes-and-reduction-techniques.html
+文件 SHA-256  e63a83077709ae3005df60451b3bc71a4cc370a8d685dc83f789b8457b31b839
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R002
+
+R002-F01   Figure 1   未核图   待补图
+网页 · Figure 1  源站图链跳至其他网页  
+
+R002-F02   Figure 2   未核图   待补图
+网页 · Figure 2  源站图链跳至其他网页  
+
+R002-F03   Figure 3   未核图   待补图
+网页 · Figure 3  源站图链跳至其他网页  
+
+R002-F04   Figure 4   未核图   待补图
+网页 · Figure 4  源站图链跳至其他网页  
+
+R002-F05   Figure 5   未核图   待补图
+网页 · Figure 5  源站图链跳至其他网页  
+
+R002-F06   Figure 6   未核图   待补图
+网页 · Figure 6  源站图链跳至其他网页  
+
+R002-F07   Figure 7   未核图   待补图
+网页 · Figure 7  源站图链跳至其他网页  
+
+R002-F08   Figure 8   未核图   待补图
+网页 · Figure 8  源站图链跳至其他网页  
+
+R002-F09   Figure 9   未核图   待补图
+网页 · Figure 9  源站图链跳至其他网页  
+
+R002-F10   Figure 10   未核图   待补图
+网页 · Figure 10  源站图链跳至其他网页  

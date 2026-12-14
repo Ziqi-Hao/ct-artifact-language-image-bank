@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R124  |  Image quality and radiologists' subjective acceptance using model-based iterative and deep learning reconstructions as adjuncts to ultrahigh-resolution CT in low-dose contrast-enhanced abdominopelvic CT: phantom and clinical pilot studies
+2022  Abdominal radiology (New York)
+Nishikawa, Makiko / Machida, Haruhiko / Shimizu, Yuta / Kariyasu, Toshiya / Morisaka, Hiroyuki / Adachi, Takuya / Nakai, Takehiro / Sakaguchi, Kosuke / Saito, Shun / Matsumoto, Saki / Koyanagi, Masamichi / Yokoyama, Kenichi
+10.1007/s00261-021-03373-5
+https://pubmed.ncbi.nlm.nih.gov/34914007/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  结构锐利度和阅片者是否接受分别登记。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X124A · PubMed 摘要 · CONCLUSION · 第 4 段，字符 1–144；另见 XML 前言区
+Image quality, except regarding noise characteristics, and acceptance by radiologists were better by DLR than MBIR in low-dose CE-APCT by UHRCT.
+https://pubmed.ncbi.nlm.nih.gov/34914007/
+项目解读  结构锐利度和阅片者是否接受分别登记。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  6910f2c03bafa67ff4db7d7300a35325dc4f3edb71a2b0c9eeff40586d5684c9
+
+papers/R124.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.pdf
+文件 SHA-256  5dab16268e84f3366ff49c4cbc975ac34e04b8c2c281026315a75ad336134a79
+
+papers/R124.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8807451.1/PMC8807451.1.xml
+文件 SHA-256  68f9101f0dd3cfd93c7489182958487a7c72c18833a5e58976355441b99a7908
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R124
+
+R124-F01   Fig. 1   体模与模拟   figures/R124-F01.jpg
+PDF 第 3 页 · Fig. 1 / R124.xml #Fig1    
+
+R124-F02   Fig. 2   方法与示意   figures/R124-F02.jpg
+PDF 第 5 页 · Fig. 2 / R124.xml #Fig2    
+
+R124-F03   Fig. 3   图表与统计   figures/R124-F03.jpg
+PDF 第 7 页 · Fig. 3 / R124.xml #Fig3    
+
+R124-F04   Fig. 4   图表与统计   figures/R124-F04.jpg
+PDF 第 8 页 · Fig. 4 / R124.xml #Fig4    
+
+R124-F05   Fig. 5   图表与统计   figures/R124-F05.jpg
+PDF 第 9 页 · Fig. 5 / R124.xml #Fig5    
+
+R124-F06   Fig. 6   CT 影像示例   figures/R124-F06.jpg
+PDF 第 10 页 · Fig. 6 / R124.xml #Fig6    

@@ -1,0 +1,95 @@
+R008-F01|A、B|定位像|口腔扫描平面|常规与张口位|视野标记|两张侧位定位像用黄框标视野、绿框标扫描平面，可对照两种口位。|Yellow boxes mark the field of view and green boxes mark the imaging plane on the two lateral scouts.|体位与视野
+R009-F01|a|金属条纹|含钛棒的电子密度体模|噪声实验|测量示例|钛棒旁标出了伪影测量区域，用于研究背景噪声对测量值的影响。|The region marked near the titanium rod is used to study how background noise affects artifact measurements.|测量区域
+R009-F02|整图|金属条纹|体模|有无金属校正|测量对照|黄色矩形标出体模上的取样位置，供比较校正前后的金属伪影。|Yellow rectangles identify phantom regions sampled to compare metal artifacts with and without correction.|校正对照
+R010-F01|整图|体模结构|可旋转嵌件|体模示意|背景不均匀|红色虚线圈内为可旋转嵌件，其中可见不均匀的团块状背景。|The dashed red circle encloses a rotating insert with an uneven, lumpy background.|实验设计
+R010-F04|整图|可检测性|体模信号|FBP 与两种 MAR|算法对照|图中并列展示滤波反投影和两种金属校正下的信号显示情况。|Signal visibility is compared across filtered back projection and two metal artifact reduction methods.|任务评价
+R011-F02|整图|钙化膨胀|左旋支近段|CT 与血管造影|边界受限|近段钙化在 CT 上膨大，开口处的狭窄在对照造影中更易辨认。|Calcium blooming in the proximal circumflex obscures ostial narrowing that is easier to see on the comparison angiogram.|误判风险
+R011-F03|整图|支架膨胀|金属支架近段|CT 与血管造影|管腔显窄|支架近端膨胀伪影使 CT 上的管腔显得比对照造影更窄。|Blooming near the proximal stent makes the lumen look narrower on CT than on the comparison angiogram.|误判风险
+R011-F04|整图|钙化膨胀|模拟斑块|四类斑块与三种管径|边缘扩展|白色钙化的模拟边缘向邻近像素扩展，图中比较了不同管径。|The simulated calcium boundary spreads into neighboring pixels across examples of different vessel diameters.|模拟对照
+R011-F05|上、下排|心脏运动|右冠状动脉|运动校正前后|运动伪影减轻|上排的运动伪影较重，下排对应的校正图像更易判读。|The upper row shows prominent motion artifacts. Corresponding corrected views below are more interpretable.|运动校正
+R021-F04|整图|运动|模拟头部 CT|图像与 Grad-CAM|热图示例|运动失真图旁展示模型热图，热区代表模型响应，未提供像素级伪影轮廓。|Motion-degraded examples are paired with activation maps. The maps show model responses and do not delineate artifact boundaries.|热图解释
+R021-F05|整图|环纹|模拟头部 CT|图像与热图|环纹示例|各组均含模拟环纹，可在原图和热图之间核对环纹与激活区域的位置。|Each group includes simulated rings. The image and heat map allow comparison of ring locations with model activation.|环纹定位
+R022-F02|整图|质量示例|腹部 CT|数据集样例|多图展示|图中排列了多幅腹部 CT 片段，图注未给出各幅的质量等级。|Abdominal examples are arranged in a grid. The caption assigns no individual quality grades.|避免推测分级
+R031-F05|整图|投影与重建|实验扫描对象|多种采集模式|成对展示|每列展示投影或重建结果，列间使用不同切片，不能当作同层强度阶梯。|The display compares projection and reconstruction examples from different slices. Columns cannot form a matched severity ladder.|切片配对审计
+R037-F01|整图|目标可见性|双侧会厌谷|原研究评分|2 分|双侧会厌谷形态对称、边缘平滑，原文给出 2 分。|The valleculae are symmetric and smoothly outlined, corresponding to a study score of 2.|论文内分级
+R037-F02|整图|目标可见性|双侧会厌谷|原研究评分|1 分|双侧会厌谷明显变窄，部分闭合，原文给出 1 分。|Both valleculae are markedly narrowed and partly closed, corresponding to a study score of 1.|论文内分级
+R037-F03|整图|目标可见性|双侧会厌谷|原研究评分|0 分|双侧会厌谷闭合，与周围软组织的分界不清，原文给出 0 分。|The valleculae are closed and poorly separated from adjacent tissue, corresponding to a study score of 0.|论文内分级
+R038-F01|整图|重建差异|腹部与肩部|不同重建|部位对照|腹部和肩部来自不同受检者，重建差异应在各自部位内部比较。|The abdomen and shoulder come from different participants. Compare reconstructions within each region.|避免跨人配对
+R038-F04|a–h|重建差异|甲状腺目标|FBP、HIR 与自适应滤波|显示对照|箭头标出左侧甲状腺目标，可在四种重建组合中比较目标边界。|Arrows mark a left thyroid target for comparison of its margins across four reconstruction settings.|目标可见性
+R038-F05|a–d|颈肩条纹|左侧颈根部|FBP、HIR 与自适应滤波|显示对照|白箭头指向左侧颈根部同一目标，四幅图用于比较不同滤波和重建组合。|White arrows point to the same target at the left neck base under four filtering and reconstruction combinations.|目标可见性
+R040-F01|A、B|阅片评分|肺动脉 CTA|轴位与冠状位|原文评优|两位阅片者均把此组影像质量评为优，箭头标记的是病变位置。|Both readers rated image quality excellent in these views. The arrows identify pathology.|评分与病变分离
+R040-F02|A、B|阅片评分|肺动脉 CTA|轴位与冠状位|原文评优|同一检查的轴位和冠状位并列展示，原文两位阅片者均给出优级评价。|Axial and coronal views of one examination are shown together. Both readers rated image quality excellent.|原文质量评价
+R040-F03|A–C|任务可用性|肺动脉分支|投影与多平面重建|按分支分级|原研究将中央和叶动脉的显示评为良好，段动脉则为足够。|The readers rated central and lobar artery depiction good and segmental artery depiction sufficient.|分支级可见性
+R058-F03|整图|金属伪影|实验图像|视觉排序|由重至轻|图中按视觉评价将金属伪影影响由大到小排列，保留论文的相对顺序。|The original visual ranking orders examples from the greatest to the least impairment by metal artifacts.|相对排序
+R059-F01|整图|颈椎金属|钛笼与钛板|轴位光子计数 CT|测量示例|颈胸交界的钛笼和钛板附近标出了伪影测量位置。|Sampling regions for artifacts are marked near a titanium cage and plate at the cervicothoracic junction.|测量区域
+R059-F02|整图|颈椎金属|颈椎融合器|轴位光子计数 CT|测量示例|图中在 C6 至 C7 融合器附近标出用于比较不同重建的测量区域。|Measurement regions near the C6–C7 cage are identified for comparison across reconstructions.|测量区域
+R059-F03|A 与 D|校正引入伪影|颈椎融合节段|矢状位对照|骨桥显示改变|与 A 比较，D 中原可见的骨性连接显示受损，可能造成未融合的假象。|Compared with A, impaired depiction of the bony connection in D can mimic a lack of fusion.|校正误判
+R059-F04|上、下排|校正引入伪影|颈椎植入物|轴位与矢状位|假性骨质缺失|部分校正图在融合器旁呈假性骨质缺失，需与未校正重建对照。|Apparent bone loss next to the cage in some corrected views warrants comparison with uncorrected reconstructions.|校正误判
+R059-F05|A–H|校正引入伪影|颈椎植入物|有无 iMAR|白区差异|作者指出白区伪影未出现在 A、E、C、G 这四幅未使用 iMAR 的重建中。|The authors report no white-zone artifact in A, E, C or G, the four reconstructions without iMAR.|定向阴性
+R061-F01|整图|髋部金属|伪影与参照区|多能与单能重建|取样对应|先在多能图像选定感兴趣区，再将相同位置用于多组单能图像。|Regions selected on the polyenergetic image are transferred to corresponding locations on multiple monoenergetic views.|测量一致性
+R062-F01|整图|髋部金属|假体体模|视觉评估|评分区域|体模图上标出各评分标准对应的观察区域，便于按目标逐项核对。|Marked regions on the hip phantom identify the observation targets for individual grading criteria.|评分设计
+R062-F02|a、b|髋部金属|假体体模|120 kVp 软核|O-MAR 对照|图 a 为未校正重建，图 b 使用 O-MAR，两图均采用软核和滤波反投影。|Panel a is uncorrected and b uses O-MAR. Both use a soft kernel and filtered back projection.|同条件对照
+R062-F03|a、b|髋部金属|假体体模|120 kVp 软核|SEMAR 对照|两幅体模图采用相同管电压和软核，b 相比 a 增加了 SEMAR。|The tube voltage and soft kernel are held constant. Panel b adds SEMAR to the comparison with a.|同条件对照
+R062-F04|a–c|髋部金属|假体体模|常规与双能|能量与校正|a 为 120 kVp 参考图，b 和 c 为 110 keV 单能重建，二者的金属校正条件不同。|Panel a is a 120 kVp reference. Panels b and c compare 110 keV reconstructions with different metal correction settings.|能量与校正分离
+R062-F05|a–c|髋部金属|假体体模|常规与双能|重建条件|图中对照常规 120 kVp、110 keV 单能和双能混合重建。|The panels compare conventional 120 kVp imaging, a 110 keV reconstruction and a dual-energy composite.|重建条件
+R063-F01|整图|体模结构|骨盆与金属假体|实验装置|结构示例|骨盆形体模内的嵌件包含金属假体，图中展示实验对象的构造。|An insert in a pelvis-shaped phantom houses the metal prosthesis used in the experiment.|体模结构
+R063-F02|整图|信号检测|体模嵌件|旋转嵌件|有无信号|图示通过改变嵌件方向获得有信号和无信号的图像。|Changing insert orientation produces paired images with and without a target signal.|实验对照
+R063-F03|上、下排|信号检测|体模目标|剂量与迭代校正|有无信号|上排含目标信号，下排不含该信号，列间还包含剂量与校正差别。|The upper row contains the target signal and the lower row lacks it. Dose and correction settings also vary across columns.|信号与伪影分离
+R063-F05|左、右图|金属遮罩|体模目标|遮罩前后|遮罩处理|左侧是原始含信号图，右侧遮盖了金属和部分邻近极端值区域。|The right view masks metal and nearby extreme values in the original signal-present image shown on the left.|掩膜边界
+R064-F01|a、b|金属位置|体模插入物|中心距|位置差异|插入物在两种设置下距中心分别为 6.5 cm 和 11 cm。|The insert is positioned 6.5 cm and 11 cm from the center in the two setups.|实验几何
+R064-F02|a–d|金属条纹|体模铁件|标准重建|位置与管电压|前四幅标准重建在两种离中心距离和两种管电压下比较铁件周围图像。|The first four standard reconstructions compare the iron insert at two offsets and two tube voltages.|参数对照
+R064-F03|a–d|金属条纹|体模铁件|智能金属校正|位置与管电压|在智能金属伪影校正下，前四幅展示铁件位置与管电压的交叉组合。|The first four corrected views combine two iron insert positions with two tube voltages.|参数对照
+R066-F01|a–c|牙科金属|模拟体模|MATLAB 模拟|数量变化|三幅模拟图依次为无种植体、一枚种植体和三枚种植体。|The simulated views contain zero, one and three dental implants, respectively.|模拟数量
+R066-F03|整图|模拟与预处理|头颈部图像|网络训练示例|预处理对照|图中并列原始图、直方图均衡化结果和模拟图，需区分图像来源。|Original, histogram-equalized and simulated examples are shown together as distinct training inputs.|预处理辨别
+R066-F04|a、b|牙科金属|种植体周围|患者图像|取样位置|图 a 在单枚种植体附近标出取样区，图 b 显示两枚种植体时的取样位置。|Sampling regions are marked near one implant in a and two implants in b.|测量区域
+R066-F06|整图|去噪|模拟体模|不同网络|去噪对照|各组展示无噪声、含噪声和去噪结果，比较时要保留各自网络名称。|Each set compares a noise-free reference, a noisy input and a denoised result for a particular network.|算法输出
+R066-F07|a–d|牙科金属|种植体周围|同一患者|去噪对照|a 与 b 对照单枚种植体的去噪前后，c 与 d 对照两枚种植体的去噪前后。|Panels a and b compare denoising with one implant. Panels c and d show the corresponding comparison with two implants.|组内配对
+R071-F01|整图|体模标定|管道与参照物|X 线图|直径参考|图中参照物用于测量管径，这是一幅体模的 X 线投影。|Reference objects support diameter measurements on this projection radiograph of the phantom tubes.|排除非 CT 投影
+R071-F02|A、B|体模运动|管道体模|装置与投影图|运动设置|实验装置照片与最大密度投影图并列，展示体模在扫描床上的摆放和连接方式。|A setup photograph and a maximum intensity projection document phantom placement and connections on the scanner table.|实验条件
+R071-F03|整图|运动与变形|无狭窄体模管道|扫描与运动组合|评分示例|原本不狭窄的体模管道在不同运动和扫描条件下呈现不同的评分示例。|Nonstenotic phantom tubes illustrate the study grading scale across motion and scan settings.|运动评分
+R080-F02|整图|环纹重建|实验切片|首组实验|算法对照|首组实验并列比较两种重建，包括加入平滑项的版本。|The first experiment compares two reconstructions, including a version with a smoothing term.|算法对照
+R080-F03|整图|环纹|模拟探测器误差|无噪声|不相邻通道|模拟误差位于不相邻的探测器通道，各投影角度使用相同误差条件。|Nonadjacent detector bins carry angle-independent errors in this noise-free experiment.|误差分布
+R080-F04|整图|环纹|模拟探测器误差|无噪声|相邻通道|相邻通道引入与角度无关的误差，图中对照不同重建结果。|The reconstructions use adjacent detector bins with angle-independent errors and no added noise.|误差分布
+R080-F05|整图|环纹|模拟探测器误差|无噪声|误差随角度变化|相邻异常通道的误差随投影角度改变，图中比较各算法输出。|Adjacent faulty detector bins have angle-dependent errors in this comparison of algorithm outputs.|误差分布
+R080-F06|整图|环纹重建|不相邻异常通道|角度约束|算法对照|第一种误差条件下，比较使用和不使用角度约束的重建。|The first error setting compares reconstructions with and without angular constraints.|约束消融
+R080-F07|整图|环纹重建|相邻异常通道|角度约束|算法对照|第二种误差条件下，比较角度约束对相邻异常通道重建结果的影响。|The second setting compares angular constraints for reconstructions affected by adjacent faulty bins.|约束消融
+R080-F09|整图|噪声与环纹|投影数据|含噪输入|混合因素|投影数据既有噪声，也有分散在不相邻通道的固定误差。|The projection data combine noise with fixed errors in nonadjacent bins.|多因素质控
+R080-F10|整图|噪声与环纹|投影数据|含噪与角度约束|算法对照|对含噪投影，图中并列展示各算法和相应角度约束版本。|For noisy projections, the display compares each method with its angularly constrained counterpart.|约束消融
+R080-F11|整图|环纹重建|实测数据|重建对照|实测示例|作者在实测数据上比较多种重建，保留与模拟误差实验的来源区别。|The authors compare reconstructions using measured data in a separate evaluation from simulated detector errors.|实测与模拟分离
+R087-F03|整图|环纹校正|CT 验证集|重建对照|有参考对照|最前两组为未校正图和参考图，后续各组展示不同校正算法的结果。|The first two groups show uncorrected and reference images, followed by results from different correction methods.|有参考评价
+R087-F04|整图|环纹校正|光子计数 CT|512 矩阵|能量与算法|三排单能图从上到下为 40、70、100 keV，列间对照校正方法。|Rows show 40, 70 and 100 keV images from top to bottom, with correction methods compared across columns.|能量条件
+R087-F05|整图|环纹校正|光子计数 CT|1024 矩阵|中心裁剪|原图为 1024 方阵，论文展示中央 640 方阵区域以比较校正结果。|The comparison displays the central 640 by 640 region of each 1024 by 1024 image.|裁剪范围
+R087-F06|整图|环纹与层厚|光子计数 CT|不同层厚|层厚对照|各排层厚从上到下为 0.42、1.25、2.5 和 5 mm，列间为不同校正方法。|Slice thickness increases from 0.42 to 1.25, 2.5 and 5 mm down the rows, with methods compared across columns.|层厚条件
+R087-F07|上、下组|环纹校正|胸部与水体模|附加测试|体模对照|上部是胸部体模，下部是水体模，用于对照不同背景下的校正结果。|The upper examples use a thorax phantom and the lower examples use a water phantom to compare correction across backgrounds.|跨体模评估
+R097-F04|整图|视野扩展|三维打印体模|体模照片|参照位置|绿色箭头标出组织模拟嵌件的位置，为扩展视野的评估提供参照。|Green arrows locate tissue-mimicking inserts in the printed phantom used to evaluate field extension.|几何参照
+R097-F05|左、右列|视野扩展|体模边缘|三种床高|方法对照|在三种扫描床高度下，左列与右列分别展示两种扩展视野重建。|The left and right columns compare extended-field reconstructions at three table heights.|床高控制
+R097-F09|左、右列|视野扩展|身体外周|两种扩展算法|边缘显示|同一受检者的两列扩展视野图使用不同算法，蓝箭头标出高衰减区域。|Two methods extend the field for the same participant. Blue arrows identify regions of high attenuation.|边缘对照
+R100-F02|整图|钙化膨胀|体模|能量与设备|测量对照|同一组体模目标在不同能量和设备条件下成像，图中附定量测量。|Phantom targets are displayed with measurements across energy settings and scanner vendors.|跨设备对照
+R101-F03|整图|部分容积|Catphan 500 体模|低对比模块|目标位置|圆圈标出了本研究用于测量的模体棒，图注未赋予患者级分数。|Circles identify the rods selected for measurement in the phantom module.|目标定位
+R106-F01|整图|牙科体模|下颌种植体|装置照片|模型构造|侧面照片展示承载种植体的牛肋骨模型，用于说明牙科体模设置。|The side photograph documents a bovine rib supporting implants in the dental phantom setup.|排除装置照片
+R106-F02|整图|牙科体模|下颌种植体|定位像|倾角变化|各幅定位图展示下颌体模在不同倾角下的投影。|Scout images document different inclinations of the mandibular implant phantom.|角度条件
+R106-F03|整图|牙科体模|种植体周边|CT 值测量|取样位置|红框标出了种植体邻近的测量区域，供比较 CT 值。|Red boxes identify regions near the implants for CT number measurements.|测量区域
+R106-F04|整图|图像配准|种植体模型|三维融合|叠加图|三维融合视图以叠加方式展示不同图像的空间对应。|A three-dimensional fused display shows the spatial correspondence between overlaid images.|配准核对
+R106-F05|a、b|牙科金属|种植体与上部结构|矢状位|SEMAR 对照|两组矢状位重建展示种植体及上部结构，a 未用 SEMAR，b 使用 SEMAR。|Sagittal views of the implants and upper structures compare reconstruction without SEMAR in a and with SEMAR in b.|校正条件
+R111-F01|整图|图像噪声|脑白质|手工取样|测量位置|在侧脑室四个角均可见的层面，研究者于脑白质放置噪声测量区。|Manual noise sampling uses white matter on a slice showing all four lateral ventricular horns.|取样条件
+R117-F01|a 与 b|低对比度|球形目标体模|照片与断面|不同视图|a 为体模照片，b 为包含低对比球形目标的 CT 断面。|Panel a shows the phantom photograph and b shows a CT slice containing low-contrast spheres.|视图类型
+R118-F03|整图|低对比度|均匀与解剖体模|剂量与重建|多因素对照|两类体模分别在 1.4 和 5.6 mGy 条件下采集，并比较滤波反投影与迭代重建。|The two phantom backgrounds are shown at 1.4 and 5.6 mGy with filtered back projection and iterative reconstruction.|背景与剂量
+R123-F01|整图|任务可见性|胸部|轴位图|目标标记|箭头指向右下肺的小目标，图中以目标显示和总体质量作为不同评价对象。|The arrow identifies a small target in the right lower lobe for comparison of local visibility and overall quality.|局部与整体
+R123-F02|整图|任务可见性|腹部|轴位图|目标标记|箭头标出肠袢间的评价目标，原文另有总体质量评分。|The arrow marks the interloop target, with overall quality assessed separately in the study.|局部与整体
+R123-F03|整图|任务可见性|左肾|结石方案|目标标记|左肾内的箭头位置为该例的具体观察目标，不能直接替代全图质量。|The arrow identifies a left renal target. Local visibility alone cannot determine whole-image quality.|局部与整体
+R123-F04|整图|任务可见性|腹部|冠状位图|目标标记|图中箭头标出阑尾所在的观察区，保留冠状位和原文检查任务。|The arrow identifies the appendiceal region in a coronal view for the study task.|任务定位
+R123-F05|整图|任务可见性|头部|冠状位图|目标位置|前囟区域为该图的重点观察部位，需按原研究的骨性结构任务理解评分。|The anterior fontanelle is the target in this coronal example of a cranial bone assessment task.|任务定位
+R123-F06|整图|任务可见性|头部|轴位图|目标标记|箭头给出脑室分流装置位置，可将装置可见性与全图质量分开记录。|The marked shunt location supports separate recording of device visibility and overall image quality.|任务定位
+R124-F01|整图|空间分辨率|质控体模|两种体模|测量对象|两种体模的轴位图中，一种带有不同材料的圆柱嵌件，用于评价任务相关传递函数。|One of the two axial phantom examples contains cylindrical inserts of different materials for assessing the task transfer function.|设备测量
+R124-F06|a、b 与 c、d|重建质量|腹部和盆腔|超高分辨率增强图|分组对照|a、b 是腹部图，c、d 是另一位受检者的盆腔图，不跨组比较个体变化。|Panels a and b show the abdomen. Panels c and d show the pelvis of a different participant.|避免跨人配对
+R128-F01|整图|自动质控|肝脏|多厂商 CT|模型分割|不同设备的腹部 CT 上展示自动生成的肝脏分割范围。|The examples show model-generated liver segmentations on scans from multiple vendors.|算法输入核对
+R128-F05|整图|噪声测量|增强肝脏|自动取样|均匀区|图中标出增强肝脏图像中自动提取的均匀取样区域。|The overlays identify homogeneous sampling regions automatically extracted in contrast-enhanced liver images.|取样条件
+R128-F09|整图|锐度测量|增强肝脏|自动定位|结构过渡区|图中显示算法在增强肝脏中定位的结构过渡区域。|The examples show structural transition regions located by the algorithm in the enhanced liver.|边缘定位
+R128-F11|上排|噪声与锐度|增强肝脏|取样标记|区域区分|上排用红色标示均匀区域，用蓝色标示结构边缘。|In the upper row, red marks homogeneous regions and blue marks structural edges.|指标区域分离
+R130-F01|整图|扫描配合|胸部|摆位示例|采集要求|图中对照符合与不符合研究摆位要求的案例，包含手臂位置等线索。|The examples compare positioning that meets or falls short of the study criteria, including arm placement.|摆位质控
+R130-F02|a–c|吸气程度|气管隆突|胸部 CT|研究内分级|按照原图注，a、b、c 依次对应吸气充分、一般和不足时的隆突形态。|The caption associates carinal appearances in a, b and c with adequate, intermediate and poor inspiration, respectively.|呼吸配合
+R131-F01|a–d|体模识别|四种质控体模|多体模|对象区分|四幅图依次展示计算多针体模、ACR 464、AAPM 体模及 Catphan 604。|The examples show a computational multi-pin phantom, ACR 464, an AAPM phantom and Catphan 604, in order.|体模类型
+R131-F06|a–c|空间分辨率|计算体模|分辨率阶梯|自动取样|图中分别在 0.4、0.8 和 1.2 lp/mm 的计算体模上自动布置测量区域。|Regions are automatically placed on computational phantom images at 0.4, 0.8 and 1.2 lp/mm.|分辨率条件
+R131-F08|a、b|重建质量|ACR 464 体模|FBP 与 ASiR|自动取样|图中比较滤波反投影和 ASiR 重建上自动选定的测量区域。|Automatically selected regions are shown for filtered back projection and ASiR reconstructions of the ACR phantom.|取样一致性
+R131-F10|a–c|层厚|AAPM 体模|层厚对照|自动取样|三个层厚依次为 2.5、5 和 7.5 mm，各图保留自动选区标记。|The views retain automatic region markers as slice thickness increases from 2.5 to 5 and 7.5 mm.|层厚条件
+R131-F12|a–c|重建质量|Catphan 604|深度学习重建|自动取样|在低、中、高三档深度学习重建下分别展示自动选区。|Automatic sampling regions are displayed at low, medium and high deep learning reconstruction settings.|重建档位

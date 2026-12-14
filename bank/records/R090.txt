@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R090  |  Stair-step artifacts with single versus multiple detector-row helical CT
+2000  Radiology
+Fleischmann, D / Rubin, G D / Paik, D S / Yen, S Y / Hilfiker, P R / Beaulieu, C F / Napel, S
+10.1148/radiology.216.1.r00jn13185
+https://pubmed.ncbi.nlm.nih.gov/10887247/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  比较系统与层距，分开描述外轮廓和内部明暗。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 85 条。均未确认为逐句引文。
+
+X090A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–168
+To compare the effects of acquisition parameters on the magnitude and appearance of artifacts between single and multiple detector-row helical computed tomography (CT).
+https://pubmed.ncbi.nlm.nih.gov/10887247/
+项目解读  比较系统与层距，分开描述外轮廓和内部明暗。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  fd2a6c3847821ec05b55344be4e3396ab3a1f88228f29864a019b147790cb8ea

@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R038  |  Joint application of hybrid iterative reconstruction and adaptive filters on neck‐and‐shoulder CT imaging: A clinical evaluation
+2022  Journal of Applied Clinical Medical Physics
+Jin, Wenfeng / Ma, Yifei / Han, Dan / Xie, Xiaojie / Zhang, Weiyuan / Wu, Yan / Zhang, Guozhi
+10.1002/acm2.13797
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9797159/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  区分条带粗糙度下降和目标边缘是否更清楚。条件不足时描述肩部条纹，保留光子不足为可能机制。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X038A · PubMed 摘要 · RESULTS · 第 3 段，字符 366–427；另见 XML 前言区
+the extent of streaking artifacts, noise, soft-tissue contrast
+https://pubmed.ncbi.nlm.nih.gov/36239330/
+项目解读  区分条带粗糙度下降和目标边缘是否更清楚。条件不足时描述肩部条纹，保留光子不足为可能机制。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  10df0896bf4416edee2541f7c155be92060038c07a28863cc6a47a273127f6f2
+
+papers/R038.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.pdf
+文件 SHA-256  e4adb3ae1c18ad6941a5852f14bc7ba052b5cc47083b1b677e98b93645edb4aa
+
+papers/R038.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9797159.1/PMC9797159.1.xml
+文件 SHA-256  b2800209fecf439708abee528e17b9ee198c43619a5eba365f54ff1897a0ab31
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R038
+
+R038-F01   FIGURE 1   CT 影像示例   figures/R038-F01.jpg
+PDF 第 2 页 · FIGURE 1 / R038.xml #acm213797-fig-0001    
+
+R038-F02   FIGURE 2   方法与示意   figures/R038-F02.jpg
+PDF 第 3 页 · FIGURE 2 / R038.xml #acm213797-fig-0002    
+
+R038-F03   FIGURE 3   图表与统计   figures/R038-F03.jpg
+PDF 第 4 页 · FIGURE 3 / R038.xml #acm213797-fig-0003    
+
+R038-F04   FIGURE 4   CT 影像示例   figures/R038-F04.jpg
+PDF 第 5 页 · FIGURE 4 / R038.xml #acm213797-fig-0004    
+
+R038-F05   FIGURE 5   CT 影像示例   figures/R038-F05.jpg
+PDF 第 5 页 · FIGURE 5 / R038.xml #acm213797-fig-0005    

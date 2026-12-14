@@ -1,0 +1,37 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R064  |  Evaluation of the Effects of Differences in Metal Artifact Type and Location on Image Quality in Computed Tomography Scans
+2023  Journal of medical physics
+Lim, Se-Won / Choi, Woo-Keun / Kim, Sungchul
+10.4103/jmp.jmp_87_22
+https://pubmed.ncbi.nlm.nih.gov/37342606/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  构造条纹强度相近、相对目标位置不同的最小对照。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 120 条。均未确认为逐句引文。
+
+X064A · PubMed 摘要 · Abstract · 第 1 段，字符 435–542；另见 XML 前言区
+The contrast-to-noise ratios (CNRs) and signal-to-noise ratios (SNRs) were calculated to compare the images.
+https://pubmed.ncbi.nlm.nih.gov/37342606/
+项目解读  构造条纹强度相近、相对目标位置不同的最小对照。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  8d350afbf852aba175b107c8af8d0b858aa152a1066baa072a5972ba642bf02b
+
+papers/R064.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.pdf
+文件 SHA-256  7debaa3cd58b809e8f59fa89195cabe051c161abf7d0106e8bc1bcc93d5a5510
+
+papers/R064.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10277293.1/PMC10277293.1.xml
+文件 SHA-256  32361138e0d37e2ada2932b027f1c4301056759314d62bd7696b7d98e5664fb5
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R064
+
+R064-F01   Figure 1   体模与模拟   figures/R064-F01.jpg
+PDF 第 2 页 · Figure 1 / R064.xml #jmp_87_22-f001    
+
+R064-F02   Figure 2   体模与模拟   figures/R064-F02.jpg
+PDF 第 3 页 · Figure 2 / R064.xml #jmp_87_22-f002    
+
+R064-F03   Figure 3   体模与模拟   figures/R064-F03.jpg
+PDF 第 4 页 · Figure 3 / R064.xml #jmp_87_22-f003    

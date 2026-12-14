@@ -1,0 +1,52 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R135  |  Vision-language model for report generation and outcome prediction in CT pulmonary angiogram
+2025  NPJ digital medicine
+Zhong, Zhusi / Wang, Yuli / Wu, Jing / Hsu, Wen-Chi / Somasundaram, Vin / Bi, Lulu / Kulkarni, Shreyas / Ma, Zhuoqi / Collins, Scott / Baird, Grayson / Ahn, Sun Ho / Feng, Xue / Kamel, Ihab / Lin, Cheng Ting / Greineder, Colin / Atalay, Michael / Jiao, Zhicheng / Bai, Harrison
+10.1038/s41746-025-01807-8
+https://pubmed.ncbi.nlm.nih.gov/40652098/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  只借鉴图文配对粒度，检查临床报告中是否真的提及质量。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X135A · PubMed 摘要 · Abstract · 第 1 段，字符 226–415；另见 XML 前言区
+We propose an agent-based framework that integrates Vision-Language Models (VLMs) for detecting 32 PE-related abnormalities and Large Language Models (LLMs) for structured report generation.
+https://pubmed.ncbi.nlm.nih.gov/40652098/
+项目解读  只借鉴图文配对粒度，检查临床报告中是否真的提及质量。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  842bc736c5e16d74f56849725ea8bff7337dc181585bf68f37c1a0d48626a831
+
+papers/R135.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.pdf
+文件 SHA-256  08bc8bfa3aa1248ded2f0c35e97fa4b9a8d6b205790e310d98b818a13321e4f6
+
+papers/R135.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC12255762.1/PMC12255762.1.xml
+文件 SHA-256  c8014e18b62f2b899a3e9ed727b0089158c0e6f5afb1679d184a55c66c9d68ef
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R135
+
+R135-F01   Fig. 1   混合图与标注   figures/R135-F01.jpg
+R135.xml #Fig1    
+
+R135-F02   Fig. 2   方法与示意   figures/R135-F02.jpg
+PDF 第 5 页 · Fig. 2 / R135.xml #Fig2    
+
+R135-F03   Fig. 3   图表与统计   figures/R135-F03.jpg
+R135.xml #Fig3    
+
+R135-F04   Fig. 4   图表与统计   figures/R135-F04.jpg
+PDF 第 7 页 · Fig. 4 / R135.xml #Fig4    
+
+R135-F05   Fig. 5   图表与统计   figures/R135-F05.jpg
+PDF 第 8 页 · Fig. 5 / R135.xml #Fig5    
+
+R135-F06   Fig. 6   文档与其他   figures/R135-F06.jpg
+PDF 第 9 页 · Fig. 6 / R135.xml #Fig6    
+
+R135-F07   Fig. 7   图表与统计   figures/R135-F07.jpg
+PDF 第 9 页 · Fig. 7 / R135.xml #Fig7    
+
+R135-F08   Fig. 8   图表与统计   figures/R135-F08.jpg
+PDF 第 10 页 · Fig. 8 / R135.xml #Fig8    

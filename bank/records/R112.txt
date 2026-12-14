@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R112  |  Application of fractal dimension for quantifying noise texture in computed tomography images
+2018  Medical physics
+Khobragade, P / Fan, Jiahua / Rupcich, Franco / Crotty, Dominic J / Schmidt, Taly Gilat
+10.1002/mp.13040
+https://pubmed.ncbi.nlm.nih.gov/29885062/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  保留“纹理粗糙”和“测量数值”两个层次。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X112A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–94
+Evaluation of noise texture information in CT images is important for assessing image quality.
+https://pubmed.ncbi.nlm.nih.gov/29885062/
+项目解读  保留“纹理粗糙”和“测量数值”两个层次。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  e9a853f471f1164c2aa6598a5f10c68d2fb812f8f7bccdb6dfe04674bbfb0f11

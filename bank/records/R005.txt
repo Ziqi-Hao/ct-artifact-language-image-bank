@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R005  |  Computed Tomography Imaging Artifacts in the Head and Neck Region
+2022  Neuroimaging Clinics of North America
+Marshall, Emily L. / Ginat, Daniel T. / Sammet, Steffen
+10.1016/j.nic.2022.01.001
+https://pubmed.ncbi.nlm.nih.gov/35526955/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  按颅底、口腔、咽喉分别列出正常参照结构。将可能模拟真实异常的描述留给人工复核。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 165 条。均未确认为逐句引文。
+
+X005A · PubMed 摘要 · Abstract · 第 1 段，字符 1–172
+Computed tomography (CT) artifacts are aberrations that usually degrade the image quality of CT images, but occasionally provide insights regarding actual imaging findings.
+https://pubmed.ncbi.nlm.nih.gov/35526955/
+项目解读  按颅底、口腔、咽喉分别列出正常参照结构。将可能模拟真实异常的描述留给人工复核。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b42cc166c5ba777caa023adf65da1e64087b1b6898f877baf03a4bc39e985678

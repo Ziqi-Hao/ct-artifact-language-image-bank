@@ -1,0 +1,30 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R151  |  Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks
+2019  Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)
+Reimers, Nils / Gurevych, Iryna
+10.18653/v1/D19-1410
+https://aclanthology.org/D19-1410/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  建立中文、英文和双向检索基线，先测试词面捷径。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X151A · PDF 摘要 · PDF 第 1 页，Abstract
+semantically meaningful sentence embeddings that can be compared using cosine-similarity
+https://aclanthology.org/D19-1410.pdf
+项目解读  建立中文、英文和双向检索基线，先测试词面捷径。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  c9b0a6c994d4c9984d682655f3d8a6fe051ff85060ab76589e7b190d4d3a1ae1
+
+papers/R151.pdf
+https://aclanthology.org/D19-1410.pdf
+文件 SHA-256  e2703128039850ba7e098bfc6c7d9f3f3e75e6318815c5dd90af71085b1d384e
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R151
+
+R151-F01   Figure 1   方法与示意   figures/R151-F01.png
+PDF 第 3 页 · Figure 1    
+
+R151-F02   Figure 2   方法与示意   figures/R151-F02.png
+PDF 第 3 页 · Figure 2    

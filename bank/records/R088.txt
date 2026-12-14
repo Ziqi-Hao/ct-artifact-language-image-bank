@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R088  |  A Novel Reconstruction Technique to Reduce Stair-Step Artifacts in Sequential Mode Coronary CT Angiography
+2024  Investigative radiology
+Moser, Lukas Jakob / Mergen, Victor / Allmendinger, Thomas / Manka, Robert / Eberhard, Matthias / Alkadhi, Hatem
+10.1097/RLI.0000000000001066
+https://pubmed.ncbi.nlm.nih.gov/38284879/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  保留采集分段和重建方向线索，避免与普通像素锯齿混淆。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 50 条。均未确认为逐句引文。
+
+X088A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 491–618；另见 XML 前言区
+The presence and extent of stair-step artifacts were rated by 2 independent, blinded readers on a 4-point discrete visual scale.
+https://pubmed.ncbi.nlm.nih.gov/38284879/
+项目解读  保留采集分段和重建方向线索，避免与普通像素锯齿混淆。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  cd221fa5bc2eb3631879487b0698ea4fc863a9f5de0cef2afbae9e01cdc276a1
+
+papers/R088.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.pdf
+文件 SHA-256  f209238e7c3a410644b3eb27d1f32ae3df32cc3454090f74621b7b9af4644e06
+
+papers/R088.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC11827681.1/PMC11827681.1.xml
+文件 SHA-256  52aaea45139c46ac2a5047c950b6a4929ea01398b0e34371dec6061718baca13
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R088
+
+R088-F01   FIGURE 1   方法与示意   figures/R088-F01.jpg
+PDF 第 2 页 · FIGURE 1 / R088.xml #F1    
+
+R088-F02   FIGURE 2   方法与示意   figures/R088-F02.jpg
+PDF 第 3 页 · FIGURE 2 / R088.xml #F2    
+
+R088-F03   FIGURE 3   图表与统计   figures/R088-F03.jpg
+PDF 第 4 页 · FIGURE 3 / R088.xml #F3    
+
+R088-F04   FIGURE 4   CT 影像示例   figures/R088-F04.jpg
+PDF 第 5 页 · FIGURE 4 / R088.xml #F4    V040
+
+R088-F05   FIGURE 5   CT 影像示例   figures/R088-F05.jpg
+PDF 第 5 页 · FIGURE 5 / R088.xml #F5    V041

@@ -1,0 +1,480 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="acm214453" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Appl Clin Med Phys</journal-id><journal-id journal-id-type="iso-abbrev">J Appl Clin Med Phys</journal-id><journal-id journal-id-type="pmc-domain-id">3200</journal-id><journal-id journal-id-type="pmc-domain">jacmp</journal-id><journal-id journal-id-type="nlm-id">101089176</journal-id><journal-id journal-id-type="publisher-id">ACM2</journal-id><journal-title-group><journal-title>Journal of Applied Clinical Medical Physics</journal-title></journal-title-group><issn pub-type="epub">1526-9914</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11302826</article-id><article-id pub-id-type="pmcid-ver">PMC11302826.1</article-id><article-id pub-id-type="pmcaid">11302826</article-id><article-id pub-id-type="pmcaiid">11302826</article-id><article-id pub-id-type="pmid">38923797</article-id><article-id pub-id-type="doi">10.1002/acm2.14453</article-id><article-id pub-id-type="publisher-id">ACM214453</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Imaging Physics</subject></subj-group><subj-group subj-group-type="heading"><subject>Imaging Physics</subject></subj-group></article-categories><title-group><article-title>A robust index for metal artifact quantification in computed tomography</article-title><alt-title alt-title-type="left-running-head">CAMMIN</alt-title></title-group><contrib-group><contrib id="acm214453-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cammin</surname><given-names initials="J">Jochen</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6056-9686</contrib-id><xref rid="acm214453-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>jcammin@som.umaryland.edu</email></address></contrib></contrib-group><aff id="acm214453-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Department of Radiation Oncology</named-content>
+<institution>University of Maryland</institution>
+<city>Baltimore</city>
+<named-content content-type="country-part">Maryland</named-content>
+<country country="US">USA</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Department of Radiation Oncology, University of Maryland School of Medicine, 22 South Greene Street, Baltimore, MD 21201, USA.<break/> Email: <email>jcammin@som.umaryland.edu</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>25</day><month>6</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>8</month><year>2024</year></pub-date><volume>25</volume><issue seq="240">8</issue><issue-id pub-id-type="pmc-issue-id">468284</issue-id><issue-id pub-id-type="doi">10.1002/acm2.v25.8</issue-id><elocation-id>e14453</elocation-id><history><date date-type="rev-recd"><day>01</day><month>4</month><year>2024</year></date><date date-type="received"><day>03</day><month>1</month><year>2024</year></date><date date-type="accepted"><day>15</day><month>5</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>06</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>07</day><month>08</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-08-28 15:25:17.653"><day>28</day><month>08</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">Journal of Applied Clinical Medical Physics</italic> published by Wiley Periodicals, LLC on behalf of The American Association of Physicists in Medicine.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ACM2-25-e14453.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ACM2-25-e14453.pdf"/><abstract><title>Abstract</title><sec id="acm214453-sec-0010"><title>Background</title><p>Objective assessment of metal artifact strength and the effectiveness of metal artifact reduction algorithms in computed tomography requires a quantitative metric. Metrics described in the literature are typically employed to compare the artifact strength in images reconstructed from the same raw data, but their robustness against varying scan conditions and repeated scans over time as it occurs in periodic quality assurance has not been investigated.</p></sec><sec id="acm214453-sec-0020"><title>Purpose</title><p>A new robust metric for quantifying metal artifacts in computed‐tomography images is proposed and compared to other commonly used metrics.</p></sec><sec id="acm214453-sec-0030"><title>Methods</title><p>The proposed artifact metric is based on the location parameter of the Gumbel distribution, described previously in the literature, but normalized to the location parameter in a background region‐of‐interest to obtain a noise‐independent artifact metric. The metric was compared to three other quantitative metal artifact metrics (artifact‐index, contrast‐to‐noise ratio, Gumbel‐evaluation method) by evaluating metals artifacts in phantom scans and in clinical images. Robustness of the artifact metrics was evaluated using repeated scans with varying noise and against small variations in the selected regions‐of‐interest.</p></sec><sec id="acm214453-sec-0040"><title>Results</title><p>The proposed artifact metric was independent of the underlying image noise and could be reproduced more consistently under slight changes of the region‐of‐interest within the artifact than the other investigated methods. The coefficient‐of‐variation was 5.7% on average with varying regions‐of‐interest in phantom scans and 2.5% in patient scans compared to 9.2% in phantoms scans and 9.9% in patient scans for the next‐best performing noise‐independent metric. Setup reproducibility was better than 5% and was comparable to the other metrics. The new metric correlated linearly with the artifact strength. The contrast‐to‐noise ratio, although often used in artifact quantification, was found to be an inadequate metric due to its lack of robustness against minute changes in the position, size, and pixel values of the region‐of‐interest chosen for calculating the metric and because it showed no correlation with the artifact strength.</p></sec><sec id="acm214453-sec-0050"><title>Conclusions</title><p>A new metal artifact metric has been proposed that is robust under changing scan conditions and less sensitive to user‐dependent choices of the region‐of‐interest than other metrics. The new metric is straightforward to calculate and simple to implement in software commonly used for evaluation of medical imaging systems.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="acm214453-kwd-0001">artifact index</kwd><kwd id="acm214453-kwd-0002">computed tomography</kwd><kwd id="acm214453-kwd-0003">Gumbel distribution</kwd><kwd id="acm214453-kwd-0004">metal artifacts</kwd><kwd id="acm214453-kwd-0005">quality assurance</kwd></kwd-group><counts><fig-count count="6"/><table-count count="5"/><page-count count="9"/><word-count count="5202"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2024</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.4.6 mode:remove_FC converted:06.08.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="acm214453-cit-0027">
+<string-name name-style="western">
+<surname>Cammin</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>A robust index for metal artifact quantification in computed tomography</article-title>. <source>J Appl Clin Med Phys</source>. <year>2024</year>;<volume>25</volume>:<elocation-id>e14453</elocation-id>. <pub-id pub-id-type="doi">10.1002/acm2.14453</pub-id>
+<pub-id pub-id-type="pmcid">PMC11302826</pub-id><pub-id pub-id-type="pmid">38923797</pub-id></mixed-citation>
+</p></notes></front><body><sec id="acm214453-sec-0060"><label>1</label><title>INTRODUCTION</title><p>High‐density materials such as metal implants in patients can cause severe artifacts in computed tomography (CT) images.<xref rid="acm214453-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="acm214453-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> These metal artifacts adversely impact the diagnostic value of CT images<xref rid="acm214453-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> and reduce the accuracy of structure delineation (“contouring”) and dose calculations in radiation therapy applications.<xref rid="acm214453-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="acm214453-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> Due to the detrimental effect of metal artifacts on the clinical utility of CT images, numerous methods have been developed over time to reduce or mitigate these artifacts.<xref rid="acm214453-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref> To conduct a meaningful and objective investigation of metal artifacts, and to evaluate the effectiveness of metal‐artifact reduction (MAR) algorithms, a quantitative measure of the artifact strength is needed.</p><p>While many image quality indices, such as noise, spatial resolution, and contrast resolution, have well‐defined quantitative metrics, there is no consensus in the medical imaging community on how to quantify metal artifacts.<xref rid="acm214453-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> Several authors employed a qualitative visual assessment of the artifact strength by observers.<xref rid="acm214453-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>, <xref rid="acm214453-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Some authors devised or applied quantitative metrics. An <italic toggle="yes">artifact index</italic> (AI) was used in several studies, based on the standard deviation of pixel values in a region‐of‐interest (ROI) that encompasses the metal artifacts.<xref rid="acm214453-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="acm214453-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="acm214453-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Other authors employed the <italic toggle="yes">contrast‐to‐noise ratio</italic> (CNR).<xref rid="acm214453-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="acm214453-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="acm214453-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="acm214453-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Imai et al. devised the “<italic toggle="yes">Gumbel evaluation method</italic>” (GEM) for quantifying fine noise streaks in CT images, an approach motivated by extreme‐value theory.<xref rid="acm214453-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="acm214453-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref> Imai's method was adopted by several authors to quantify the strength of metal artifacts in CT images.<xref rid="acm214453-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="acm214453-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="acm214453-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>Typically, the artifact strength is measured in different reconstructions of the same raw data, for example, to assess the effectiveness of a MAR algorithm, or to compare several different MAR algorithms. It is straightforward to ensure consistency of the selected ROIs in these situations. The noise magnitude has little influence on the comparison because the evaluation is made relative to the same baseline. However, consistency of the ROIs or even the underlying noise magnitude cannot be guaranteed if the comparison is made between datasets acquired on different CT scanners, or if the scans were acquired at different times on the same scanner.</p><p>Each of the beforementioned metrics has strengths and weaknesses that will be demonstrated later in this work: The AI is independent of the noise magnitude but sensitive to the size of the ROIs. The CNR is susceptible to minor changes in average pixel value and standard deviations. The GEM is more robust under ROI variations than AI and CNR but is linearly dependent on the noise magnitude. A metric suitable for quantifying metal artifacts should be reproducible under varying noise conditions and robust against small variations in the chosen ROIs.</p><p>In this work, an improved and robust metal artifact index was devised that combines the advantages of other metrics found in the literature without their disadvantages. This new index is termed the <italic toggle="yes">robust artifact index</italic>, or ρ (<italic toggle="yes">rho</italic>)‐index. The ρ‐index was tested for independence from the noise magnitude, robustness under small variations of the selected region‐of‐interest, and correlation with the artifact strength to show that it is a suitable metric for the comparison of metal artifact strength in periodic quality‐assurance measurements and in clinical assessments. In this study, the term ‘noise’ specifically denotes the magnitude of image noise, which is defined as the standard deviation of pixel values.</p></sec><sec id="acm214453-sec-0070"><label>2</label><title>METHODS</title><sec id="acm214453-sec-0080"><label>2.1</label><title>Summary of existing artifact quantification metrics</title><p>The AI is calculated from the standard deviation (SD) of pixel values in two ROIs. ROI1 is placed in an area affected by the metal artifact but does not include the metal itself. ROI2 is placed in a homogeneous part of the phantom or patient that is not affected by metal artifacts and has an average pixel value similar to the tissue or material in ROI1 (see Figure <xref rid="acm214453-fig-0001" ref-type="fig">1</xref>). The artifact index is defined as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mi>AI</mml:mi><mml:mspace width="0.33em"/></mml:mrow><mml:mo>=</mml:mo><mml:msqrt><mml:mrow><mml:msubsup><mml:mi>SD</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:mspace width="0.33em"/><mml:mo>−</mml:mo><mml:mspace width="0.33em"/><mml:msubsup><mml:mi>SD</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>2</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:msqrt><mml:mspace width="0.33em"/></mml:mrow></mml:mrow></mml:math>, and is simply the standard deviation of pixel values in an area affected by metal artifacts with the contribution of regular image noise removed. The CNR metric is calculated from the same two ROIs but in addition, it uses the average (AVG) pixel value in each ROI: CNR <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mo>=</mml:mo><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:mrow><mml:msub><mml:mi>AVG</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>−</mml:mo><mml:msub><mml:mi>AVG</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>2</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mrow><mml:mo stretchy="false">|</mml:mo><mml:mo>/</mml:mo></mml:mrow><mml:msqrt><mml:mrow><mml:msubsup><mml:mi>SD</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:mspace width="0.33em"/><mml:mo>−</mml:mo><mml:mspace width="0.33em"/><mml:msubsup><mml:mi>SD</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>2</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:msqrt></mml:mrow></mml:mrow></mml:math>. The GEM uses only ROI1 and relates the rank‐ordered list of maxima of adjacent pixel value differences in profiles perpendicular to the artifact streaks to the estimated cumulative probability function of the Gumbel distribution. The strength of the artifact is quantified by the location parameter of the Gumbel distribution obtained from a linear fit to the Gumbel plot.<xref rid="acm214453-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref> Due to its design, the GEM is sensitive to image noise.</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>(a) CT image of the electron‐density phantom with a titanium rod to measure the noise dependence of different metrics for metal artifact quantification. ROI1 is located in the artifact region and ROI2 in a background region. (b) Illustration of profile calculation of pixel values perpendicular to the streak direction (vertical arrow).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="ACM2-25-e14453-g001.jpg"/></fig></sec><sec id="acm214453-sec-0090"><label>2.2</label><title>The robust artifact index (ρ‐index)</title><p>The ρ‐index adopts the approach of the GEM but mitigates the noise dependence in the same way as the AI, using a quadratic subtraction of the noise “artifact” strength in the background ROI2. The steps to calculate the ρ‐index are as follows:
+<list list-type="order" id="acm214453-list-0001"><list-item><p>Define a rectangular ROI1 on the CT image in an area affected by metal artifacts. Do not include the metal implant itself. ROI1 should be orientated so that profiles of the pixel values can be calculated perpendicular to the streaks (see Figure <xref rid="acm214453-fig-0001" ref-type="fig">1</xref>). The ROI should be large enough to allow for the calculation of at least five profiles.</p></list-item><list-item><p>Calculate profiles <italic toggle="yes">p<sub>i</sub>
+</italic>, <italic toggle="yes">i </italic>= 1.. <italic toggle="yes">n</italic>, perpendicular to the artifact streaks, where <italic toggle="yes">n</italic> is the number of pixel columns in ROI1.</p></list-item><list-item><p>In each profile <italic toggle="yes">p<sub>i</sub>
+</italic>, calculate the (unsigned) maximum <italic toggle="yes">m<sub>i</sub>
+</italic> of the differences of adjacent pixel values (PV): <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="inline"><mml:mrow><mml:mrow><mml:msub><mml:mi>m</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:munder><mml:mi>max</mml:mi><mml:mi>j</mml:mi></mml:munder><mml:mrow><mml:mo stretchy="false">|</mml:mo><mml:mrow><mml:msubsup><mml:mi>PV</mml:mi><mml:mrow><mml:mi>j</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>i</mml:mi></mml:msubsup><mml:mo>−</mml:mo><mml:msubsup><mml:mi>PV</mml:mi><mml:mi>j</mml:mi><mml:mi>i</mml:mi></mml:msubsup></mml:mrow><mml:mo stretchy="false">|</mml:mo></mml:mrow><mml:mspace width="0.33em"/></mml:mrow></mml:mrow></mml:math>, where the index <italic toggle="yes">j </italic>= 1.. <italic toggle="yes">k−</italic>1 runs over the <italic toggle="yes">k</italic> pixels within profile <italic toggle="yes">p<sub>i</sub>
+</italic>.</p></list-item><list-item><p>Sort the set of <italic toggle="yes">m<sub>i</sub>
+</italic> in ascending order to obtain an ordered list of maxima, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-4" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>m</mml:mi><mml:mo>∼</mml:mo></mml:mover><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math>.</p></list-item><list-item><p>Calculate the estimated cumulative probabilities of the Gumbel distribution <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-5" display="inline"><mml:mrow><mml:mrow><mml:mover accent="true"><mml:mi>F</mml:mi><mml:mo>^</mml:mo></mml:mover><mml:mspace width="0.33em"/><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>i</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mi>i</mml:mi><mml:mo>/</mml:mo><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mi>n</mml:mi><mml:mo>+</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mspace width="0.33em"/></mml:mrow></mml:mrow></mml:math>.</p></list-item><list-item><p>For each <italic toggle="yes">i </italic>= 1.. <italic toggle="yes">n</italic>, calculate <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-6" display="inline"><mml:mrow><mml:mrow><mml:mo>−</mml:mo><mml:mi>ln</mml:mi><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mo>−</mml:mo><mml:mi>ln</mml:mi><mml:mover accent="true"><mml:mi>F</mml:mi><mml:mo>^</mml:mo></mml:mover><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>i</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow><mml:mo stretchy="false">)</mml:mo><mml:mspace width="0.33em"/></mml:mrow></mml:mrow></mml:math> and plot against <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-7" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>m</mml:mi><mml:mo>∼</mml:mo></mml:mover><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math>.</p></list-item><list-item><p>Fit the data points [<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-8" display="inline"><mml:mrow><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>m</mml:mi><mml:mo>∼</mml:mo></mml:mover><mml:mi>i</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mo>−</mml:mo><mml:mi>ln</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mrow><mml:mo>−</mml:mo><mml:mi>ln</mml:mi><mml:mover accent="true"><mml:mi>F</mml:mi><mml:mo>^</mml:mo></mml:mover><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>i</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mrow></mml:mrow></mml:math>] with a straight line <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-9" display="inline"><mml:mrow><mml:mrow><mml:mi>y</mml:mi><mml:mspace width="0.33em"/><mml:mo>=</mml:mo><mml:mspace width="0.33em"/><mml:mi>a</mml:mi><mml:mi>x</mml:mi><mml:mo>+</mml:mo><mml:mi>b</mml:mi><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math>
+</p></list-item><list-item><p>Calculate the location parameter <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-10" display="inline"><mml:mrow><mml:msub><mml:mi>λ</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math> of the Gumbel distribution from the fit parameters as <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-11" display="inline"><mml:mrow><mml:mrow><mml:msub><mml:mi>λ</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow></mml:msub><mml:mo>=</mml:mo><mml:mspace width="0.33em"/><mml:mo>−</mml:mo><mml:mi>b</mml:mi><mml:mo>/</mml:mo><mml:mi>a</mml:mi></mml:mrow></mml:mrow></mml:math>.</p></list-item><list-item><p>Repeat steps 2 through 8 for ROI2 placed in a uniform region of the phantom not affected by metal artifacts. The orientation of ROI2 does not matter since there are no streaks.</p></list-item><list-item><p>Calculate the ρ‐index as
+<disp-formula id="acm214453-disp-0001">
+<label>(1)</label>
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-12" display="block"><mml:mrow><mml:mrow><mml:mi>ρ</mml:mi><mml:mspace width="0.33em"/><mml:mo linebreak="badbreak">=</mml:mo><mml:msqrt><mml:mrow><mml:msubsup><mml:mi>λ</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>1</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:mspace width="0.33em"/><mml:mo linebreak="badbreak">−</mml:mo><mml:mspace width="0.33em"/><mml:msubsup><mml:mi>λ</mml:mi><mml:mrow><mml:mi>ROI</mml:mi><mml:mn>2</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:msqrt><mml:mspace width="0.33em"/><mml:mo>.</mml:mo></mml:mrow></mml:mrow></mml:math>
+</disp-formula>
+</p></list-item></list>
+</p><p>The <italic toggle="yes">ρ</italic>‐index has the same unit as the image pixel values, which are typically Hounsfield Units (HU) for CT.</p></sec><sec id="acm214453-sec-0100"><label>2.3</label><title>Quadratic sum rule for the Gumbel location parameter</title><p>It is shown empirically that the location parameter <italic toggle="yes">λ</italic> of the GEM in a noise‐only ROI differs from the standard deviation σ of pixel values in the same ROI only by a scalar factor <italic toggle="yes">s </italic>: 
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-13" display="inline"><mml:mrow><mml:mrow><mml:mrow><mml:mi>λ</mml:mi><mml:mspace width="0.33em"/></mml:mrow><mml:mo>=</mml:mo><mml:mspace width="0.33em"/><mml:mi>s</mml:mi><mml:mo>×</mml:mo><mml:mi>σ</mml:mi></mml:mrow></mml:mrow></mml:math>. This observation implies that Gumbel location parameters can be added in quadrature, just like the noise standard deviation, motivating the noise normalization formula in Equation (<xref rid="acm214453-disp-0001" ref-type="disp-formula">1</xref>).</p><p>Realistic noise‐only images were generated by subtracting images from two consecutive scans of an electron‐density phantom acquired over a wide range of tube currents. The location parameter <italic toggle="yes">λ</italic> of the GEM was calculated for each noise magnitude, <italic toggle="yes">λ</italic> was plotted against the generated noise, and linearity was confirmed with a straight‐line fit to the data.</p></sec><sec id="acm214453-sec-0110"><label>2.4</label><title>Comparison of artifact metrics</title><p>The robustness of four different artifact metrics (AI, CNR, GEM, and ρ‐index) was compared with respect to noise, choice of the ROIs, setup reproducibility, and varying metal‐artifact shapes in both phantom and patient scans. For the phantom scans, an electron‐density phantom (Model 467, Gammex, Middleton, WI), Figure <xref rid="acm214453-fig-0001" ref-type="fig">1</xref>, was scanned in a SOMATOM go.Open Pro CT simulator (Siemens Healthineers, Forchheim, Germany). The phantom contained various tissue‐mimicking materials and metal inserts made from titanium and stainless steel alloys. The data was reconstructed with filtered‐backprojection with and without metal artifact reduction (iMAR, Siemens Healthineers, Forchheim, Germany). Patient scans were obtained from The Cancer Imaging Archive (TCIA) under a Creative Commons License.<xref rid="acm214453-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> One‐tailed paired <italic toggle="yes">t</italic>‐tests were performed to test for statistical significance of robustness differences between the artifact metrics.</p><sec id="acm214453-sec-0120"><label>2.4.1</label><title>Dependence on noise</title><p>The metal artifact metrics were calculated using ROI1 and ROI2 in Figure <xref rid="acm214453-fig-0001" ref-type="fig">1(a)</xref> and evaluated at different noise magnitudes. The phantom was initially scanned using a high exposure setting to obtain a low‐noise image. Noise‐only images with varying noise magnitudes were then added to the original low‐noise phantom image. These noise‐only images were generated by scanning the phantom under different exposure settings without any metals, and then subtracting two scans. Noise was added artificially instead of scanning the phantom with different exposures to ensure that any variation in the measured artifact metric resulted solely from noise, rather than noise‐independent acquisition or reconstruction effects. This approach mitigates potential variations in artifact patterns, for example, due to different gantry angles at the scan start that cannot be controlled by the user.</p></sec><sec id="acm214453-sec-0130"><label>2.4.2</label><title>Dependence on choice of the ROIs</title><p>ROI1 and ROI2 were redrawn five times on each scan and the artifact metrices were recalculated for each ROI variation to assess robustness against changes in the ROI selection. The metrices were evaluated in both MAR and non‐MAR reconstructions for the phantom scans.</p></sec><sec id="acm214453-sec-0140"><label>2.4.3</label><title>Phantom scans</title><p>The phantoms and ROI variations are shown in Figure <xref rid="acm214453-fig-0002" ref-type="fig">2</xref>. Three different metal configurations were scanned for the electron‐density phantom: titanium (subfigures A and E), titanium and stainless steel (subfigures B and F), and titanium and two stainless steel rods (subfigures C and G). Additionally, a phantom was constructed from a water bath and hardware materials (screws and a bracket) to create very strong metal artifacts (subfigures D and H).</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Four examples of metal artifacts in phantom scans. (a)–(b): reconstructions without metal‐artifact reduction. (e)–(h): reconstructions with metal‐artifact reduction. The yellow rectangles indicate the ROIs in the artifact region and in a background region used to calculate the metal‐artifact metrices.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="ACM2-25-e14453-g005.jpg"/></fig></sec><sec id="acm214453-sec-0150"><label>2.4.4</label><title>Patient scans</title><p>Four datasets<xref rid="acm214453-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="acm214453-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>, <xref rid="acm214453-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref> were selected from the Cancer Imaging Archive<xref rid="acm214453-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> containing patients with metal implants. Two scans had artifacts from dental implants, one from a double hip‐implant, and one from a stent (Figure <xref rid="acm214453-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Four examples of metal artifacts in patient scans. (a), (b): artifacts from dental fillings, (c) artifacts from double‐hip implant, (d) artifacts from abdominal stent. The yellow rectangles indicate the ROIs in the artifact region and in a background region used to calculate the metal‐artifact metrices.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="ACM2-25-e14453-g006.jpg"/></fig></sec><sec id="acm214453-sec-0160"><label>2.4.5</label><title>Setup reproducibility in phantom scans</title><p>The phantom in Figure <xref rid="acm214453-fig-0002" ref-type="fig">2(b)</xref> was set up on the CT table and scanned ten times. The ROIs were redrawn on each of the ten reconstructed scans. This procedure simulated repeated scans at different time points, with slight variations in the phantom position and ROI selections.</p></sec></sec></sec><sec id="acm214453-sec-0170"><label>3</label><title>RESULTS</title><sec id="acm214453-sec-0180"><label>3.1</label><title>Quadratic sum rule of the Gumbel location parameter</title><p>ROIs of 100 × 100 pixels were drawn at the center of the noise‐only images described previously. The Gumbel location parameter was calculated for each noise magnitude and plotted against the pixel standard deviation (Figure <xref rid="acm214453-fig-0004" ref-type="fig">4</xref>).</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>(a) Example of a Gumbel plot to determine the location parameter in a noise‐only image. (b) Fit of the location parameters against noise.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="ACM2-25-e14453-g002.jpg"/></fig><p>The example of the Gumble plot in Figure <xref rid="acm214453-fig-0004" ref-type="fig">4a</xref> indicates that the data points are linear and can be approximated by a straight line. The plot of the location parameters against the noise magnitude in Figure <xref rid="acm214453-fig-0004" ref-type="fig">4b</xref> also demonstrates a linear relationship, indicated by the high <italic toggle="yes">R</italic>
+<sup>2</sup> value of 0.9995 for the straight‐line fit without offset parameter.</p><p>In order to verify the quadratic sum rule of the Gumbel location parameter <italic toggle="yes">λ</italic>, pairs of noise images were added, and the measured location parameter was compared to the calculated value obtained from the quadratic sum of the location parameters of the original two images. The results in Table <xref rid="acm214453-tbl-0001" ref-type="table">1</xref> show that the quadratic sum rule is valid for the Gumbel location parameter.</p><table-wrap position="float" id="acm214453-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Verification of the quadratic sum rule for the Gumbel location parameter <italic toggle="yes">λ</italic> in noise‐only images. SD is the standard deviation (noise).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">SD 1 (HU)</th><th align="left" rowspan="1" colspan="1">SD 2 (HU)</th><th align="left" rowspan="1" colspan="1">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-14" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> 1 (HU)</th><th align="left" rowspan="1" colspan="1">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-15" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> 2 (HU)</th><th align="left" rowspan="1" colspan="1">Estimated <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-16" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> for summed image: <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-17" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> 1⊕<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-18" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> 2 (HU)</th><th align="left" rowspan="1" colspan="1">Measured <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-19" display="inline"><mml:mrow><mml:mi>λ</mml:mi></mml:mrow></mml:math> in summed image (HU)</th><th align="left" rowspan="1" colspan="1">Relative difference</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">43.8</td><td align="left" rowspan="1" colspan="1">36.4</td><td align="char" rowspan="1" colspan="1">141.4</td><td align="char" rowspan="1" colspan="1">119.5</td><td align="char" rowspan="1" colspan="1">185.1</td><td align="char" rowspan="1" colspan="1">184.4</td><td align="char" rowspan="1" colspan="1">0.4%</td></tr><tr><td align="left" rowspan="1" colspan="1">19.3</td><td align="left" rowspan="1" colspan="1">14.4</td><td align="char" rowspan="1" colspan="1">66.3</td><td align="char" rowspan="1" colspan="1">48.5</td><td align="char" rowspan="1" colspan="1">82.2</td><td align="char" rowspan="1" colspan="1">82.6</td><td align="char" rowspan="1" colspan="1">−0.6%</td></tr><tr><td align="left" rowspan="1" colspan="1">39.8</td><td align="left" rowspan="1" colspan="1">17.2</td><td align="char" rowspan="1" colspan="1">133.8</td><td align="char" rowspan="1" colspan="1">56.7</td><td align="char" rowspan="1" colspan="1">145.3</td><td align="char" rowspan="1" colspan="1">144.8</td><td align="char" rowspan="1" colspan="1">0.4%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="acm214453-sec-0190"><label>3.2</label><title>Comparison of artifact metrics</title><p>The four artifact metrics were compared in terms of noise‐dependence, dependence on small variations in the choices of ROIs, and repeated setups (phantom scans only).</p><sec id="acm214453-sec-0200"><label>3.2.1</label><title>Dependence on noise</title><p>The phantom with a titanium insert was scanned with an exposure of 800 mAs to obtain a low‐noise image, resulting in 7.3 HU of noise in the background ROI2. Ten additional noise magnitudes between 11 HU and 40 HU, measured in ROI2, were generated as described previously by adding noise‐only images. The plot of each artifact metric against the noise in Figure <xref rid="acm214453-fig-0005" ref-type="fig">5</xref> shows that all but the GEM are noise‐independent over the range of simulated noise magnitudes. Straight‐line fits to the data yield only small slopes for CNR, AI, and ρ‐index. In contrast, the GEM shows a strong noise dependence, in agreement with the findings in the previous section.</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Noise dependence of the four metal artifact metrics. The CNR values were multiplied by 100 HU to fit into a similar data range as the other three metrics. Each dataset was fitted with a straight line and the parameters of the fitted curves a displayed next to each line.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="ACM2-25-e14453-g003.jpg"/></fig></sec><sec id="acm214453-sec-0210"><label>3.2.2</label><title>Dependence on the choice of the ROIs</title><p>This section summarizes the sensitivity of the four artifact metrices to small variations in the selection of the ROIs.</p></sec><sec id="acm214453-sec-0220"><label>3.2.3</label><title>Phantom scans</title><p>Coefficient‐of‐variation (COV) values over five ROIs for each of the phantom scans, both without and with MAR, are listed in Tables <xref rid="acm214453-tbl-0002" ref-type="table">2</xref> and <xref rid="acm214453-tbl-0003" ref-type="table">3</xref>, respectively. The CNR shows the largest variation, with average values of 36.3% and 40.6% in the reconstructions without and with MAR, respectively. The COV for the AI is reduced compared to the CNR, yet remains substantial, with an average value of 12.6% for the MAR reconstructions. In contrast, both the GEM and ρ‐index demonstrate lower average COV values than the CNR and AI.</p><table-wrap position="float" id="acm214453-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Coefficients of variation in phantom scans without MAR. ‘Ti’ indicates a phantom with a titanium rod and ‘SS’ indicates a stainless steel rod.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Coefficient of variation</th><th align="left" rowspan="1" colspan="1">CNR</th><th align="left" rowspan="1" colspan="1">AI</th><th align="left" rowspan="1" colspan="1">GEM</th><th align="left" rowspan="1" colspan="1">ρ‐index</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Repeated setups</td><td align="left" rowspan="1" colspan="1">48.8%</td><td align="left" rowspan="1" colspan="1">3.2%</td><td align="left" rowspan="1" colspan="1">2.5%</td><td align="left" rowspan="1" colspan="1">2.5%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti</td><td align="left" rowspan="1" colspan="1">64.7%</td><td align="left" rowspan="1" colspan="1">9.6%</td><td align="left" rowspan="1" colspan="1">2.9%</td><td align="left" rowspan="1" colspan="1">3.1%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti + SS</td><td align="left" rowspan="1" colspan="1">38.3%</td><td align="left" rowspan="1" colspan="1">8.4%</td><td align="left" rowspan="1" colspan="1">0.5%</td><td align="left" rowspan="1" colspan="1">0.5%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti + SS×2</td><td align="left" rowspan="1" colspan="1">17.3%</td><td align="left" rowspan="1" colspan="1">3.3%</td><td align="left" rowspan="1" colspan="1">4.3%</td><td align="left" rowspan="1" colspan="1">4.8%</td></tr><tr><td align="left" rowspan="1" colspan="1">Hardware phantom</td><td align="left" rowspan="1" colspan="1">12.5%</td><td align="left" rowspan="1" colspan="1">4.6%</td><td align="left" rowspan="1" colspan="1">6.2%</td><td align="left" rowspan="1" colspan="1">6.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Average</td><td align="left" rowspan="1" colspan="1">36.3%</td><td align="left" rowspan="1" colspan="1">5.8%</td><td align="left" rowspan="1" colspan="1">3.3%</td><td align="left" rowspan="1" colspan="1">3.4%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="acm214453-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Coefficients of variation in phantom scans with MAR. ‘Ti’ indicates a phantom with a titanium rod and ‘SS’ indicates a stainless steel rod.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Coefficient of variation</th><th align="left" rowspan="1" colspan="1">CNR</th><th align="left" rowspan="1" colspan="1">AI</th><th align="left" rowspan="1" colspan="1">GEM</th><th align="left" rowspan="1" colspan="1">ρ‐index</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Repeated setups</td><td align="left" rowspan="1" colspan="1">30.0%</td><td align="left" rowspan="1" colspan="1">6.4%</td><td align="left" rowspan="1" colspan="1">6.7%</td><td align="left" rowspan="1" colspan="1">7.2%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti</td><td align="left" rowspan="1" colspan="1">31.7%</td><td align="left" rowspan="1" colspan="1">9.0%</td><td align="left" rowspan="1" colspan="1">5.5%</td><td align="left" rowspan="1" colspan="1">12.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti + SS</td><td align="left" rowspan="1" colspan="1">77.4%</td><td align="left" rowspan="1" colspan="1">14.1%</td><td align="left" rowspan="1" colspan="1">1.4%</td><td align="left" rowspan="1" colspan="1">3.7%</td></tr><tr><td align="left" rowspan="1" colspan="1">Phantom Ti, SS×2</td><td align="left" rowspan="1" colspan="1">49.6%</td><td align="left" rowspan="1" colspan="1">17.2%</td><td align="left" rowspan="1" colspan="1">4.2%</td><td align="left" rowspan="1" colspan="1">9.9%</td></tr><tr><td align="left" rowspan="1" colspan="1">Hardware phantom</td><td align="left" rowspan="1" colspan="1">14.5%</td><td align="left" rowspan="1" colspan="1">16.1%</td><td align="left" rowspan="1" colspan="1">6.5%</td><td align="left" rowspan="1" colspan="1">6.5%</td></tr><tr><td align="left" rowspan="1" colspan="1">Average</td><td align="left" rowspan="1" colspan="1">40.6%</td><td align="left" rowspan="1" colspan="1">12.6%</td><td align="left" rowspan="1" colspan="1">4.9%</td><td align="left" rowspan="1" colspan="1">7.9%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><p>A detailed analysis of each ROI revealed that the AI is relatively robust under small shifts of the ROI (without size changes), but it is sensitive to the area encompassed by the ROI in the direction perpendicular to the artifact streaks. The AI resulted in slightly smaller COV values than GEM and ρ‐index for a few phantom configurations, but no consistent pattern emerged regarding which metric exhibits higher robustness compared to others. The CNR underperforms consistently compared to the other metrics with the hardware phantom with MAR reconstruction being the only exception.</p></sec><sec id="acm214453-sec-0230"><label>3.2.4</label><title>Patient scans</title><p>COV values over five ROIs for each patient scan are listed in Table <xref rid="acm214453-tbl-0004" ref-type="table">4</xref>. The GEM and ρ‐index result in lower COV values for all patient datasets compared to the AI. The CNR shows average COV values that are significantly higher than all the other metrics and similar to the ones observed in the phantom scans.</p><table-wrap position="float" id="acm214453-tbl-0004" content-type="TABLE" orientation="portrait"><label>TABLE 4</label><caption><p>Coefficients of variation in patient scans (without MAR).</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Coefficient of variation</th><th align="left" rowspan="1" colspan="1">CNR</th><th align="left" rowspan="1" colspan="1">AI</th><th align="left" rowspan="1" colspan="1">GEM</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ρ</italic>‐index</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Patient (A)—dental fillings</td><td align="left" rowspan="1" colspan="1">59.4%</td><td align="char" rowspan="1" colspan="1">4.8%</td><td align="left" rowspan="1" colspan="1">1.6%</td><td align="left" rowspan="1" colspan="1">1.5%</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient (B)—dental fillings</td><td align="left" rowspan="1" colspan="1">23.7%</td><td align="char" rowspan="1" colspan="1">12.8%</td><td align="left" rowspan="1" colspan="1">5.0%</td><td align="left" rowspan="1" colspan="1">5.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient (C)—hip implants</td><td align="left" rowspan="1" colspan="1">26.2%</td><td align="char" rowspan="1" colspan="1">17.3%</td><td align="left" rowspan="1" colspan="1">1.9%</td><td align="left" rowspan="1" colspan="1">2.0%</td></tr><tr><td align="left" rowspan="1" colspan="1">Patient (D)—stent</td><td align="left" rowspan="1" colspan="1">45.0%</td><td align="char" rowspan="1" colspan="1">4.5%</td><td align="left" rowspan="1" colspan="1">1.3%</td><td align="left" rowspan="1" colspan="1">1.3%</td></tr><tr><td align="left" rowspan="1" colspan="1">Average</td><td align="left" rowspan="1" colspan="1">38.6%</td><td align="char" rowspan="1" colspan="1">9.9%</td><td align="left" rowspan="1" colspan="1">2.5%</td><td align="left" rowspan="1" colspan="1">2.5%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="acm214453-sec-0240"><label>3.2.5</label><title>Setup reproducibility in phantom scans</title><p>Coefficients of variations for each of the metal artifact metrics for ten repeated setups are listed in Table <xref rid="acm214453-tbl-0005" ref-type="table">5</xref>. The CNR again demonstrates its sensitivity to minor variations of the ROI size and position relative to the artifact with a COV close to 50% without MAR and 30% with MAR. The other three artifact indices all show similar sensitivity to the phantom setup with moderate average COV values slightly below 5%.</p><table-wrap position="float" id="acm214453-tbl-0005" content-type="TABLE" orientation="portrait"><label>TABLE 5</label><caption><p>Coefficients of variation for the four artifact metrics for repeated phantom setups and scans.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Coefficients of variation</th><th align="left" rowspan="1" colspan="1">CNR</th><th align="left" rowspan="1" colspan="1">AI</th><th align="left" rowspan="1" colspan="1">GEM</th><th align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ρ</italic>‐index</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">without MAR</td><td align="left" rowspan="1" colspan="1">48.8%</td><td align="left" rowspan="1" colspan="1">3.2%</td><td align="left" rowspan="1" colspan="1">2.5%</td><td align="left" rowspan="1" colspan="1">2.5%</td></tr><tr><td align="left" rowspan="1" colspan="1">with MAR</td><td align="left" rowspan="1" colspan="1">30.0%</td><td align="left" rowspan="1" colspan="1">6.4%</td><td align="left" rowspan="1" colspan="1">6.7%</td><td align="left" rowspan="1" colspan="1">7.2%</td></tr><tr><td align="left" rowspan="1" colspan="1">Average</td><td align="left" rowspan="1" colspan="1">39.4%</td><td align="left" rowspan="1" colspan="1">4.8%</td><td align="left" rowspan="1" colspan="1">4.6%</td><td align="left" rowspan="1" colspan="1">4.9%</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec></sec></sec><sec id="acm214453-sec-0250"><label>4</label><title>DISCUSSION</title><p>Four metrics for quantifying metal artifacts in CT images (CNR, AI, GEM, <italic toggle="yes">ρ</italic>‐index) were investigated with respect to noise dependence and robustness in repeated measurements. The CNR was hypersensitive to minor changes in position, size, and pixel values of the chosen ROIs. It also did not correlate well with the strength of the artifact.<xref rid="acm214453-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Slightly different definitions for CNR can be found in the literature. In this work, the denominator was the quadratic difference between the pixel value standard deviation in ROI1 and ROI2 (“CNR1”). Other authors<xref rid="acm214453-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> applied the quadratic sum instead of the difference (“CNR2”) or divided only by the ROI2 standard deviation<xref rid="acm214453-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> (“CNR3”). Although not shown in this work, neither variation improved robustness of the CNR.</p><p>The AI quantifies the artifact by the standard deviation of pixel values. It is sensitive to the size of the ROI along the profile direction, and its value decreases for the same artifact strength the more unaffected area is included. In contrast, the GEM and ρ‐index are insensitive to the amount of “normal” area in the ROI because they measure the largest differential in pixel values which is generally dominated by the artifact itself. The noise dependence of the GEM can be mitigated by normalization to the Gumbel location parameter of a background ROI unaffected by the metal artifact, motivating the introduction of the ρ‐index.</p><p>Combining the results from Tables <xref rid="acm214453-tbl-0002" ref-type="table">2</xref>, <xref rid="acm214453-tbl-0003" ref-type="table">3</xref>, <xref rid="acm214453-tbl-0004" ref-type="table">4</xref>, <xref rid="acm214453-tbl-0005" ref-type="table">5</xref>, the <italic toggle="yes">p</italic>‐values for the hypothesis that the means of the coefficients of variation are equal between the <italic toggle="yes">ρ</italic>‐index and the other indices are <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-20" display="inline"><mml:mrow><mml:mrow><mml:mi>p</mml:mi><mml:mspace width="0.33em"/><mml:mo>=</mml:mo><mml:mspace width="0.33em"/><mml:mn>3</mml:mn><mml:mo>×</mml:mo><mml:msup><mml:mn>10</mml:mn><mml:mrow><mml:mo>−</mml:mo><mml:mn>6</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:mrow></mml:math> (CNR), <italic toggle="yes">p </italic>= 0.004 (AI), and <italic toggle="yes">p </italic>= 0.965 (GEM). Rejecting the null hypothesis for <italic toggle="yes">p </italic>&lt; 0.05, these results demonstrate that the ρ‐index outperforms the CNR and AI, while it performs comparably to the GEM, as expected. It is important to note, though, that the <italic toggle="yes">p</italic>‐values are largely driven by the results from the patient data, and the AI resulted in a smaller COV in several of the phantom scans.</p><p>A metric that quantifies artifacts should correlate with the artifact strength. While a comprehensive characterization of artifacts should also include their shape and size, the most prominent feature of metal artifacts are bright and dark streaks. Therefore, the difference between brightest and darkest pixel values (the pixel value range), averaged over all artifact ROIs drawn in each phantom or patient, was used as a simple metric to characterize the artifact strength. The artifact metrics are plotted against the artifact strength in Figure <xref rid="acm214453-fig-0006" ref-type="fig">6</xref>, along with linear fits to the data to assess their correlation. Both phantom scans with and without MAR were included, and the scans with MAR contributed most of the data points with smaller artifact strength, clustered in the lower left corner of the plot. The AI, GEM, and <italic toggle="yes">ρ</italic>‐index values exhibit a linear dependence on the artifact strength, as indicated by high values of the coefficient of determination (<italic toggle="yes">R</italic>
+<sup>2</sup>), which are approximately 94%. In contrast, the linear fit to the CNR has slope and <italic toggle="yes">R</italic>
+<sup>2</sup> values close to zero, suggesting that the CNR metric does not correlate with the artifact strength.</p><fig position="float" fig-type="FIGURE" id="acm214453-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Correlation of the artifact metrics with the strength of the artifact, evaluated as the average of the range (maximum–minimum) of pixel values within the ROI1s for each phantom. Linear functions were fitted to each dataset. The data points for the GEM and the <italic toggle="yes">ρ</italic>‐index lie almost on top of each other.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="ACM2-25-e14453-g004.jpg"/></fig><p>Additional artifact metrics have been proposed or investigated in the literature beyond the metrics presented in this work. Große Hokamp<xref rid="acm214453-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref> defined circles and annular regions around a metal rod within which various artifact metrics were defined in both the spatial and frequency domains. They found higher correlation with observer rankings for the frequency‐domain method. Kim<xref rid="acm214453-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> quantified metal artifacts in dental CBCT images by counting edges defined by a Canny edge detection algorithm. They concluded that the edge‐counting method is more robust than pixel value‐based methods due to larger gray‐level fluctuations in CBCT compared to CT. Chou<xref rid="acm214453-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref> compared four MAR algorithms from three vendors by assessing CT number accuracy and CNR defined by water and air inserts. They also evaluated the reconstructed area of the metal inserts against the true values and defined an artifact metric (“fraction of affected pixel area”, FAPA) by thresholding water from non‐water pixels. They found FAPA to be the most consistent among all investigated methods and concluded that the CNR “was not the ideal approach”, in agreement with the findings in this study.</p><p>The ρ‐index has been shown in this work to be noise‐independent and relatively robust to minor variations in the selection of the ROIs. It performed effectively in both phantom images (with and without MAR) and clinical images, exhibiting a strong correlation with the artifact strength. As such, it is a suitable metric for clinical applications. The ρ‐index is straightforward to derive from rectangular ROIs and can be calculated within the image domain with just a few lines of code or even within a spreadsheet software, making it a more robust and practical metric for quantifying metal artifacts than several other quantitative metrics proposed in the literature. Code implementations for the Python programming language and MATLAB (The MathWorks Inc., Natick, Massachusetts) are provided in the <xref rid="acm214453-supitem-0001" ref-type="supplementary-material">Supplementary material</xref>.</p><p>The ρ‐index has several limitations. Like other common metrics, it assesses the strength of the artifact by the difference in pixel values in bright and dark streaks but does not consider other properties such as the number of streaks or the artifact shape. The CNR (as defined in this study), AI, and <italic toggle="yes">ρ</italic>‐index all make use of a background ROI for noise‐normalization. If the fluctuations of pixel values in ROI1 and ROI2 are similar, for example, after applying a MAR algorithm, then two relatively similar numbers are subtracted in the normalization process, potentially leading to instabilities in the results. Additionally, some MAR algorithms have been observed to produce overly smooth interpolations of areas originally affected by metal artifacts, resulting in unnaturally low noise magnitudes. If the noise in ROI1 is less than the noise in the background ROI2, then the ρ‐index is ill‐defined, as are CNR and AI. In this case one could fall back to using the GEM as a robust artifact metric, albeit sacrificing the noise independence.</p></sec><sec id="acm214453-sec-0260"><label>5</label><title>CONCLUSIONS</title><p>The ρ‐index has been proposed as a new metric for quantifying metal artifacts in CT images. It is independent of the underlying image noise and more robust under setup variations and the choice of the region‐of‐interest than several other metrics commonly found in the literature. The <italic toggle="yes">ρ</italic>‐index correlates strongly with the artifact strength and is easy to calculate without the need for complex image processing or mathematical transformations. This makes the ρ‐index well‐suited for repeated measurements, such as comparing artifact strength in periodic QA with phantoms, but also for assessing metal artifacts in clinical images.</p></sec><sec id="acm214453-sec-0270"><title>AUTHOR CONTRIBUTIONS</title><p>J. Cammin is the sole contributor to this manuscript and was responsible for the conception and study design, data collection, analysis, and interpretation, and for drafting and revising the manuscript.</p></sec><sec sec-type="COI-statement" id="acm214453-sec-0290"><title>CONFLICT OF INTEREST STATEMENT</title><p>The author declares no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="acm214453-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ACM2-25-e14453-s001.zip" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="acm214453-sec-0280"><title>ACKNOWLEDGMENTS</title><p>The authors have nothing to report.</p></ack><ref-list id="acm214453-bibl-0001"><title>REFERENCES</title><ref id="acm214453-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="acm214453-cit-0001">
+<string-name name-style="western">
+<surname>Barrett</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Keat</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Artifacts in CT: recognition and avoidance</article-title>. <source>Radiographics</source>. <year>2004</year>;<volume>24</volume>(<issue>6</issue>):<fpage>1679</fpage>‐<lpage>1691</lpage>. doi:<pub-id pub-id-type="doi">10.1148/rg.246045065</pub-id>
+<pub-id pub-id-type="pmid">15537976</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="acm214453-cit-0002">
+<string-name name-style="western">
+<surname>Boas</surname>
+<given-names>FE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fleischmann</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>CT artifacts: causes and reduction techniques</article-title>. <source>Imaging Med</source>. <year>2012</year>;<volume>4</volume>(<issue>2</issue>):<fpage>229</fpage>‐<lpage>240</lpage>.</mixed-citation></ref><ref id="acm214453-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="acm214453-cit-0003">
+<string-name name-style="western">
+<surname>Axente</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paidi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Eyben</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Clinical evaluation of the iterative metal artifact reduction algorithm for CT simulation in radiotherapy</article-title>. <source>Med Phys</source>. <year>2015</year>;<volume>42</volume>(<issue>3</issue>):<fpage>1170</fpage>‐<lpage>1183</lpage>. doi:<pub-id pub-id-type="doi">10.1118/1.4906245</pub-id>
+<pub-id pub-id-type="pmid">25735272</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="acm214453-cit-0004">
+<string-name name-style="western">
+<surname>Puvanasunthararajah</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fontanarosa</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wille</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camps</surname>
+<given-names>SM</given-names>
+</string-name>. <article-title>The application of metal artifact reduction methods on computed tomography scans for radiotherapy applications: a literature review</article-title>. <source>J Appl Clin Med Phys</source>. <year>2021</year>;<volume>22</volume>(<issue>6</issue>):<fpage>198</fpage>‐<lpage>223</lpage>. doi:<pub-id pub-id-type="doi">10.1002/acm2.13255</pub-id>
+<pub-id pub-id-type="pmcid">PMC8200502</pub-id><pub-id pub-id-type="pmid">33938608</pub-id></mixed-citation></ref><ref id="acm214453-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="acm214453-cit-0005">
+<string-name name-style="western">
+<surname>Gjesteby</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Man</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>Metal artifact reduction in CT: where are we after four decades?</article-title>
+<source>IEEE Access</source>. <year>2016</year>;<volume>4</volume>:<fpage>5826</fpage>‐<lpage>5849</lpage>. doi:<pub-id pub-id-type="doi">10.1109/ACCESS.2016.2608621</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="acm214453-cit-0006">
+<string-name name-style="western">
+<surname>Große Hokamp</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eck</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siedek</surname>
+<given-names>F</given-names>
+</string-name>, et al. <article-title>Quantification of metal artifacts in computed tomography: methodological considerations</article-title>. <source>Quant Imaging Med Surg</source>. <year>2020</year>;<volume>10</volume>(<issue>5</issue>):<fpage>1033</fpage>‐<lpage>1044</lpage>. doi:<pub-id pub-id-type="doi">10.21037/qims.2020.04.03</pub-id>
+<pub-id pub-id-type="pmid">32489927</pub-id>
+<pub-id pub-id-type="pmcid">PMC7242301</pub-id></mixed-citation></ref><ref id="acm214453-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="acm214453-cit-0007">
+<string-name name-style="western">
+<surname>Yoo</surname>
+<given-names>HJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hong</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>BM</given-names>
+</string-name>, et al. <article-title>Metal artifact reduction in virtual monoenergetic spectral dual‐energy CT of patients with metallic orthopedic implants in the distal radius</article-title>. <source>Am J Roentgenol</source>. <year>2018</year>;<volume>211</volume>(<issue>5</issue>):<fpage>1083</fpage>‐<lpage>1091</lpage>. doi:<pub-id pub-id-type="doi">10.2214/AJR.18.19514</pub-id>
+<pub-id pub-id-type="pmid">30240300</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="acm214453-cit-0008">
+<string-name name-style="western">
+<surname>Jabas</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abello Mercado</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Altmann</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Single‐energy metal artifact reduction (SEMAR) in ultra‐high‐resolution CT angiography of patients with intracranial implants</article-title>. <source>Diagnostics</source>. <year>2023</year>;<volume>13</volume>(<issue>4</issue>):<fpage>620</fpage>. doi:<pub-id pub-id-type="doi">10.3390/diagnostics13040620</pub-id>
+<pub-id pub-id-type="pmid">36832109</pub-id>
+<pub-id pub-id-type="pmcid">PMC9955916</pub-id></mixed-citation></ref><ref id="acm214453-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="acm214453-cit-0009">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>XZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miao</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dong</surname>
+<given-names>HP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shen</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>KM</given-names>
+</string-name>. <article-title>High‐definition CT Gemstone spectral imaging of the brain: initial results of selecting optimal monochromatic image for beam‐hardening artifacts and image noise reduction</article-title>. <source>J Comput Assist Tomogr</source>. <year>2011</year>;<volume>35</volume>(<issue>2</issue>):<fpage>294</fpage>‐<lpage>297</lpage>. doi:<pub-id pub-id-type="doi">10.1097/RCT.0b013e3182058d5c</pub-id>
+<pub-id pub-id-type="pmid">21412106</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="acm214453-cit-0010">
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Metal artifact reduction using mono‐energy images combined with metal artifact reduction software in spectral computed tomography: a study on phantoms</article-title>. <source>Quant Imaging Med Surg</source>. <year>2020</year>;<volume>10</volume>(<issue>7</issue>):<fpage>1515</fpage>‐<lpage>1525</lpage>. doi:<pub-id pub-id-type="doi">10.21037/qims-19-936</pub-id>
+<pub-id pub-id-type="pmid">32676369</pub-id>
+<pub-id pub-id-type="pmcid">PMC7358423</pub-id></mixed-citation></ref><ref id="acm214453-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="acm214453-cit-0011">
+<string-name name-style="western">
+<surname>Wei</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jia</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hou</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zha</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gao</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Clinical application of multi‐material artifact reduction (MMAR) technique in revolution CT to reduce metallic dental artifacts</article-title>. <source>Insights Imaging</source>. <year>2020</year>;<volume>11</volume>(<issue>1</issue>):<fpage>32</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s13244-020-0836-1</pub-id>
+<pub-id pub-id-type="pmid">32140871</pub-id>
+<pub-id pub-id-type="pmcid">PMC7058730</pub-id></mixed-citation></ref><ref id="acm214453-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="acm214453-cit-0012">
+<string-name name-style="western">
+<surname>Boomsma</surname>
+<given-names>MF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warringa</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edens</surname>
+<given-names>MA</given-names>
+</string-name>, et al. <article-title>Quantitative analysis of orthopedic metal artefact reduction in 64‐slice computed tomography scans in large head metal‐on‐metal total hip replacement, a phantom study</article-title>. <source>Springerplus</source>. <year>2016</year>;<volume>5</volume>:<fpage>405</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s40064-016-2006-y</pub-id>
+<pub-id pub-id-type="pmid">27047731</pub-id>
+<pub-id pub-id-type="pmcid">PMC4818838</pub-id></mixed-citation></ref><ref id="acm214453-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="acm214453-cit-0013">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xing</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Metal artifact reduction in x‐ray computed tomography (CT) by constrained optimization</article-title>. <source>Med Phys</source>. <year>2011</year>;<volume>38</volume>(<issue>2</issue>):<fpage>701</fpage>‐<lpage>711</lpage>. doi:<pub-id pub-id-type="doi">10.1118/1.3533711</pub-id>
+<pub-id pub-id-type="pmid">21452707</pub-id>
+<pub-id pub-id-type="pmcid">PMC3033877</pub-id></mixed-citation></ref><ref id="acm214453-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="acm214453-cit-0014">
+<string-name name-style="western">
+<surname>Chou</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ying</surname>
+<given-names>LK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leung</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Quantitative assessment of three vendor's metal artifact reduction techniques for CT imaging using a customized phantom</article-title>. <source>Comput Assist Surg (Abingdon)</source>. <year>2019</year>;<volume>24</volume>(<issue>2</issue>):<fpage>34</fpage>‐<lpage>42</lpage>. doi:<pub-id pub-id-type="doi">10.1080/24699322.2019.1649075</pub-id>
+<pub-id pub-id-type="pmid">31502481</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="acm214453-cit-0015">
+<string-name name-style="western">
+<surname>Feldhaus</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Böning</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jonczyk</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Metallic dental artifact reduction in computed tomography (Smart MAR): improvement of image quality and diagnostic confidence in patients with suspected head and neck pathology and oral implants</article-title>. <source>Eur J Radiol</source>. <year>2019</year>;<volume>118</volume>:<fpage>153</fpage>‐<lpage>160</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ejrad.2019.07.015</pub-id>
+<pub-id pub-id-type="pmid">31439235</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="acm214453-cit-0016">
+<string-name name-style="western">
+<surname>Imai</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikeda</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wada</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Enchi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niimi</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>Analysis of streak artefacts on CT images using statistics of extremes</article-title>. <source>BJR</source>. <year>2007</year>;<volume>80</volume>(<issue>959</issue>):<fpage>911</fpage>‐<lpage>918</lpage>. doi:<pub-id pub-id-type="doi">10.1259/bjr/93741044</pub-id>
+<pub-id pub-id-type="pmid">17989333</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="acm214453-cit-0017">
+<string-name name-style="western">
+<surname>Imai</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikeda</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Enchi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Niimi</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>A detection method for streak artifacts and radiological noise in a non‐uniform region in a CT image</article-title>. <source>Phys Med: Eur J Med Phys</source>. <year>2010</year>;<volume>26</volume>(<issue>3</issue>):<fpage>157</fpage>‐<lpage>165</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.ejmp.2009.11.003</pub-id>
+<pub-id pub-id-type="pmid">20036595</pub-id></mixed-citation></ref><ref id="acm214453-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="acm214453-cit-0018">
+<string-name name-style="western">
+<surname>Kitaguchi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Imai</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Quantitative evaluation of metal artifacts on CT images on the basis of statistics of extremes</article-title>. <source>Nihon Hoshasen Gijutsu Gakkai Zasshi</source>. <year>2016</year>;<volume>72</volume>(<issue>5</issue>):<fpage>402</fpage>‐<lpage>409</lpage>. doi:<pub-id pub-id-type="doi">10.6009/jjrt.2016_JSRT_72.5.402</pub-id>
+<pub-id pub-id-type="pmid">27211085</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="acm214453-cit-0019">
+<string-name name-style="western">
+<surname>Ishikawa</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harashima</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fukui</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaiume</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katada</surname>
+<given-names>Y</given-names>
+</string-name>. <article-title>Metal artifacts reduction in computed tomography: a phantom study to compare the effectiveness of metal artifact reduction algorithm, model‐based iterative reconstruction, and virtual monochromatic imaging</article-title>. <source>Medicine</source>. <year>2020</year>;<volume>99</volume>(<issue>50</issue>):<elocation-id>e23692</elocation-id>. doi:<pub-id pub-id-type="doi">10.1097/MD.0000000000023692</pub-id>
+<pub-id pub-id-type="pmid">33327359</pub-id>
+<pub-id pub-id-type="pmcid">PMC7738054</pub-id></mixed-citation></ref><ref id="acm214453-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="acm214453-cit-0020">
+<string-name name-style="western">
+<surname>Nomura</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watanabe</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomisato</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawashima</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miura</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Gumbel distribution‐based technique enables quantitative comparison between streak metal artifacts of multidetector row CT and cone‐beam CT: a phantom study</article-title>. <source>Phys Eng Sci Med</source>. <year>2023</year>;<volume>46</volume>(<issue>2</issue>):<fpage>801</fpage>‐<lpage>812</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s13246-023-01252-5</pub-id>
+<pub-id pub-id-type="pmid">37052806</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="acm214453-cit-0021">
+<string-name name-style="western">
+<surname>Clark</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vendt</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>The cancer imaging archive (TCIA): maintaining and operating a public information repository</article-title>. <source>J Digit Imaging</source>. <year>2013</year>;<volume>26</volume>(<issue>6</issue>):<fpage>1045</fpage>‐<lpage>1057</lpage>. doi:<pub-id pub-id-type="doi">10.1007/s10278-013-9622-7</pub-id>
+<pub-id pub-id-type="pmid">23884657</pub-id>
+<pub-id pub-id-type="pmcid">PMC3824915</pub-id></mixed-citation></ref><ref id="acm214453-bib-0022"><label>22</label><mixed-citation publication-type="miscellaneous" id="acm214453-cit-0022">
+<string-name name-style="western">
+<surname>Kurdziel</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Apolo</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lindenberg</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Data from NaF PROSTATE . The cancer imaging archive</article-title>. Published online 2015. doi:<pub-id pub-id-type="doi">10.7937/K9/TCIA.2015.ISOQTHKO</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0023"><label>23</label><mixed-citation publication-type="miscellaneous" id="acm214453-cit-0023">
+<string-name name-style="western">
+<surname>Desai</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baghal</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wongsurawat</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Data from chest imaging with clinical and genomic correlates representing a rural COVID‐19 positive population</article-title>. Published online 2020. doi:<pub-id pub-id-type="doi">10.7937/tcia.2020.py71-5978</pub-id>
+<pub-id pub-id-type="pmcid">PMC7686304</pub-id><pub-id pub-id-type="pmid">33235265</pub-id></mixed-citation></ref><ref id="acm214453-bib-0024"><label>24</label><mixed-citation publication-type="miscellaneous" id="acm214453-cit-0024">
+<string-name name-style="western">
+<surname>Zuley</surname>
+<given-names>ML</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jarosz</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drake</surname>
+<given-names>BF</given-names>
+</string-name>, et al. <article-title>The cancer genome atlas prostate adenocarcinoma collection (TCGA‐PRAD) (Version 4) [Data set]. The cancer imaging archive</article-title>. Published online 2016. doi:<pub-id pub-id-type="doi">10.7937/K9/TCIA.2016.YXOGLM4Y</pub-id>
+</mixed-citation></ref><ref id="acm214453-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="acm214453-cit-0025">
+<string-name name-style="western">
+<surname>Selles</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stuivenberg</surname>
+<given-names>VH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wellenberg</surname>
+<given-names>RHH</given-names>
+</string-name>, et al. <article-title>Quantitative analysis of metal artifact reduction in total hip arthroplasty using virtual monochromatic imaging and orthopedic metal artifact reduction, a phantom study</article-title>. <source>Insights Imaging</source>. <year>2021</year>;<volume>12</volume>(<issue>1</issue>):<fpage>171</fpage>. doi:<pub-id pub-id-type="doi">10.1186/s13244-021-01111-5</pub-id>
+<pub-id pub-id-type="pmid">34817722</pub-id>
+<pub-id pub-id-type="pmcid">PMC8613319</pub-id></mixed-citation></ref><ref id="acm214453-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="acm214453-cit-0026">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>YH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeon</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>YJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Quantitative analysis of metal artifact reduction using the auto‐edge counting method in cone‐beam computed tomography</article-title>. <source>Sci Rep</source>. <year>2020</year>;<volume>10</volume>(<issue>1</issue>):<fpage>8872</fpage>. doi:<pub-id pub-id-type="doi">10.1038/s41598-020-65644-3</pub-id>
+<pub-id pub-id-type="pmid">32483222</pub-id>
+<pub-id pub-id-type="pmcid">PMC7264136</pub-id></mixed-citation></ref></ref-list></back></article>

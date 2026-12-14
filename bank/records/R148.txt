@@ -1,0 +1,46 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R148  |  Image annotation and curation in radiology: an overview for machine learning practitioners
+2024  European radiology experimental
+Galbusera, Fabio / Cina, Andrea
+10.1186/s41747-023-00408-y
+https://pubmed.ncbi.nlm.nih.gov/38316659/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  预先定义读者培训、冲突裁决和独立验证。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X148A · PubMed 摘要 · Abstract · 第 1 段，字符 128–262；另见 XML 前言区
+All data used to train and validate models should indeed be consistent, standardised, traceable, correctly annotated, and de-identified
+https://pubmed.ncbi.nlm.nih.gov/38316659/
+项目解读  预先定义读者培训、冲突裁决和独立验证。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d2c8baf4dc938197e07e716563f6f6f7014cc938efbd03949cc72c2845a9d4fc
+
+papers/R148.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.pdf
+文件 SHA-256  c443a30edeac0239f089e74adfc8e52a4fd47f472e8531187a0d31916bcfe30c
+
+papers/R148.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC10844188.1/PMC10844188.1.xml
+文件 SHA-256  faf14b66795ea622ced8f48cfe6eb2df3584768dee105ea5dc85641d0fb01e74
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R148
+
+R148-F01   Fig. 1   混合图与标注   figures/R148-F01.jpg
+PDF 第 5 页 · Fig. 1 / R148.xml #Fig1    
+
+R148-F02   Fig. 2   混合图与标注   figures/R148-F02.jpg
+PDF 第 5 页 · Fig. 2 / R148.xml #Fig2    
+
+R148-F03   Fig. 3   混合图与标注   figures/R148-F03.jpg
+PDF 第 6 页 · Fig. 3 / R148.xml #Fig3    
+
+R148-F04   Fig. 4   混合图与标注   figures/R148-F04.jpg
+PDF 第 8 页 · Fig. 4 / R148.xml #Fig4    
+
+R148-F05   Fig. 5   混合图与标注   figures/R148-F05.jpg
+PDF 第 9 页 · Fig. 5 / R148.xml #Fig5    
+
+R148-F06   Fig. 6   混合图与标注   figures/R148-F06.jpg
+PDF 第 10 页 · Fig. 6 / R148.xml #Fig6    

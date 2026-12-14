@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R139  |  Automated image label extraction from radiology reports - A review
+2024  Artificial intelligence in medicine
+C Pereira, Sofia / Mendonça, Ana Maria / Campilho, Aurélio / Sousa, Pedro / Teixeira Lopes, Carla
+10.1016/j.artmed.2024.102814
+https://pubmed.ncbi.nlm.nih.gov/38462277/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  先区分明确否定、未提及和无法判断，再做弱标注。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X139A · PubMed 摘要 · Abstract · 第 1 段，字符 226–352
+Natural Language Processing (NLP) tools can be applied to radiology reports to extract labels for medical images automatically.
+https://pubmed.ncbi.nlm.nih.gov/38462277/
+项目解读  先区分明确否定、未提及和无法判断，再做弱标注。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  859b8a2cc2abd51026857bd3ad3854fa7f7469e0d4c2bb8602a0b59ca74f0784

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R150  |  Checklist for Artificial Intelligence in Medical Imaging (CLAIM): Explanation, Elaboration, and Examples
+2026  Radiology. Artificial intelligence
+Akinci D'Antonoli, Tugba / Adams, Lisa C / Amyar, Amine / Chang, Ken / Chaudhari, Gunvant / Fanni, Salvatore Claudio / Gatti, Anthony A / Gonzales, Ricardo A / Huisman, Merel / Klontzas, Michail E / Mayeli, Mahsa / Moassefi, Mana / Polat, Dogan S / Tejani, Ali / Kahn, Charles E / Mongan, John
+10.1148/ryai.260835
+https://pubmed.ncbi.nlm.nih.gov/42813998/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  记录数据来源、排除、标注者、数据划分和评价范围。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X150A · PubMed 摘要 · Abstract · 第 1 段，字符 1432–1497
+Supplemental material is available for this article. © RSNA, 2026.
+https://pubmed.ncbi.nlm.nih.gov/42813998/
+项目解读  记录数据来源、排除、标注者、数据划分和评价范围。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  9eecf37ca6c9caa0aa1dd64aa296f2bce03370b3d1b92e0763910b3173f75b69

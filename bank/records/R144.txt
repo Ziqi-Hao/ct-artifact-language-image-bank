@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R144  |  A simple algorithm for identifying negated findings and diseases in discharge summaries
+2001  Journal of biomedical informatics
+Chapman, W W / Bridewell, W / Hanbury, P / Cooper, G F / Buchanan, B G
+10.1006/jbin.2001.1029
+https://pubmed.ncbi.nlm.nih.gov/12123149/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  区分否定目标词和整句，注意原场景为出院摘要。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X144A · PubMed 摘要 · Abstract · 第 1 段，字符 694–813
+We compared NegEx against a baseline algorithm that has a limited set of negation phrases and a simpler notion of scope.
+https://pubmed.ncbi.nlm.nih.gov/12123149/
+项目解读  区分否定目标词和整句，注意原场景为出院摘要。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  7c041acc5fb16ceaeb6acb4c61829d32bcdc24dd101795adc6388aeabeb0804a

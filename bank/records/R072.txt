@@ -1,0 +1,40 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R072  |  Auto-Detection of Motion Artifacts on CT Pulmonary Angiograms with a Physician-Trained AI Algorithm
+2023  Diagnostics (Basel, Switzerland)
+Dasegowda, Giridhar / Bizzo, Bernardo C / Kaviani, Parisa / Karout, Lina / Ebrahimian, Shadi / Digumarthy, Subba R / Neumark, Nir / Hillis, James M / Kalra, Mannudeep K / Dreyer, Keith J
+10.3390/diagnostics13040778
+https://pubmed.ncbi.nlm.nih.gov/36832266/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  把任何可见的重影与足以限制目标判读的运动区分开。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X072A · PubMed 摘要 · Abstract · 第 1 段，字符 10–151；另见 XML 前言区
+Motion-impaired CT images can result in limited or suboptimal diagnostic interpretation (with missed or miscalled lesions) and patient recall.
+https://pubmed.ncbi.nlm.nih.gov/36832266/
+项目解读  把任何可见的重影与足以限制目标判读的运动区分开。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  b20881e4e41c745bb6e4149aac04862590665cfde52a8f5ff7c3fc89f3e82e67
+
+papers/R072.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.pdf
+文件 SHA-256  60fc54af8c721d8a1b183666e4cd38980d2d2f98889d50d0d8ffb24743c3c951
+
+papers/R072.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC9955317.1/PMC9955317.1.xml
+文件 SHA-256  702e23124a0f9634fb327b203fad3b1e1e00baaa7a08ef7efe4df38df8ff2780
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R072
+
+R072-F01   Figure 1   方法与示意   figures/R072-F01.jpg
+PDF 第 4 页 · Figure 1 / R072.xml #diagnostics-13-00778-f001    
+
+R072-F02   Figure 2   CT 影像示例   figures/R072-F02.jpg
+PDF 第 5 页 · Figure 2 / R072.xml #diagnostics-13-00778-f002    V036,V037
+
+R072-F03   Figure 3   图表与统计   figures/R072-F03.jpg
+PDF 第 6 页 · Figure 3 / R072.xml #diagnostics-13-00778-f003    
+
+R072-F04   Figure 4   图表与统计   figures/R072-F04.jpg
+PDF 第 6 页 · Figure 4 / R072.xml #diagnostics-13-00778-f004    

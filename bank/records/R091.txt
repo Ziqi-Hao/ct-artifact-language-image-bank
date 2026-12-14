@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R091  |  Techniques to alleviate the effects of view aliasing artifacts in computed tomography
+1999  Medical physics
+Galigekere, R R / Wiesent, K / Holdsworth, D W
+10.1118/1.598606
+https://pubmed.ncbi.nlm.nih.gov/10436890/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  建立视角采样与纵向采样两个候选，不从放射线直接判定机制。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 105 条。均未确认为逐句引文。
+
+X091A · PubMed 摘要 · Abstract · 第 1 段，字符 183–328
+The use of convolution backprojection (CBP) for image reconstruction from an inadequate number of projections, results in view aliasing artifacts.
+https://pubmed.ncbi.nlm.nih.gov/10436890/
+项目解读  建立视角采样与纵向采样两个候选，不从放射线直接判定机制。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  811b785a34275c0390022a1fd0e0679162f483820b2294eac684aab81b305448

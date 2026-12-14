@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R060  |  Metal Artifact Reduction in Photon-Counting Detector CT: Quantitative Evaluation of Artifact Reduction Techniques
+2024  Investigative radiology
+Skornitzke, Stephan / Mergen, Victor / Biederer, Jürgen / Alkadhi, Hatem / Do, Thuy D / Stiller, Wolfram / Frauenfelder, Thomas / Kauczor, Hans-Ulrich / Euler, André
+10.1097/RLI.0000000000001036
+https://pubmed.ncbi.nlm.nih.gov/37812482/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  拆开设备类型、能量和校正方式，保存可比的重建条件。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X060A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 528–612
+Metal artifacts were quantified, calculating relative percentages of metal artifacts.
+https://pubmed.ncbi.nlm.nih.gov/37812482/
+项目解读  拆开设备类型、能量和校正方式，保存可比的重建条件。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  772784a33e846c21f926c5257ba2d23a0889cd003cb101a9d0d76dc88148f5fd

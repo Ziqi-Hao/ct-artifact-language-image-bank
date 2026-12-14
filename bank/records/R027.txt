@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R027  |  Automated Technique to Measure Noise in Clinical CT Examinations
+2015  American Journal of Roentgenology
+Christianson, Olav / Winslow, James / Frush, Donald P. / Samei, Ehsan
+10.2214/ajr.14.13613
+https://pubmed.ncbi.nlm.nih.gov/26102424/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  在合适的文字中标注参考组织和比较条件。自动测量需要像素与区域信息，主观颗粒描述不能替代。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 125 条。均未确认为逐句引文。
+
+X027A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 223–352
+The global noise level was further compared with image noise values from clinical patient CT images obtained by an observer study.
+https://pubmed.ncbi.nlm.nih.gov/26102424/
+项目解读  在合适的文字中标注参考组织和比较条件。自动测量需要像素与区域信息，主观颗粒描述不能替代。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  2f0b155c1aaaac1eb687176644f88978efad310584a7675814eac35d9dd54c56

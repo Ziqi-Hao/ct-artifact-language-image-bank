@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R052  |  Pitfalls, artifacts, and remedies in multi- detector row CT coronary angiography
+2004  Radiographics : a review publication of the Radiological Society of North America, Inc
+Choi, Hyun Seok / Choi, Byoung Wook / Choe, Kyu Ok / Choi, Donghoon / Yoo, Kyung-Jong / Kim, Myoung-In / Kim, Jinna
+10.1148/rg.243035502
+https://pubmed.ncbi.nlm.nih.gov/15143228/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  记录运动、钙化与管腔受限时，分别注明血管段和可能成因。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 105 条。均未确认为逐句引文。
+
+X052A · PubMed 摘要 · Abstract · 第 1 段，字符 1055–1130
+The most frequently observed artifacts were those related to cardiac motion.
+https://pubmed.ncbi.nlm.nih.gov/15143228/
+项目解读  记录运动、钙化与管腔受限时，分别注明血管段和可能成因。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  d0c0e4586c398c5291f9b6e0a427161967ace8341f3ae7db9038cea9ff06e718

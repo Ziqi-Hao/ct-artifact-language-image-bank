@@ -1,0 +1,22 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R046  |  医学CT成像技术学
+2024  科学出版社
+雷子乔 / 郑君惠 / 吕发金
+9787030775931
+https://www.ecsponline.com/goods.php?id=225009
+获取状态  试读本  仅用于核对可见页。
+记录批次  2026-12-13
+项目用途  先读噪声和伪影，再对照分部位的质量要求，补齐目标、协议和质量限制的中文说法。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X046A · 试读目录 · PDF 第 6 页，目录第一节
+CT 图像质量的评价方法
+https://www.ecsponline.com/book_2019/2024/yz/9787030775931-001001-curved-sam.pdf
+项目解读  先读噪声和伪影，再对照分部位的质量要求，补齐目标、协议和质量限制的中文说法。
+限制  仅用于找章节或核对术语，不能引用未取得的正文。
+短摘 SHA-256  b879e4bfad12a9177013bf39dbd676082a4a1d131f1302cb642aa11863348f5e
+
+books/46_CT_preview.pdf
+https://www.ecsponline.com/book_2019/2024/yz/9787030775931-001001-curved-sam.pdf
+文件 SHA-256  998db9cd44f4e862eb3583d5deec962fa3638b63fda7bea73a20c2ae1869042a

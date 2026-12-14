@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R006  |  Artifacts at Cardiac CT: Physics and Solutions
+2016  RadioGraphics
+Kalisz, Kevin / Buethe, Ji / Saboo, Sachin S. / Abbara, Suhny / Halliburton, Sandra / Rajiah, Prabhakar
+10.1148/rg.2016160079
+https://pubmed.ncbi.nlm.nih.gov/27768543/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  用胸壁是否稳定、心缘是否局部重复、膈面是否跳变构造对照。单层双线不足以判定心搏成因。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 330 条。均未确认为逐句引文。
+
+X006A · PubMed 摘要 · Abstract · 第 1 段，字符 170–276
+Motion is the most common source of artifacts and can be caused by patient, cardiac, or respiratory motion.
+https://pubmed.ncbi.nlm.nih.gov/27768543/
+项目解读  用胸壁是否稳定、心缘是否局部重复、膈面是否跳变构造对照。单层双线不足以判定心搏成因。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  25ade84905a49e447dff8dcb1af761a16d820aeabcc8c53c6d88a65acbc27261

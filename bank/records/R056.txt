@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R056  |  CT artifacts from port systems: Virtual monoenergetic reconstructions from spectral-detector CT reduce artifacts and improve depiction of surrounding tissue
+2019  European journal of radiology
+Laukamp, Kai Roman / Zopfs, David / Wagner, Anton / Lennartz, Simon / Pennig, Lenhard / Borggrefe, Jan / Ramaiya, Nikhil / Große Hokamp, Nils
+10.1016/j.ejrad.2019.108733
+https://pubmed.ncbi.nlm.nih.gov/31739270/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  用同一植入物的不同能量重建作对照，分别描述条纹与周围可见性。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 65 条。均未确认为逐句引文。
+
+X056A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–142
+CT artifacts from port-systems are a common problem in staging- and restaging-examinations and reduce image quality and diagnostic assessment.
+https://pubmed.ncbi.nlm.nih.gov/31739270/
+项目解读  用同一植入物的不同能量重建作对照，分别描述条纹与周围可见性。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  3a3d40d13eb1311238653615170c5b9c519bc32e51b73073ac82fa465778011e

@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R018  |  Fast scanning in chest CT: Investigating clinical and technical image quality features
+2026  Physica Medica
+Tormodsrud, Vera / Glittum, Jan / Goodenough, David J. / Levy, Joshua / Jensen, Kristin
+10.1016/j.ejmp.2026.105829
+https://pubmed.ncbi.nlm.nih.gov/42235416/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  作者按升主动脉等多个区域进行四档评分。可补充同一检查中心缘受限而肺组织仍清晰的实例。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 130 条。均未确认为逐句引文。
+
+X018A · PubMed 摘要 · METHODS · 第 2 段，字符 132–300
+Three radiologists scored general image quality and motion artefacts (ascending aorta, superior aortic recess, left ventricle, lung tissue) using a 4-point Likert scale.
+https://pubmed.ncbi.nlm.nih.gov/42235416/
+项目解读  作者按升主动脉等多个区域进行四档评分。可补充同一检查中心缘受限而肺组织仍清晰的实例。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  5001bc17a3fc09cdd951d4fbeb922a99156cc1997b5351f946989455d425ac71

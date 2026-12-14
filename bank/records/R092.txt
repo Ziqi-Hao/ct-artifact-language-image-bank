@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R092  |  Motion artifacts of the aorta simulating aortic dissection on spiral CT
+1999  Journal of computer assisted tomography
+Qanadli, S D / El Hajjam, M / Mesurolle, B / Lavisse, L / Jourdan, O / Randoux, B / Chagnon, S / Lacombe, P
+10.1097/00004728-199901000-00001
+https://pubmed.ncbi.nlm.nih.gov/10050797/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  构造双边可疑且无法确认原因的例子，避免把真实异常写成已排除。
+实际关联  后补复核候选
+原型主题关联 0 条，候选复核 60 条。均未确认为逐句引文。
+
+X092A · PubMed 摘要 · PURPOSE · 第 1 段，字符 1–113
+Motion artifacts of the ascending aorta may impair image quality and simulate an intimal flap or a false channel.
+https://pubmed.ncbi.nlm.nih.gov/10050797/
+项目解读  构造双边可疑且无法确认原因的例子，避免把真实异常写成已排除。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  50d68388543c985b517e2b89b6472a57ef96792dc0ce5ca4c5ebac7ce2d97ac8

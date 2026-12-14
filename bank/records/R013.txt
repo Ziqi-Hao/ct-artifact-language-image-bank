@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R013  |  Truncated-view artifacts: clinical importance on CT
+1983  American Journal of Roentgenology
+Lehr, JL
+10.2214/ajr.141.1.183
+https://pubmed.ncbi.nlm.nih.gov/6602518/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  区分投影覆盖不全与截图裁剪。只有截图时，保留采集视野未知，不能凭缺边确诊截断。
+实际关联  原型主题
+原型主题关联 65 条，候选复核 0 条。均未确认为逐句引文。
+
+X013A · PubMed 摘要 · Abstract · 第 1 段，字符 556–701
+This report describes the nature of the truncated-view artifact and presents simulated examples for both mathematical phantoms and clinical scans.
+https://pubmed.ncbi.nlm.nih.gov/6602518/
+项目解读  区分投影覆盖不全与截图裁剪。只有截图时，保留采集视野未知，不能凭缺边确诊截断。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  61fe8baf4109da67fd0329a5523889d45e20cf85dd8596eb939e7668f83ffeff

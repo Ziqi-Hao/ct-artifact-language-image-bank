@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R129  |  Fuzzy-Label Weighted Deep Learning Classification for CT Image Quality Evaluation
+2024  Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference
+Ong, Ee Ping / Srivastava, Ruchir / Chen, Wenbo
+10.1109/EMBC53108.2024.10782438
+https://pubmed.ncbi.nlm.nih.gov/40039488/
+获取状态  缺全文  返回题录、网页等，未确认有全文
+记录批次  2026-12-13
+项目用途  保存读者原始意见和分歧，避免强制把不确定并入阴性。
+实际关联  储备参考
+原型主题关联 0 条，候选复核 0 条。均未确认为逐句引文。
+
+X129A · PubMed 摘要 · Abstract · 第 1 段，字符 1–146
+This paper proposes a fuzzy-label weighted deep learning-based image classification approach for assessing computed tomography (CT) image quality.
+https://pubmed.ncbi.nlm.nih.gov/40039488/
+项目解读  保存读者原始意见和分歧，避免强制把不确定并入阴性。
+限制  短摘供定位。拟用法需回看研究对象、条件和全文。
+短摘 SHA-256  baa6e79de72b65b8af0377d453e9bc4a68ad352bf8e09ad1e6a1cc51cd24f491

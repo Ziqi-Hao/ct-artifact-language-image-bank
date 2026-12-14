@@ -1,0 +1,43 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R037  |  A Clinical Study Investigating Whether the Tongue-Out Position Improves the Quality of the Anatomical Appearance of the Pharynx on CT Imaging
+2021  Frontiers in Surgery
+Wu, Jin-Long / Ge, Rui-Gang / Tang, Guang-Jian
+10.3389/fsurg.2021.732607
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8511518/
+获取状态  PDF 正文  文件核对通过，具体引文需复核。
+记录批次  2026-12-13
+项目用途  构造咽壁局部重影且脊柱清楚、两者共同移位、缺少同层参照三种样本。该判据来自特定研究，不能单独确诊吞咽。
+实际关联  试点 E04
+原型主题关联 0 条，候选复核 55 条。均未确认为逐句引文。
+
+X037A · XML 正文 · 方法，吞咽判据，图 4、5 前
+motion artifacts in the pharynx together with clear, artifact-free images of the spine at the same level
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8511518/
+项目解读  研究使用同层咽部与脊柱的相对运动作为线索。
+限制  仅判读局部模式，不确认发生过吞咽。
+短摘 SHA-256  8703f1c1ca429cc56901f1530fdf80c42a7f46c91a7b4f6b38436895bc7faab3
+
+papers/R037.pdf
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.pdf
+文件 SHA-256  51507bd62c9a1086d93988a038189e4041274c62a3405af10687bfb9e6fc3a15
+
+papers/R037.xml
+https://pmc-oa-opendata.s3.amazonaws.com/PMC8511518.1/PMC8511518.1.xml
+文件 SHA-256  c9fdd1a349667c1881eb6c6043655d7671ca66d7ff8f4150e46e83ec2b9312c2
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R037
+
+R037-F01   Figure 1   CT 影像示例   figures/R037-F01.jpg
+PDF 第 2 页 · Figure 1 / R037.xml #F1    
+
+R037-F02   Figure 2   CT 影像示例   figures/R037-F02.jpg
+R037.xml #F2    
+
+R037-F03   Figure 3   CT 影像示例   figures/R037-F03.jpg
+PDF 第 3 页 · Figure 3 / R037.xml #F3    
+
+R037-F04   Figure 4   CT 影像示例   figures/R037-F04.jpg
+PDF 第 3 页 · Figure 4 / R037.xml #F4    V024
+
+R037-F05   Figure 5   CT 影像示例   figures/R037-F05.jpg
+PDF 第 4 页 · Figure 5 / R037.xml #F5    V025

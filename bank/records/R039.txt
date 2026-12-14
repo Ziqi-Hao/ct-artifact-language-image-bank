@@ -1,0 +1,18 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R039  |  Multiplatform, Non-Breath-Hold Fast Scanning Protocols: Should We Stop Giving Breath-Hold Instructions for Routine Chest CT?
+2021  Canadian Association of Radiologists Journal
+Doda Khera, Ruhani / Nitiwarangkul, Chayanin / Singh, Ramandeep / Homayounieh, Fatemeh / Digumarthy, Subba R. / Kalra, Mannudeep K.
+10.1177/0846537120920530
+https://pubmed.ncbi.nlm.nih.gov/32364406/
+获取状态  缺全文  有入口返回 401/403，未取到全文
+记录批次  2026-12-13
+项目用途  量表的第 5 项表示其他质量问题，不能排序为比严重运动更严重。保留受累肺叶范围与其他原因两个字段。
+实际关联  试点 E08
+原型主题关联 0 条，候选复核 70 条。均未确认为逐句引文。
+
+X039A · PubMed 摘要 · MATERIALS AND METHODS · 第 2 段，字符 936–1025
+limited quality due to other causes like high noise, beam hardening, or metallic artifacts
+https://pubmed.ncbi.nlm.nih.gov/32364406/
+项目解读  研究单列非呼吸运动所致的质量受限。
+限制  不把质量差自动记为严重呼吸运动。
+短摘 SHA-256  12b186b96f7f868257cdc209f6c2f15e85a6788d5ad0b0fabeeb76c7d85d8fe3

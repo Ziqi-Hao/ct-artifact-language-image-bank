@@ -1,0 +1,30 @@
+采集快照，文件路径指向原资料包。仓库内可用文件见 audit/documents.jsonl 和 audit/figures.jsonl。
+R050  |  Quality Assurance Programme for Computed Tomography: Diagnostic and Therapy Applications
+2012  IAEA Human Health Series No. 19
+International Atomic Energy Agency
+
+https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf
+获取状态  全本 PDF  机构发布版。
+记录批次  2026-12-13
+项目用途  给均匀体模、设备漂移与患者运动分别加来源标签。设备测试结果与临床可用性分开存储。
+实际关联  试点 E05
+原型主题关联 0 条，候选复核 35 条。均未确认为逐句引文。
+
+X050A · 报告正文 · PDF 第 34 页，印刷页 18，图 11
+Example of ring artefacts in a water filled phantom.
+https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf
+项目解读  水模体可用于观察环纹，保持体模与患者语料分离。
+限制  单环数量和反例是本项目构造的变化条件。
+短摘 SHA-256  11d59b403793061874816cacc7b3774dc749deebc69122712fb9259b4e3b1df6
+
+books/50_IAEA_QA.pdf
+https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1557_web.pdf
+文件 SHA-256  53cbb19ccf4e11125fc4d3a9e13d0bf49b2d1f6fcd86076e9258bd1eff0a1f95
+
+图件索引   档案目录下打开 gallery.html，检索来源号 R050
+
+R050-F01   Fig. 11   体模与模拟   figures/R050-F01.png
+PDF 第 34 页 · Fig. 11    V028
+
+R050-F02   Fig. 12   体模与模拟   figures/R050-F02.png
+PDF 第 34 页 · Fig. 12    V029
