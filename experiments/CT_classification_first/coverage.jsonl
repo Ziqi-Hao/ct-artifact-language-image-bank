@@ -1,0 +1,8 @@
+{"group": "metal", "name_zh": "金属相关", "axial_ids": ["metal_star", "metal_bridge", "metal_dental"], "other_evidence": {"mar_lucency": "paired"}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "motion", "name_zh": "运动相关", "axial_ids": ["motion_double"], "other_evidence": {"motion_breath": "stack", "motion_cardiac": "stack", "motion_swallow": "stack"}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "beam_hardening", "name_zh": "束硬化样阴影", "axial_ids": ["bone_band"], "other_evidence": {"cupping": "phantom", "contrast_streak": "stack"}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "ring", "name_zh": "环状纹理", "axial_ids": [], "other_evidence": {"ring_single": "stack", "ring_multiple": "stack"}, "status": "no_axial_prototype", "reviewed_image_count": null}
+{"group": "noise", "name_zh": "噪声与光子不足样条纹", "axial_ids": ["quantum_mottle", "photon_starvation"], "other_evidence": {}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "boundary", "name_zh": "边缘与分辨率效应", "axial_ids": ["edge_blur"], "other_evidence": {"partial_volume": "paired", "blooming": "paired"}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "sampling", "name_zh": "采样与视野异常", "axial_ids": ["aliasing"], "other_evidence": {"truncation": "protocol", "windmill": "stack"}, "status": "partial_or_full_text_coverage", "reviewed_image_count": null}
+{"group": "reformat", "name_zh": "重建平面异常", "axial_ids": [], "other_evidence": {"stair_step": "mpr", "zebra": "mpr"}, "status": "no_axial_prototype", "reviewed_image_count": null}

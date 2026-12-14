@@ -8,6 +8,24 @@
 
 下载整包并解压，双击 `bank/gallery.html` 即可在本地搜索图片。网页支持来源号、图号、样本号和中英文关键词。单独下载 Excel 也能看内嵌缩略图，查看 PDF 和原图需要保留相对路径。
 
+## 第一项任务 · CT 伪影分类
+
+在相同视觉编码器和标注预算下，加入条纹走向、形态和纹理描述，能否比只用类别名更准确地识别伪影？[分类实验方案](experiments/CT_classification_first/README.md) 给出了训练目标、消融实验和评测方法。优先比较纯视觉分类头、仅类别名、类别名加形态描述和错配描述四组。可另用 DINOv2 加线性分类头作为独立基线。
+
+| 材料 | 内容 | 下载 |
+|---|---|---|
+| [分类实验](experiments/CT_classification_first/) | [9 个双语形态原型](experiments/CT_classification_first/class_prompts.jsonl)、45 条观察句索引、[8 个业务组的证据要求](experiments/CT_classification_first/coverage.jsonl)及构建脚本 | [分类 ZIP](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_classification_first.zip) |
+| [VLM 辅助测试](experiments/CT_VLM_pilot/) | [140 条复核建议](experiments/CT_VLM_pilot/generated/review_queue.jsonl)、[54 个中英测试问题](experiments/CT_VLM_pilot/generated/questions.jsonl)、独立参考答案草案及评分脚本 | [VLM ZIP](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_VLM_pilot.zip) |
+
+目前单层轴位原型涉及 6 个业务组。按现有字典，环状纹理需连续层面，重建平面异常需 MPR。图文候选均待专业复核，尚未训练分类器。VLM 辅助测试用于检查换图、换目标和缺少参照时的回答，不能代替分类性能评测。
+
+两个小包使用仓库已有的图文数据。从仓库根目录执行下列命令即可将重建结果写到本地 `outputs/`，保留原始清单。需要 Python 3.10 或更高版本。
+
+```bash
+python -X utf8 experiments/CT_classification_first/build_prompts.py . outputs/rebuilt/classification
+python -X utf8 experiments/CT_VLM_pilot/prepare.py . --out outputs/rebuilt/vlm
+```
+
 ## 先看一个例子
 
 | V001 · 常规扫描 | V002 · 张口位 | V003 · 常规扫描加 O-MAR |

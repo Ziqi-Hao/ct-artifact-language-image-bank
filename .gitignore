@@ -5,6 +5,8 @@ data/processed/
 .venv/
 *.pyc
 *.zip
+!/experiments/CT_classification_first.zip
+!/experiments/CT_VLM_pilot.zip
 *.raw
 *.pkl
 *.dcm
