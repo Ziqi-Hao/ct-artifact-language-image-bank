@@ -1,12 +1,14 @@
 # ct-artifact-language-image-bank
 
-**CT 伪影图文库**　2026-12-14 · 中英双语 · 研究与复核版
+**CT 伪影图文库**　2026-12-15 · 中英双语 · 研究与复核版
+
+**[下载伪影与对照精简包，约 6.9 MB](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_artifact_focus.zip)**　解压后打开 `index.html`。来自 7 个来源的 13 幅整图和 12 个独立子图对应 25 条双语候选，涉及牙科、植入物、运动与校正前后对照。包内附 CSV、JSONL、原图、来源和校验值，不含论文 PDF、统计表、折线图或柱状图。
 
 这个项目记录每幅图出自哪篇文献、对应哪个面板、能支持什么描述，以及哪些判断仍缺证据。适合做伪影词表、检索原型和人工复核。所有图文描述都还没有专业审核结论。
 
 [下载 Excel 台账](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT_QC_ledger.xlsx)　·　[下载公开资料包](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/archive/refs/heads/main.zip)　·　[查看 155 项书目](literature/expanded/全部文献.md)　·　[来源与署名](bank/ATTRIBUTION.md)
 
-下载整包并解压，双击 `bank/gallery.html` 即可在本地搜索图片。网页支持来源号、图号、样本号和中英文关键词。单独下载 Excel 也能看内嵌缩略图，查看 PDF 和原图需要保留相对路径。
+下载仓库并解压，双击 `bank/gallery.html` 默认查看「伪影与对照」。Excel 首页右上角可直达同名工作表。网页支持来源号、图号、样本号和中英文关键词。单独下载 Excel 也能看内嵌缩略图，查看 PDF 和原图需要保留相对路径。
 
 ## 数据总览
 
@@ -16,11 +18,13 @@
 |---|---:|---:|---:|---|
 | 图文对 | 140 组 | 96 组 | 44 组 | 有图且有双语候选描述，按 V 号计。同图可有多条描述 |
 | 纯文本 · 主库 | 1,377 条 | 1,377 条 | 0 条 | 230 条逐条编写，1,147 条规则组合 |
-| 纯图像 · 未配文 | 258 幅 | 172 幅 | 86 幅 | 全库 382 幅整图减去已配文的 124 幅。仓库 255 幅减去 83 幅 |
+| 纯图像 · 筛选后待配文 | 3 幅 | 3 幅 | 0 幅 | 仅保留 R097-F03、R100-F01、R128-F02 的重建画面，含标记或混合面板 |
 
 另有 24 条独立试点对照，**含试点共 1,401 条纯文本**。44 条仅本地有图的记录在 GitHub 保留文字索引，不重复计入纯文本。已配文的子图归到对应的整图，39 条没有取得图片的登记记录不计入图像。
 
-未配文指还没有项目编写的双语图文对，原论文仍可有图注。全库 258 幅未配文整图包括 136 幅图表与统计、59 幅方法与示意、48 幅混合图与标注和 15 幅文档与其他。140 组图文候选中有 68 组属于 CT 示例，GitHub 可用 55 组。以上数量不代表可训练的独立病例数。
+此前把全部 258 幅未配文整图计为纯图像。复查后有 255 幅仅保留归档索引，包含 136 幅图表与统计、59 幅方法与示意、45 幅混合图与标注和 15 幅文档与其他。本次从公开图片目录移出其中 169 幅，另 86 幅原本仅在本地。保留论文原件内的图表供溯源。
+
+140 组图文候选中有 68 组属于 CT 示例，GitHub 可用 55 组。[伪影与对照清单](bank/audit/ct_focus.jsonl) 从这 55 组中选了 25 组，排除了明确印有模型答案的图以及只描述设备、测量或一般图像质量的记录。保留必要的对照图和面板标记。上述候选仍待专业复核，不能当作独立病例数或已审核的训练标签。
 
 ## 第一项任务 · CT 伪影分类
 
@@ -57,7 +61,7 @@ python -X utf8 experiments/CT_VLM_pilot/prepare.py . --out outputs/rebuilt/vlm
 |---|---:|---:|
 | 书目 | 147 篇论文、5 本书、3 份报告或标准 | 全部 155 项 |
 | 本地已取得正文的论文 | 71 篇，含 2 篇仅有预印本 | 42 篇 PDF，另有 31 份配套 XML |
-| 整图编号 | 421 条，其中 382 幅有图，39 条只取得图注 | 421 条索引，255 幅有图 |
+| 整图编号 | 421 条，其中 382 幅有图，39 条只取得图注 | 421 条索引，86 幅有图，含 83 幅已配文整图 |
 | 单独保存的子图 | 12 张 | 12 张 |
 | 双语候选描述 | 140 条，覆盖 40 个来源、124 幅整图 | 140 条全保留，其中 96 条有仓库内图片 |
 | 旧版双语合成文本 | 1,377 条 | 全量，含父句、组合规则、底稿和行号 |
@@ -65,7 +69,7 @@ python -X utf8 experiments/CT_VLM_pilot/prepare.py . --out outputs/rebuilt/vlm
 
 同一篇文章可以同时有 PDF 和 XML。整图数量包含统计图、方法图和其他资料。一个图组可以有多条说明，不能把以上数字当作患者数、独立病例数或训练样本量。
 
-**完整性边界**　76 篇论文仍未取得本地正文。127 幅图片有本地文件但未放入公开仓库，其中包含许可限制、额外署名或未核准转载的材料。另有 39 条连本地也缺图。具体情况见 [逐来源范围](bank/audit/scope.jsonl) 和 [下载记录](bank/audit/downloads.json)。全文、目录、试读、作者稿、预印本各自标明。
+**完整性边界**　76 篇论文仍未取得本地正文。296 幅图片仅留本地，其中 255 幅因题材归档，41 幅已配文整图未随仓库发布。另有 39 条连本地也缺图。具体情况见 [逐来源范围](bank/audit/scope.jsonl) 和 [下载记录](bank/audit/downloads.json)。全文、目录、试读、作者稿、预印本各自标明。
 
 ## 快速使用
 
@@ -76,17 +80,16 @@ python pipeline/verify.py
 python pipeline/fetch_sources.py --offline --public --figures
 ```
 
-以上检查使用 Python 3.10+ 标准库。每条图文记录含中英文、图号、面板、来源、显示条件、用途、边界、稿件位置和 SHA-256。以下代码读取有仓库文件的候选样本。
+以上检查使用 Python 3.10+ 标准库。每条图文记录含中英文、图号、面板、来源、显示条件、用途、边界、稿件位置和 SHA-256。以下代码读取优先复核的 25 条记录，保留参照与目标的输入顺序。
 
 ```python
 import json
 from pathlib import Path
 
 bank = Path("bank")
-rows = [json.loads(s) for s in (bank / "audit/pairs.jsonl").read_text(encoding="utf-8").splitlines()]
+rows = [json.loads(s) for s in (bank / "audit/ct_focus.jsonl").read_text(encoding="utf-8").splitlines()]
 for r in rows:
-    if r["file"] and r["modality_scope"] == "CT 示例":
-        print(r["id"], bank / r["file"], r["where"], r["zh"], r["en"])
+    print(r["id"], [bank / f for f in r["input_files"]], r["where"], r["zh"], r["en"])
 ```
 
 同一幅图的子图、不同重建和同源改写要放在同一侧切分。先按 `family` 分组，再核实跨文献重用和患者重复。算法热图、设备照片、定位像、模拟伪影、体模与患者图不要混用。所有候选的 `training_eligible` 均为 `false`。项目未提供经临床审核的图像金标准，不能由单张选图推断整套检查的可用性。

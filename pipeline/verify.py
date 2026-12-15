@@ -4,6 +4,24 @@ import json,hashlib,re,sys,zipfile,xml.etree.ElementTree as ET
 from collections import Counter
 from build import ROOT, BANK, rows, lines, extra, expand, sha, rd, js
 
+def check_focus_pack(focus,figs):
+ import hashlib
+ prefix='CT_artifact_focus/'
+ expected={r['file']:r['sha256'] for r in focus}
+ expected.update({r['path']:r['sha'] for r in figs if r.get('collection')=='伪影与对照'})
+ assert len(expected)==25
+ with zipfile.ZipFile(ROOT/'experiments/CT_artifact_focus.zip') as z:
+  assert z.testzip() is None
+  required={'index.html','README.txt','ATTRIBUTION.md','pairs.jsonl','figures.jsonl','review.csv','SHA256SUMS.txt'}
+  assert set(z.namelist())=={prefix+k for k in required|expected.keys()}
+  for path,digest in expected.items():
+   assert hashlib.sha256(z.read(prefix+path)).hexdigest()==digest
+  packed=[json.loads(line) for line in z.read(prefix+'pairs.jsonl').splitlines()]
+  for row in packed:
+   windows=row.pop('windows_xyxy_px')
+   if row['id'] in ('V019','V020'):assert len(windows)==5
+  assert packed==focus
+
 def check_inventory(cells,figs,pairs,texts,pilots):
  """Recompute both scopes by ID, independently of the workbook formulas."""
  assert len({(r['zh'],r['en'])for r in texts+pilots})==len(texts)+len(pilots)
@@ -12,11 +30,13 @@ def check_inventory(cells,figs,pairs,texts,pilots):
   assert len(images)==len({r['sha'] for r in images})
   matched={r['id']for r in images if r['pairids']}
   candidates=[p for p in pairs if p['figure']in matched]
-  free=Counter(r['modality_scope']for r in images if not r['pairids'])
+  free=Counter(r['modality_scope']for r in images if r.get('collection')=='归档索引')
+  unpaired=[r for r in images if not r['pairids'] and r.get('collection')=='影像待配文']
+  assert len(matched)+sum(free.values())+len(unpaired)==len(images)
   types=['图表与统计','方法与示意','混合图与标注','文档与其他']
   assert set(free)<=set(types)
   ct=sum(p['modality_scope']=='CT 示例'for p in candidates)
-  expected={6:len(candidates),7:len(texts),8:sum(free.values()),12:len(images),13:len(matched),
+  expected={6:len(candidates),7:len(texts),8:len(unpaired),12:len(images),13:len(matched),
             20:len({p['source']for p in candidates}),21:len({p['sha256']for p in candidates}),
             22:ct,23:len(candidates)-ct,26:sum(t['origin']=='authored' for t in texts),
             27:sum(t['origin']=='composed' for t in texts),28:len(pilots),29:len(texts)+len(pilots)}
@@ -32,7 +52,19 @@ def verify(folder=BANK):
  docs=lines(src/'documents.jsonl');scope=lines(src/'scope.jsonl')
  pilots=lines(src/'pilot_links.jsonl')
  F={r['id']:r for r in figs}
- expected=255 if public else 382
+ expected=86 if public else 382
+ focus=lines(BANK/'audit/ct_focus.jsonl')
+ if public:
+  from curate import selection
+  import copy
+  vf,vs=copy.deepcopy(figs),copy.deepcopy(scope)
+  assert selection(vf,pairs,vs)==focus and vf==figs and vs==scope
+  assert {p.relative_to(folder).as_posix() for p in (folder/'figures').rglob('*') if p.is_file()}=={r['path'] for r in figs if r.get('path')}
+  assert len(focus)==25 and len({p['figure']for p in focus})==13
+  assert all(q['modality_scope']=='CT 示例' and not q['training_eligible'] for q in focus)
+  assert all((folder/x).is_file() for q in focus for x in q['input_files'])
+  assert not any(r.get('path') for r in figs if r.get('collection')=='归档索引')
+  check_focus_pack(focus,figs)
  assert len(F)==len(figs)==421 and len(scope)==155 and len(pairs)==140 and len(pilots)==24
  assert all(not q['direct_image']and not q['training_eligible']for q in pilots)
  assert len(set(x['sha']for x in figs if x.get('path')))==expected
@@ -85,7 +117,7 @@ def verify(folder=BANK):
   assert z.testzip()is None
   names=[s.get('name')for s in ET.fromstring(z.read('xl/workbook.xml')).find('{*}sheets')]
   # The archived offline workbook predates the inventory sheet.
-  assert (len(names)==16 and names[0]=='数据总览') or (not public and len(names)==15 and names[0]=='看图入口')
+  assert (len(names)==17 and names[0]=='数据总览' and names[-1]=='伪影与对照') or (not public and len(names)==15 and names[0]=='看图入口')
   shared=[''.join(x.itertext())for x in ET.fromstring(z.read('xl/sharedStrings.xml'))]
   def get(c):
    t=c.findtext('{*}v')
@@ -94,7 +126,10 @@ def verify(folder=BANK):
    tree=ET.fromstring(z.read(f'xl/worksheets/sheet{j}.xml'))
    assert not tree.findall('.//{*}c[@t="e"]'),name
    cells={c.get('r'):get(c)for c in tree.findall('.//{*}c')}
-   if name=='数据总览':check_inventory(cells,figs,pairs,v,pilots)
+   if name=='数据总览':check_inventory(cells,figs if public else lines(BANK/'audit/figures.jsonl'),pairs,v,pilots)
+   if name=='伪影与对照':
+    for n,row in enumerate(focus,2):
+     assert (cells[f'A{n}'],cells[f'E{n}'],cells[f'H{n}'])==(row['id'],row['zh'],row['figure'])
    if name=='看图入口':assert [int(cells[x])for x in ['B6','D6','F6','H6','J6']]==[421,expected,39,140,0]
    if name=='图文样本':
     for n,row in enumerate(pairs,2):
@@ -110,9 +145,10 @@ def verify(folder=BANK):
      u=f.split('"')[1]
      if u.startswith('#'):assert u.split("'")[1] in names;checks['internal_links']+=1
      elif not u.startswith(('https://','http://')):assert (folder/u).is_file(),u;checks['local_links']+=1
-  for i in [1,2,3]:
+  for i in range(1,5 if '伪影与对照'in names else 4):
    anchors=ET.fromstring(z.read(f'xl/drawings/drawing{i}.xml'))
    wanted=[(8,1),(8,4),(8,7)] if i==1 else [(n,1)for n,r in enumerate(pairs if i==2 else figs,1)if r.get('file' if i==2 else 'path')]
+   if i==4:wanted=[(n,1)for n in range(1,len(focus)+1)]
    actual=[(int(a.findtext('{*}from/{*}row')),int(a.findtext('{*}from/{*}col')))for a in anchors]
    assert actual==wanted
    checks['embedded_previews']+=len(actual)

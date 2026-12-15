@@ -63,6 +63,7 @@ def expand(initial,figs,add):
   t['training_eligible']=False
  return current
 def main():
+ from curate import selection, UNPAIRED
  v={a:lines(SOURCE/'audit'/(b+'.jsonl')) for a,b in [('rs','figures'),('pairs','pairs'),('scope','scope'),('pm','pilot_links')]}
  cat=js(SOURCE/'audit/catalog.json')
  refs={r['id']:r for r in cat};F={r['id']:r for r in v['rs']};fm=[];paths=set();attrs=[]
@@ -80,12 +81,15 @@ def main():
    authors=', '.join(source['authors'])
    attrs.append(f"### {s}　{source['title']}\n\n{authors} ({source['year']}). {source['venue']}. [书目]({source['url']}) · [许可依据]({details}) · [CC BY 4.0]({bank_license(i)})\n")
    if i==138:attrs.append('公开文件仅为 Research Square 预印本，论文作者稿图号另存，不混配。\n')
+ paired={p['figure'] for p in v['pairs']}|{p['figure'] for p in extra()}
  for r in F.values():
   i=int(r['source'][1:]);s=r['source'];k=r['id']
   r['archive_path']=r.get('path')
   r['pairids']=[]
   if i in allowed and r.get('path'):
-   include(r['path'],r['sha']);r['lic']='CC BY 4.0';r['licenseurl']=bank_license(i);paths.add(r['path']);r['availability']='仓库有图'
+   if k in paired or k in UNPAIRED:
+    include(r['path'],r['sha']);paths.add(r['path'])
+   r['lic']='CC BY 4.0';r['licenseurl']=bank_license(i);r['availability']='仓库有图'
   elif r.get('path'):
    r['path']=None;r['why']='第三方署名另核' if i in third_party else '原件保留在本地资料包，仓库提供出处及哈希。'
    r['availability']='仅本地有图'
@@ -108,6 +112,7 @@ def main():
   row['local_only']=row['archive_local']-row['public']
   row['notes']=row['notes'].replace('按当前正文件名及图号收录','按来源和图号登记')
   if row['local_only']:row['notes']='图件保留在本地资料包，仅发布出处、定位和校验值。'
+ rows(BANK/'audit/ct_focus.jsonl',selection(v['rs'],v['pairs'],v['scope']))
  for name,arr in [('figures',v['rs']),('pairs',v['pairs']),('pilot_links',v['pm']),('scope',v['scope']),('documents',fm)]:
   rows(BANK/'audit'/(name+'.jsonl'),arr)
  save(BANK/'ATTRIBUTION.md','# 署名与材料范围\n\n以文件名首段 R 编号匹配原作者和论文。保留原作署名和第三方声明，不表示原作者认可本项目。PMC 与期刊图件按下载字节保存。PDF 图区按坐标提取整图，R008 的 12 张面板保留原字母，Excel 另生成缩略图。项目中文和英文说明均为新编草稿。每个文件的来源网址、修改方式、版本与 SHA-256 在 audit 中。对单独标明的第三方材料需另行确认。\n\n'+'\n'.join(attrs))

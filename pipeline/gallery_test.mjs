@@ -10,16 +10,21 @@ try{
   page.on("requestfailed",r=>{if(!r.failure().errorText.includes('ABORTED'))err.push(r.url())});
   page.setDefaultTimeout(6000);await page.goto(file);
   async function verify(n){const actual=await page.locator('#cards article').count();if(actual!==n)throw Error('count '+actual+' expected '+n)}
-  await verify(pub?83:124);
+  await verify(pub?13:124);
+  if(pub){
+   const active=await page.locator('#cards .picture').evaluateAll(list=>list.map(b=>b.dataset.id));
+   if(active.includes('R008-F03')||active.includes('R072-F02')||!active.includes('R020-F01'))throw Error('wrong focus');
+  }
   await page.locator('[data-id="R008-F04"]').first().click();
   await page.locator('.sub [data-panel="V003"]').click();
   if(await page.locator('.pair.selected').getAttribute('data-key')!=='V003')throw Error('wrong selected pair');
   await page.locator('#close').click();
-  for(let [i,n]of [[1,pub?255:382],[2,421],[3,39],[4,3],[5,124],...(pub?[[6,127]]:[])]){
+  for(let [i,n]of [[1,pub?86:382],[2,421],[3,39],[4,3],[5,124],...(pub?[[6,296],[7,28],[8,3],[9,42]]:[])]){
    await page.locator('[data-nav="'+i+'"]').click();await verify(n)
   }
   await page.locator('#search').fill('R008');if(!pub)await verify(4);
   await page.locator('#clear').click();
+  if(pub){await verify(13);await page.locator('[data-nav="1"]').click()}
   await page.locator('#search').fill('V140');await verify(1);
   await page.locator('#cards .picture').first().click();
   if(!(await page.locator('.info').innerText()).includes('DLIR')&&!(await page.locator('.info').innerText()).includes('深度学习重建'))throw Error('wrong caption');

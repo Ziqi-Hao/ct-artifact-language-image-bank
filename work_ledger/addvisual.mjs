@@ -57,6 +57,12 @@ top(review,'试点 ID|来源号|原摘录|原中文合成句|图像证据|同源
 const coverds=scope.map(r=>{const first=rs.find(x=>x.source===r.s);return [jumpSource(r.s),r.label,r.type,r.state,r.figs,r.local,r.missing,r.matched,first?jumpFig(first.id):'—',r.notes,H(r.url,'在线入口'),r.title]});
 top(coverage,'来源号|资料检索题|类型|来源状态|登记图件|有图|缺图|配对描述|首个登记图|本次覆盖说明|原始入口|题名',coverds,[98,218,113,130,108,87,87,109,129,295,116,385],84,-1,null,-1,'VisualCoverage');
 const getH=a=>home.getRange(a);
+if(typeof inventory!=='undefined'){
+ const view=wb.worksheets.add('伪影与对照');view.showGridLines=false;
+ const focus=(await fs.readFile(new URL('../bank/audit/ct_focus.jsonl',base),'utf8')).trim().split(/\r?\n/).map(x=>JSON.parse(x));
+ const display=focus.map(x=>[x.id,'',x.review_target,x.where,x.zh,x.reference_id?H(x.input_files[0],x.reference_id):'—',H(x.file,'查看主图'),jumpFig(x.figure),x.en,x.purpose,x.status,x.source_loc,x.license]);
+ top(view,'记录号|主图预览|核对内容|面板范围|中文候选描述|先看参照|主图原件|回查整图|英文候选描述|用途|状态|原文位置|许可线索',display,[85,209,193,116,262,103,106,126,305,154,136,229,114],158,1,focus.map(x=>x.file));
+}
 const band=(a,t,bg,fg=ink,sz=10,b=false,align='left')=>{
  const r=getH(a);if(a.includes(':'))r.merge();prep(r,bg,fg,sz,b);r.format.horizontalAlignment=align;
  const c=getH(a.split(':')[0]);if(typeof t==='string'&&t.startsWith('=')){c.formulas=[[t]];if(t.startsWith('=HYPERLINK'))c.format.font={...font(fg,sz,b),underline:'single'}}

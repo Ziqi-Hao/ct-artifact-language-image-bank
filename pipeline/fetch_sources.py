@@ -67,7 +67,7 @@ def main():
   tasks.append((r['url'],safe_path(BANK if r['public_file']else STORE,r['archive_path']),r['sha256']))
  if a.figures:
   for r in rows('figures.jsonl'):
-   if not r.get('archive_path')or r.get('box')or (a.public and not r.get('path')):continue
+   if r.get('collection')=='归档索引' or not r.get('archive_path')or r.get('box')or (a.public and not r.get('path')):continue
    if selected and r['source']not in selected:continue
    if not selected and not(a.all or a.public):continue
    tasks.append((r['url'],safe_path(BANK if r.get('path')else STORE,r['archive_path']),r['sha']))
@@ -88,7 +88,7 @@ def main():
   except Exception as e:failed.append((str(path.relative_to(BASE)),str(e)[:130]))
  if a.figures:
   for r in rows('figures.jsonl'):
-   if not r.get('box') or (selected and r['source']not in selected)or (a.public and not r.get('path')):continue
+   if r.get('collection')=='归档索引' or not r.get('box') or (selected and r['source']not in selected)or (a.public and not r.get('path')):continue
    if not selected and not(a.all or a.public):continue
    path=safe_path(BANK if r.get('path')else STORE,r['archive_path'])
    try:

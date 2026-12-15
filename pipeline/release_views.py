@@ -8,6 +8,7 @@ def getdata(public):
  if not public:
   orig={x['id']:x for x in lines(SOURCE/'audit/figures.jsonl')}
   for q in v['rs']:
+   q.pop('collection',None)
    x=orig[q['id']]
    for name in ['path','evid','caption','caption_label','displaycap','why']:
     q[name]=x.get(name,'')
@@ -18,8 +19,8 @@ def getdata(public):
 def web(v,folder,public):
  s=rd(WORK/'gallery.tpl')
  count=sum(bool(q.get('path'))for q in v['rs'])
- desc=f'{count} 幅整图　·　12 张子图　·　140 条双语候选　·　'+('127 幅仅存本地　·　' if public else '')+'39 条待补'
- s=s.replace('382 幅整图　·　12 个独立子图　·　45 条双语候选描述　·　39 条缺图记录',desc).replace('2026-12-13','2026-12-14')
+ desc=('默认展示 13 幅伪影与对照图　·　25 条双语候选　·　全库公开 '+str(count)+' 幅整图　·　已移除独立统计图与文档配图' if public else f'{count} 幅整图　·　12 张子图　·　140 条双语候选　·　39 条待补')
+ s=s.replace('382 幅整图　·　12 个独立子图　·　45 条双语候选描述　·　39 条缺图记录',desc).replace('2026-12-13','2026-12-15')
  s=s.replace("r.p.length,!!r.path,true,!r.path,r.source", "r.p.length&&!!r.path,!!r.path,true,r.availability==='尚缺图件',r.source")
  s=s.replace("r.num>=4][chosen]","r.num>=4,!!r.p.length,r.availability==='仅本地有图'][chosen]")
  s=s.replace("'R008 牙科对照'];","'R008 牙科对照','全部双语'"+(",'仅本地有图'"if public else "")+"];")
@@ -33,7 +34,13 @@ def web(v,folder,public):
  if public:
   s=s.replace('href="provenance/','href="../provenance/').replace('href="index.html"','href="../literature/expanded/文献库.html"')
   s=s.replace('href="使用说明.txt"','href="ATTRIBUTION.md"').replace('核查说明','来源与署名').replace('CT 图文资料库','CT 图文资料库 · 仓库版')
-  s=s.replace('双语样本','有图双语').replace('可选择“全部登记”','可选择“全部双语”或“全部登记”')
+  s=s.replace('双语样本','伪影与对照').replace('本地整图','仓库全部影像').replace('全部登记','全部索引')
+  s=s.replace("'仅本地有图'];","'仅本地有图','其他 CT','影像待配文','辅助资料'];")
+  s=s.replace('[r.p.length&&!!r.path,',"[r.collection==='伪影与对照',").replace("r.availability==='仅本地有图'][chosen]","r.availability==='仅本地有图',r.collection==='其他 CT',r.collection==='影像待配文',r.collection==='辅助资料'][chosen]")
+  s=s.replace("clearAll();chosen=2;draw()","clearAll();chosen=0;draw()")
+  s=s.replace("if(registry.has(first)&&(!registry.get(first).p.length||!registry.get(first).path))","if(registry.has(first)&&registry.get(first).collection!=='伪影与对照')")
+  s=s.replace("'缺图 · '+esc(r.why)","(r.collection==='归档索引'?'仅存归档索引':'缺图 · '+esc(r.why))")
+  s=s.replace("span(r.modality_scope,!r.path)","span(r.collection==='影像待配文'?'影像待配文':r.modality_scope,!r.path)")
  s=s.replace('__DATA__',dump({k:v[k]for k in ['rs','pairs','pm']}).replace('<','\\u003c'))
  save(folder/'gallery.html',s)
 def prep(public):
@@ -97,6 +104,9 @@ def workbook_script(public):
  if public:
   p=p.replace("D','E','本地整图',\"=SUM('取图范围'!F2:F156)","D','E','仓库整图',\"=SUM('取图范围'!M2:M156)").replace('[421,382,39,140,0]','[421,255,39,140,0]').replace('缺图记录','未取到图').replace('本地原图','仓库图像').replace('每幅整图有独立编号和缩略图，可回查来源、图注、用途、版本和文件哈希。图号以原图号列为准。','255 幅随仓库提供。其余 127 幅仅存本地，39 条尚未取得图片。可按原图号核查。').replace('来源状态|登记图件|有图','采集状态|登记图件|原包有图').replace('文献图谱与双语语料台账','文献图谱与双语语料台账 · 仓库版').replace('整包解压后打开','克隆仓库后打开')
  p=p.replace("'A2:I4'","'A12:I14'")
+ if public:
+  p=p.replace('[421,255,39,140,0]','[421,86,39,140,0]').replace('255 幅随仓库提供。其余 127 幅仅存本地，39 条尚未取得图片。可按原图号核查。','86 幅随仓库提供，含 3 幅未配文影像。仅归档的论文图表保留来源信息。').replace('2026-12-14','2026-12-15')
+  p=p.replace("r.path?'':'暂无本地图'","r.path?'':r.collection==='归档索引'?'归档索引':'暂无本地图'").replace("r.path?H(r.path,'看大图'):'待补'","r.path?H(r.path,'看大图'):r.collection==='归档索引'?'仅索引':'待补'")
  template=template.replace("const wb=Workbook.create(), addition=","const wb=Workbook.create(), inventory=wb.worksheets.add('数据总览'), addition=")
  p=p.replace("band('B21:J21','   整图、子图、描述分别计数。同一张图可有多条描述，附带的统计图、方法图和模拟图均有单独分类。',pale,muted);",
              "band('B21:J21',jump('数据总览','A1','查看全库与 GitHub 的图文对、纯文本和未配文整图数量'),sage,blue,11,true,'center');")
