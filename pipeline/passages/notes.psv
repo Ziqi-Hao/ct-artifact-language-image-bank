@@ -1,0 +1,207 @@
+[metal_star]
+放射线离开金属后仍可穿过几种组织。把相隔的线段向内延长，交会区常落在同一金属边缘。|Rays can traverse several tissues beyond the metal. Tracing separated segments inward often brings them to the same metal edge.
+检查固定板时可分别沿板面和板端观察。板端发出的长线在邻近脂肪中有时比在骨内更醒目。|Inspect the face and ends of a fixation plate separately. Long rays from an end may stand out better in fat than in bone.
+条纹的最远端不一定是遮挡最重的地方。评价肌间隙时要看条纹与间隙相交处能否分清两侧肌缘。|The longest reach need not mark the worst obscuration. At a crossing, assess whether the muscle margins on either side of the plane remain distinct.
+孤立的高密度点只能定位可疑源。即使已知有植入物，也需要向外延伸的线束来支持放射状条纹。|An isolated dense focus only locates a possible source. Even with known hardware, radiating streaks require evidence of outward lines.
+同一根螺钉沿轴向和横向的穿透长度不同。少数方向的投影误差可延展到远离钉体的像素。|Paths along and across a screw differ in length. Errors in a few views can spread to pixels far from the shaft.
+比较管电流变化时需保持金属朝向一致。若长轴转向，穿过最厚金属的投影方向也会改变。|Keep implant orientation constant in a tube current comparison. Rotating the long axis also changes which views traverse the most metal.
+投影补全依赖金属轨迹两侧的读数。如果邻点也受到严重衰减，插值仍可能留下长线。|Projection completion relies on readings beside the metal trace. Interpolation may leave long streaks when neighboring rays are also severely attenuated.
+评价条纹校正可把近端和远端分开。远处肌肉恢复均匀时，紧贴金属的薄骨皮质仍需单独核对。|Assess near and distant streaks separately. Even if distant muscle looks uniform, thin cortex against the implant needs a separate check.
+[metal_bridge]
+连接暗带的两个端点都很重要。沿暗带长轴向两端追踪，可以核对它是否跨越两个分离的金属截面之间的组织。|Both ends of a connecting band matter. Follow its long axis in both directions to see whether it spans tissue between separate metal profiles.
+双髋假体之间的暗带可能偏离盆腔正中。两侧组件在该层的实际位置比身体横轴更适合定位。|A shadow between hip implants can be oblique. The component positions at that level are better landmarks than the transverse body axis.
+暗带横过盆腔时可能保留器官外形，却遮住局部脂肪间隙。两项结构的可见程度需要分别描述。|A pelvic band may spare the organ outline while obscuring a local fat plane. Report visibility for each structure separately.
+两枚金属同时入图只能确定空间关系。带状阴影若偏离二者连线，应检查它是否随解剖间隙延续。|Two visible implants establish their positions. If a shadow misses their connecting line, check whether it follows an anatomical plane.
+一条射线先后穿过两件金属时，衰减沿路径累积。相关角度读数失真可使两件金属之间形成明显阴影。|Attenuation accumulates along a ray crossing two implants. Distorted measurements in those views can produce marked shading between them.
+改变重建层位时，两个假体的有效截面可同时改变。比较扫描方案要先匹配金属头的高度。|Both implant profiles can change with slice position. Match the level of the prosthetic heads before comparing protocols.
+两段金属轨迹在某些角度可重叠。补全时跨过较宽的缺失区，中央软组织的估计更依赖周边信息。|Two metal traces may overlap at some angles. Filling a wider gap makes estimates of intervening tissue more dependent on surrounding data.
+在暗带中央和侧方分别选择同类组织作对照。若测区跨过脂肪与肌肉，灰度差也包含真实组织差异。|Compare similar tissue inside and beside the band. Regions spanning fat and muscle introduce true tissue differences into the comparison.
+[metal_dental]
+交叉线束可来自牙弓的不同位置。把每束线分别追到牙冠附近，能区分多个起点和同一处发出的扇形线。|Crossing streaks may arise at different points on the dental arch. Trace each bundle to distinguish multiple crowns from a single fan.
+同层的舌侧缘和口底可能分别落在两束条纹之间和交叉处。评价范围应具体到所观察的结构和侧别。|The lateral tongue may lie between two streaks while the oral floor lies at their intersection. Specify the structure and side under review.
+舌尖和舌根均可辨时，舌缘中段仍可能被遮挡。只有沿目标边界逐段追踪，才能判断它是否连续。|A visible tongue tip and base can coexist with obscuration of the middle margin. Trace the target segment by segment to establish continuity.
+舌内短线若没有显示牙弓，来源仍待核实。舌缘本身的重复轮廓还需要结合邻层判断有无局部运动。|A short line in the tongue has uncertain origin if the arch is excluded. A repeated tongue contour also warrants a motion check on adjacent slices.
+多枚修复体可让不同方向的射线受到强衰减。重建后的误差路径在口腔内交叉，使亮纹和暗带相互叠加。|Several restorations can strongly attenuate rays in different views. Reconstructed error paths intersect in the mouth, superimposing bright streaks and dark bands.
+张口会改变牙列与口咽结构的相对位置。条纹可能移出口腔的一处目标，同时进入另一处目标。|Opening the mouth changes the position of the teeth relative to the oropharynx. A streak can move away from one target and into another.
+比较牙科金属校正时，应在同一口位内先对照常规图和校正图。口位同时变化会混入口底位置的影响。|Compare standard and corrected images at the same mouth position first. A simultaneous change in opening also shifts the oral floor.
+把粗暗带和密集细纹分开评价。粗暗带变浅后，残余细纹仍可能打断舌肌与邻近脂肪的分界。|Rate broad shadows and fine streaks separately. Residual lines can interrupt the tongue muscle–fat interface even after a broad band fades.
+[mar_lucency]
+校正相关透亮带可只占钉周的一小段弧。对照常规图时应锁定同一侧钉缘，避免把另一侧原有的暗隙算作新增。|A correction-related lucency can occupy a short arc. Compare the same side of the screw to avoid counting a pre-existing gap on the opposite side.
+在脊柱固定术后图像上，螺钉尖端和中段邻接的骨质不同。先按钉轴确定位置，再比较薄暗边。|Bone around a spinal screw differs between tip and shaft. Match position along the screw before comparing thin dark rims.
+金属旁线束减轻后，局部骨缘仍可能显得断续。评价骨性连接时应明确哪一段仅在校正重建上中断。|Bone margins may look interrupted despite weaker streaks. When assessing continuity, identify any segment interrupted only on the corrected reconstruction.
+两套图上都能追到相同暗隙时，新增这一判断缺少依据。影像差异本身也不能确认植入物松动。|A matching gap on both series argues against a new appearance. Image differences alone cannot establish implant loosening.
+若校正范围越过金属边界，紧邻骨质的投影也可能被估计值替代。局部衰减低估可呈窄暗弧。|If correction extends beyond the metal, estimates may replace projections of adjacent bone. Local underestimation can appear as a narrow dark arc.
+金属分割阈值改变会影响进入校正范围的边缘体素。比较阈值时应固定层厚和重建核。|A metal segmentation threshold affects which boundary voxels enter correction. Keep thickness and kernel fixed in a threshold comparison.
+投影补全时，先验图中的薄骨层可能未被保留。核对常规图的骨缘有助于定位潜在的补全误差。|A prior used for projection completion may omit thin bone. Reviewing the conventional bone margin helps locate potential completion errors.
+若常规图的同一界面被原有条纹完全遮挡，就没有可靠的阴性参照。此时可记录校正图见暗弧，并保留新旧判断。|If streaks hide the original interface, a reliable negative reference is missing. Record the arc on the corrected image and leave its onset unresolved.
+[motion_double]
+同向偏移的副边缘可以隔着完整组织出现。寻找分离的第二条轮廓有助于区分重影和单纯边缘变宽。|Displaced copies may occur on widely separated structures. Look for a second contour to distinguish ghosting from simple widening.
+颅骨外板旁的细弧可与头皮外缘对照。若两处均向相近方向重复，单一骨缝难以解释这种分布。|Compare a thin arc beside the outer skull table with the scalp. A single suture poorly explains duplication in similar directions at both sites.
+副轮廓可能清晰到足以被当成主轮廓。两条边均可追踪时，仍需说明真实边界能否定位。|A ghost may look as sharp as the primary contour. Even with two traceable edges, localization of the true boundary can remain uncertain.
+皮质内外缘本来就可构成双线。沿骨面连续存在的板障和其他单一轮廓是有用的参照。|Cortical boundaries can naturally form two lines. Intervening diploë and single outlines elsewhere provide useful references.
+运动前后的投影对应不同位置。一个重建时间窗包含两个相对稳定的位置时，锐边可能保留两份轮廓。|Projections acquired before and after movement encode different positions. Two stable positions within one reconstruction window may yield duplicate edges.
+同样的转角在远离转轴处产生更大位移。头部转动时，两侧眶缘的副本间距可能不同。|For a given rotation, displacement increases with distance from the pivot. Orbital ghost separation may therefore differ between sides.
+将重建后的整幅图平移只能改变整体位置。已经混入一层的两套投影位置仍需更细的运动信息才能分开。|Translating a reconstructed image shifts both copies together. Separating positions mixed in one slice requires finer motion information.
+评价运动补偿应同时查看副本和主边缘。若两条线合成一片宽灰带，还需报告细节损失。|Inspect both the ghost and the primary edge after compensation. If they merge into a broad transition, report the loss of detail.
+[motion_breath]
+呼吸错位常在连续层面暴露。膈缘重复后突然跳过一段位置，附近小血管也可在同一高度中断。|Respiratory misalignment can emerge across slices. A repeated diaphragm followed by a jump may coincide with interrupted small vessels.
+右肺底可同时观察含气肺、膈肌和肝顶。沿肺肝界面追踪比孤立评价肝顶的一条暗弧更有定位价值。|The right base shows lung, diaphragm and liver dome together. Following their interface helps localize a dark arc over the liver.
+肺底血管的一次短暂跳变可能使细支看似终止。描述时需区分上下游仍可定位和整段无法辨认。|A brief jump can make a basal vessel appear to end. Distinguish identifiable upstream and downstream portions from loss of an entire segment.
+单层肺底模糊不能呈现跨层位移。若缺少连续层面，呼吸参与的程度仍不确定。|A blurred lung base on one slice gives no trajectory. The contribution of breathing remains uncertain without consecutive sections.
+螺旋扫描在不同时间经过不同高度。膈肌沿扫描方向往返移动时，同一界面可能被重复采到或部分漏过。|Helical scanning reaches different levels at different times. Diaphragm motion along the scan axis can repeat or skip part of an interface.
+比较屏气方案需核对采集经过膈顶的时刻。屏气末期的漂移可能集中影响最后覆盖的肺段。|Compare when each breath-hold acquisition reaches the diaphragm. Late drift may preferentially affect the last lung segments covered.
+只按椎体对齐两组胸部图像，仍可能留下肺底差异。膈肌相对骨架的运动需要单独处理。|Vertebral alignment can leave differences at the lung bases. The diaphragm moves relative to the skeleton.
+平滑的膈顶可以与错接的血管并存。检查运动校正时可把跨越修正区的分支作为第二个目标。|A smooth diaphragm can coexist with misjoined vessels. Use a branch crossing the corrected region as a second target.
+[motion_cardiac]
+贴着心缘的短弧有时只在部分时相出现。比较同一解剖点的弧线位置，可判断它是否跟随搏动变化。|Short arcs near the heart may appear in selected phases. Match landmarks to test whether the arc varies with pulsation.
+主动脉根部出现双边时，可同时查看升主动脉较高层面和胸骨。局部变化范围有助于区分搏动与整体移动。|With a doubled aortic root, inspect the upper ascending aorta and sternum. The extent helps distinguish pulsation from bulk motion.
+冠脉一段拖尾可能只遮住分支起点。即便主干仍可追踪，分支开口的可见性也要独立记录。|Coronary trailing may obscure only a branch origin. Grade the ostium separately even if the parent artery remains traceable.
+管腔内一条线影有多种解释。缺少邻层和相位对照时，不能单凭位置将其归为搏动。|A line in a lumen has several possible explanations. Location alone cannot establish pulsation without adjacent slices and phase comparisons.
+血管在重建所需的时间内持续移动。位移相对管径较大时，即使运动距离短也可能明显改变细支外观。|Vessels move during reconstruction data collection. Even short travel can change a small branch when displacement approaches its diameter.
+心动周期百分比相同仍可能对应不同运动速度。比较时相时应结合心率和局部血管的静止时间。|The same cardiac phase percentage can correspond to different speeds. Consider heart rate and local vessel quiescence when comparing phases.
+选择较稳定的相位有助于减轻运动拖尾。邻近钙化持续占据管腔时，还需评估空间分辨率的影响。|A quieter phase may reduce trailing. Persistent encroachment by calcium still warrants assessment of spatial resolution.
+校正前后要对准同一分支点。若对照切面更接近血管短轴，管腔外观的变化也可能来自切面方向。|Match branch points across reconstructions. A plane closer to a true short axis can itself change the appearance of the lumen.
+[motion_swallow]
+短段咽壁的第二道边缘若在邻层迅速合并，提示局部轮廓发生变化。同期骨性边缘可用于估计运动范围。|A second pharyngeal edge that rapidly rejoins the first suggests a local change. Concurrent bone margins help map its extent.
+舌根、扁桃体区与咽腔的界面可分别受影响。颈椎前缘清晰时，仍应独立查看这些活动软组织。|The tongue base, tonsillar region and airway interfaces may differ in visibility. Inspect each mobile structure even when the cervical spine is sharp.
+咽壁残留一条清晰边缘时，另一段仍可能无法连续描绘。记录受影响的壁段有助于限定质控结论。|One pharyngeal margin may remain sharp while another segment cannot be followed. Identify the affected wall to localize the quality finding.
+说话、舌体运动和吞咽都可能改变口咽轮廓。没有动作记录时，局部运动样重影是更稳妥的描述。|Speech, tongue movement and swallowing can all change the oropharyngeal outline. Without timing evidence, describe local motion-like ghosting.
+吞咽过程中软组织会相对颈椎变形。即便头部位置固定，不同角度也可能采到不同的咽腔形状。|Soft tissue deforms relative to the spine during swallowing. Even a fixed head can yield different airway shapes across views.
+扫描经过喉部的时间与动作是否重叠会影响图像。缩短采集窗口仍可能碰到动作最快的阶段。|Image appearance depends on overlap between acquisition and laryngeal movement. A shorter window can still include peak motion.
+调整舌位可同时改变咽腔形状和动作发生情况。对照时需区分气腔展开与重影减轻。|Tongue position can affect airway shape and movement. Distinguish a wider air space from a reduction in ghosting.
+核对局部校正时可沿咽腔两侧连续追踪。若一侧变清楚而对侧出现折角，两侧效果应分开记录。|Trace both airway walls after local correction. Document each side if one sharpens while a new kink appears opposite.
+[bone_band]
+骨间暗带通常有宽度，带内灰度变化可比边缘更平缓。辨认时沿长轴查看两端是否对准厚骨。|Shading between bones can have a broad, smooth interior. Trace the long axis to check alignment with thick bone at both ends.
+后颅窝可用两侧岩骨定位。若暗带随岩骨截面变小而减弱，骨性路径对分布的解释更有依据。|Use the petrous bones as landmarks. Fading of the band as their profiles shrink supports a link to bony paths.
+宽暗带可能让原本相近的组织灰度更加接近。评价时应指定带内哪条分界仍可追踪。|Broad shading can make similar tissues harder to distinguish. Specify which interface remains visible within the band.
+脑池内低密度可随解剖间隙弯曲。若两端都没有指向厚骨，仅凭颜色较暗不足以归类。|Low attenuation in a cistern can curve with the anatomy. Darkness alone is inconclusive if neither end points to dense bone.
+低能光子经厚骨后损失较多，剩余射束的能谱改变。按单一有效能量估算时，骨间路径可产生系统偏差。|Thick bone preferentially absorbs lower energies, shifting the spectrum. A single effective energy can bias estimates along interosseous paths.
+比较不同能量重建时需使用相同层位。骨截面厚度变化本身就会改变射束穿透条件。|Match levels across energy reconstructions. Changing bone thickness itself changes beam penetration.
+水校正曲线描述水样材料的衰减关系。含大量骨质的路径可能还需要针对骨的多材料校正。|Water calibration describes water-like attenuation. Paths through substantial bone may need a material-specific correction.
+校正后的宽阴影与叠加的粗纹要分开复核。均值回升时，局部波动仍可能较大。|Recheck broad shading and superimposed rough streaks separately. Local variability may persist even if the mean recovers.
+[cupping]
+圆柱体模的杯状变化沿直径形成宽谷。换一个方向重复取样，可检查中央低谷是否仍在相近位置。|Cupping produces a broad trough across a cylindrical phantom. Sample another diameter to check whether the trough stays near the center.
+在均质体模中，测量位置应相对于体模中心确定。偏心摆位时，图像中心可能偏离材料中心。|Locate measurements relative to the uniform phantom. With off-center positioning the image center may miss the material center.
+中心与外周存在偏差时，单个中央读数无法反映整幅均匀性。还需查看不同方位的周边区域。|A central reading alone misses center-to-edge bias. Assess peripheral regions in several directions.
+单侧亮斑可能拉高周边平均值。保留各个周边测区的结果，有助于识别这种局部影响。|A unilateral bright patch can raise the peripheral average. Keep individual peripheral readings to reveal local effects.
+长路径上射束能谱的变化更明显。若校正不足，均质圆柱中央的衰减可能比边缘低估得更多。|Longer paths change the spectrum more. Incomplete correction may underestimate attenuation more centrally than peripherally.
+比较不同直径的水模时，应保持测区远离外壳。边界混合会使周边读数同时受壳体材料影响。|Keep regions away from the shell when comparing water phantom sizes. Edge mixing can bias peripheral readings toward shell material.
+散射也能产生缓慢变化的阴影。即使能谱校正后仍有中央低谷，也需核对散射与校准条件。|Scatter can also cause gradual shading. A trough persisting after spectral correction warrants scatter and calibration checks.
+均匀性改善与绝对数值准确是两个指标。全体测区等幅偏移时，中心和周边的差值可维持不变。|Uniformity and absolute accuracy are separate measures. A common offset can leave center-to-edge differences unchanged.
+[contrast_streak]
+沿强化静脉逐层追踪时，线束的起点可随静脉截面移动。条纹穿出管壁后仍可延伸一段距离。|The origin of a streak bundle can move with an enhanced vein across slices. Lines may extend well beyond its wall.
+锁骨下静脉邻近肩带。上胸部的局部放射线和横跨双肩的粗纹可能同时进入同一观察区。|The subclavian vein lies near the shoulder girdle. Local rays and coarse trans-shoulder streaks can overlap in the upper chest.
+静脉腔内对比明显时，邻近纵隔脂肪层仍可能受到遮挡。评价强化和评价血管外组织需要不同的目标。|Strong venous enhancement may accompany obscured mediastinal fat planes. Assess enhancement and extravascular visibility separately.
+单个高密度点也可能来自钙化或材料。缺少强化时相时，应先确认高密度是否沿静脉腔延续。|A dense focus may represent calcium or hardware. If phase information is missing, check whether the density continues within a vein.
+局部高浓度碘会增加射线路径上的衰减。不同方向穿过浓碘的长度不同，静脉周围可能出现条纹。|Concentrated iodine increases attenuation. Varying path lengths through dense contrast can produce perivenous streaks.
+采集时刻改变，局部残留的高浓度对比剂也会变化。比较两次增强图时要核对注射侧和时相。|Residual dense contrast changes with acquisition timing. Check injection side and phase when comparing enhanced scans.
+盐水追注可改变静脉内高浓度对比剂的残留。评价其效果时还需确认目标血管的强化是否保持。|A saline flush can alter residual concentrated venous contrast. Check whether target vessel enhancement is maintained.
+在同一位置比较条带长度时应同步记录静脉亮度。源强度已经变化时，难以单独估计重建的影响。|Record venous brightness alongside streak length at matched sites. Changing source intensity complicates attribution to reconstruction.
+[ring_single]
+一条窄圆纹可以时隐时现。若可见的几段弧都落在同一半径上，仍可能属于同一个环。|One thin ring can appear discontinuous. Visible arcs at the same radius about a common center may belong to a single ring.
+环线进入脂肪后往往更容易与器官外缘分开。沿邻层寻找组织边界离开圆弧的位置。|A ring may separate more clearly from an organ margin in fat. Look for slices where the anatomical boundary leaves the arc.
+细环恰好贴着目标边缘时容易干扰定位。离开交叠处后，原有细节有时仍能独立辨认。|A fine ring aligned with a target edge can hinder localization. Details may remain distinguishable away from the overlap.
+显示图经过平移或裁切后，旋转中心未必落在画面中央。比较固定半径前要先统一坐标。|Cropping or panning can move the rotation center off the displayed center. Align coordinates before comparing radii.
+固定探测器通道的响应偏差可在多个角度重复。对应射线到旋转轴的距离相近，误差可重建为圆纹。|A detector channel bias can recur across views. Rays at similar distances from the rotation axis can reconstruct this error as a ring.
+改变显示像素大小后，同一圆纹的像素半径会变化。比较时可用像素间距换算物理半径。|Changing displayed pixel size alters ring radius in pixels. Use pixel spacing to compare physical radii.
+探测器校准针对通道响应差异。若校准后仍见局部弧线，可用均匀体模检查同半径处的重复性。|Detector calibration addresses channel differences. Test residual arcs at the same radius in a uniform phantom.
+径向滤波可能同时影响接近同心的真实边缘。评价环纹减轻时可另查一段曲率接近的已知边界。|Radial filtering may affect real concentric edges. Check a known boundary with similar curvature alongside ring suppression.
+[ring_multiple]
+多重同心环可表现为间隔不等的窄峰和低谷。识别的要点是多个半径围绕相同圆心重复。|Multiple rings can yield unevenly spaced peaks and troughs. Look for repeated radii about a shared center.
+观察体模时可从中央向不同方向画径线。多条径线在相近半径出现窄峰，支持环形分布。|Trace radial profiles in different directions across a phantom. Narrow peaks at similar radii support circular organization.
+密集圆纹穿过低对比区域时，局部纹理可能被反复覆盖。记录受影响的半径范围比只数环更有用。|Dense rings can repeatedly cover low-contrast texture. Report the affected radial range along with the count.
+若圆弧分别围绕不同器官，视觉上的嵌套未必代表同心。应先拟合或核对各段的候选圆心。|Arcs around different organs may appear nested. Check the candidate centers before assigning concentricity.
+多个通道的系统误差可能映射到不同半径。滤波与插值也会影响环宽，因此环数难以直接反推故障数。|Channel errors may map to distinct radii. Filtering and interpolation affect width, limiting inference of fault counts.
+改变重建核可能使邻近的细环合并。评价环数变化时要确认重建分辨率可比。|A different kernel may merge neighboring rings. Compare counts only at comparable resolution.
+正弦图中持续存在的条纹可用于定位通道偏差。处理过宽的条带也可能改变相邻正常通道的信号。|Persistent sinogram stripes can localize channel bias. Overly broad correction may alter neighboring signals.
+平滑的径向背景可叠加多个窄环。校正后分别核对整体趋势和局部峰谷，可发现剩余的不均匀性。|Several narrow rings may overlay a smooth radial trend. Review the trend and local extrema separately after correction.
+[quantum_mottle]
+随机颗粒在相邻区域通常缺少一致走向。若明暗点沿分支连续排列，应再核对是否对应细血管。|Random grain usually lacks a consistent direction. Check branching chains of bright or dark points against small vessels.
+肝实质测区应避开血管和器官边缘。混入一段血管会把真实灰度差也计入局部波动。|Avoid vessels and organ edges in liver samples. Including a vessel adds anatomical contrast to measured variation.
+低对比细节可能先于高对比结构失去可辨性。骨缘清楚时，仍需另看均匀背景中的微弱目标。|Low-contrast detail can become indistinct before high-contrast anatomy. Inspect subtle targets even when bone looks sharp.
+有损压缩可能形成块状纹理。仅凭缩略图无法可靠分离采集噪声和图像编码造成的变化。|Lossy compression can introduce blocks. A thumbnail alone cannot reliably separate acquisition noise from encoding effects.
+光子计数有统计波动。理想泊松模型下，平均计数增为四倍时，相对标准差降为原来的一半。|Photon counts fluctuate. Under an ideal Poisson model, quadrupling the mean count halves the relative standard deviation.
+固定采集数据时，较薄重建通常利用较少的纵向平均。比较颗粒时还需匹配重建核和显示窗。|Thinner sections generally involve less longitudinal averaging for fixed data. Match kernel and window when comparing grain.
+降噪后颗粒幅度和纹理尺度可同时改变。标准差下降时仍应检查小目标与背景能否分离。|Denoising can change both magnitude and texture scale. Check target separation even when standard deviation falls.
+重复扫描固定体模可在同一点跨次估计波动。单幅图内的空间标准差还可能包含固定阴影。|Repeated phantom scans allow variation to be estimated at a fixed point. Spatial deviation in one image may include fixed shading.
+[photon_starvation]
+光子不足样条纹常把粗颗粒集中在一组方向上。与条带两侧比较，有助于辨认噪声的方向性。|Starvation-like streaks often concentrate coarse grain along selected directions. Compare the regions on either side for anisotropy.
+双肩最宽层面可与稍高的颈部对照。横向粗纹随穿透厚度增加而增强时，可进一步检查侧向投影。|Compare the widest shoulder level with the neck above. Stronger transverse grain with increased thickness warrants checking lateral views.
+方向性粗纹可能只打断穿过肩带的一段肌缘。远离条纹的清晰区域不能代表这段肌缘的显示。|Directional noise may interrupt a short muscle margin at shoulder level. Clear tissue away from the streak cannot establish local visibility.
+亮静脉旁的小范围射线与横贯肩带的噪声束可能重叠。分别沿静脉和肩带路径核对。|Local rays near a dense vein can overlap a noisy band across the shoulders. Trace the vein and shoulder paths separately.
+强衰减方向的透射计数接近零时，小的计数变化可造成很大的对数投影波动。误差由此呈方向性聚集。|Near zero transmission, small count changes can greatly alter log projections. Errors concentrate in the most attenuated directions.
+相同总管电流时间积可分配到不同角度。只看总量无法知道穿过最厚肩带时的实际计数。|The same total mAs may be distributed differently across views. The total cannot specify counts through the thickest shoulder paths.
+低计数投影的局部平滑可以降低波动。若范围过宽，邻近锐边也可能失去细节。|Local smoothing of low-count projections can reduce variability. Excessive width may soften nearby edges.
+评价时可对比高衰减方向和垂直方向的纹理。只有全图噪声均值时，局部残余条纹可能被低估。|Compare texture along and across the high-attenuation path. A global noise average can understate local residual streaks.
+[partial_volume]
+同一薄壁两侧的介质可在一个体素内混合。厚层上出现的灰带宽度未必等于真实壁厚。|Materials on both sides of a thin wall can share a voxel. A gray band on thick sections may misrepresent wall thickness.
+小血管斜穿层面时，厚层可只留下一个淡圆点。沿薄层追踪相邻位置有助于恢复管状走行。|A small oblique vessel can leave a faint dot in a thick section. Follow adjacent thin sections to recover its tubular course.
+薄层上分开的两条界面可在厚层合并。质控时需说明仍可定位整个结构还是能分开两侧边缘。|Two interfaces separated on thin sections may merge on thick ones. Distinguish locating a structure from resolving its two margins.
+小结构边缘的中间灰度也可能受空间模糊影响。若无层厚对照，不能量化纵向混合的贡献。|Spatial blur can also cause intermediate edge values. Through-plane mixing cannot be quantified without thickness comparisons.
+简单线性平均模型中，目标占据体素的比例越低，测得的值越接近背景。实际结果还受层面响应影响。|In a linear mixing model, lower target occupancy shifts the value toward background. Slice sensitivity also affects the result.
+重建间隔决定层中心的距离，层厚决定纵向平均范围。减小间隔后仍可能存在厚层混合。|Interval sets slice-center spacing while thickness governs longitudinal averaging. Overlapping thick sections can still mix tissues.
+薄层重建有助于分开纵向相邻的组织。若原始采样有限，单纯插值出更多层面不能恢复全部细节。|Thin reconstruction can separate adjacent tissues along the scan axis. Interpolation alone cannot recover detail missing from the acquisition.
+比较层厚时要核对小目标在层内的位置。若目标从中央移到层边，峰值本身就可能下降。|Check target position within each slice. A shift from center to edge can itself lower the peak value.
+[blooming]
+高密度边缘向外扩展时，可见管腔往往在同一侧变窄。比较时应同时追踪亮缘和对侧管壁。|An expanded dense margin can narrow the visible lumen on the same side. Track both the bright edge and the opposite wall.
+冠脉钙化宜在相同分支点附近比较正交短轴。斜切会改变亮区和管腔的表观宽度。|Compare orthogonal coronary sections near the same branch point. Obliquity changes apparent calcium and lumen widths.
+支架两侧亮边向内扩展可遮住中央低密度区。即便支架轮廓连续，腔内细节仍可能难辨。|Inward spread from both stent edges can hide the center. Continuous struts do not guarantee visible luminal detail.
+单幅图上的窄腔可能同时包含真实狭窄与表观膨胀。仅凭亮区面积无法拆分两者。|A narrow lumen may reflect both true narrowing and blooming. Bright area alone cannot separate the two.
+有限空间分辨率会把强信号扩散至附近像素。高对比边界即使只扩散少量信号，也可能明显改变亮区范围。|Limited resolution spreads strong signals into nearby pixels. Even a small contribution can alter the apparent extent of a dense focus.
+改变窗宽会移动肉眼判断的亮暗分界。若窗设置不同，亮区缩小的幅度不能直接解释为分辨率改善。|Window width affects the perceived border. Different windows limit attribution of a smaller bright area to resolution gains.
+锐利重建可能收窄亮缘，也可能增强噪声。评估时要同时查看腔缘连续性和邻近背景。|Sharper reconstruction may narrow bright edges while increasing noise. Inspect both luminal continuity and background.
+使用已知内径的体模可估算表观腔径偏差。两幅患者图的差值本身不能提供真实内径。|A phantom with known caliber can reveal lumen bias. The difference between two patient images cannot supply true caliber.
+[edge_blur]
+沿垂直边缘的方向观察灰度过渡。宽而连续的斜坡与两个分离的边缘峰具有不同的形态。|Inspect the transition normal to the edge. A broad continuous ramp differs from two separate edge peaks.
+以骨皮质作参照时，应选择走向接近的骨缘。倾斜程度不同会改变边缘体素中的组织比例。|Compare cortical margins of similar orientation. Different slopes change tissue fractions in edge voxels.
+细线合并时仍可能看见一条宽线。能发现信号与能分开两个相邻目标需要分别评价。|Merged lines may remain visible as a single broad line. Detection and separation are distinct tasks.
+单张放大图上的柔化可能来自显示插值。核实源图的像素间距和缩放方式后再评价扫描细节。|Display interpolation may soften a magnified view. Check source pixel spacing and scaling before grading acquired detail.
+系统对一个细点的响应有一定宽度。相邻点的响应重叠后，原本清楚的间隙会变浅。|The response to a point has finite width. Overlapping responses can fill the gap between nearby points.
+相同矩阵下，重建视野增大会增加像素间距。小间距提供更密的采样，实际分辨率还受系统响应限制。|A larger reconstruction field at fixed matrix increases pixel spacing. Finer sampling remains limited by system response.
+边缘增强可使明暗过渡看起来更陡。若边缘两侧出现额外亮线或暗线，还要检查过冲。|Enhancement can steepen transitions. Extra bright or dark lines on either side warrant a check for overshoot.
+比较边缘宽度应使用相同的相对灰度区间。跨越的像素数还需换算成可比的物理距离。|Measure width over the same relative intensity range. Convert pixel counts to comparable physical distances.
+[aliasing]
+角度欠采样可在高对比边缘外形成成组细线。远离边缘的均匀背景有利于观察它们的间距。|Sparse views can produce groups of fine lines beyond a high-contrast edge. Uniform background helps reveal their spacing.
+体模中的细丝可作为定位参照。沿细丝向周围查看，有时能在原本均匀的区域追到扇形细纹。|A thin wire provides a phantom landmark. Fan-like streaks may extend from it into otherwise uniform material.
+细纹横穿细小目标时可能模拟另一条边。应沿目标原有走行检查这条线是否延伸到目标之外。|A line crossing a small target may mimic an extra margin. Trace it to see whether it extends beyond the target.
+金属旁也可出现放射线。只有截图时，线束的规则程度不足以证明投影角度稀疏。|Metal can also produce rays. Regular spacing in a screenshot alone cannot establish angular undersampling.
+不同角度记录物体在不同方向的投影。角度间隔过大时，高对比细节的变化可能无法被充分采样。|Projections encode different directions. Large angular gaps can undersample changes associated with fine high-contrast structures.
+保持总曝光量而减少视角时，单角度计数与角度覆盖会同时变化。比较时应说明固定了哪项条件。|Reducing views at fixed total exposure changes both counts per view and angular sampling. State which condition was held constant.
+稀疏角度重建可借助先验约束抑制细纹。约束过强时，真实细线也可能被平滑。|Prior constraints can suppress sparse-view streaks. Strong constraints may also smooth real fine lines.
+可从完整投影中按已知角度抽取子集。比较同一边缘的扇形细纹时，应同时记录保留的角度分布。|Subsample known angles from a full acquisition. Record which views remain when comparing fans near a matched edge.
+[truncation]
+采集截断可使体表弧线突然终止，切缘附近还可能出现亮带。须结合实际采集边界判断缺失位置。|Truncation can interrupt a body contour and brighten the cut edge. Localize missing coverage against the acquisition boundary.
+手臂贴近躯干时，上臂外缘可能先超出采集范围。胸腹中心结构完整并不能证明外侧体壁全部入图。|Arms beside the torso can extend outside the scan field first. A complete central abdomen cannot establish lateral coverage.
+边界外的目标缺失和边界内的条带遮挡是两种局限。报告时可分别标明未采到和已采但看不清的区域。|Missing coverage and obscuration inside the boundary are distinct. Report unmeasured and poorly visible regions separately.
+显示裁剪也会截去皮肤线。若完整重建包含该段体表，预览图缺边不足以证明投影截断。|Display cropping can hide skin. A clipped preview cannot establish projection truncation when the full reconstruction contains that contour.
+物体越过测量范围时，部分角度的外侧投影不完整。边界处不连续的读数还可能影响重建内部。|Objects extending beyond the measured field leave incomplete outer projections in some views. Boundary discontinuities can affect interior reconstruction.
+重建视野决定输出范围，采集视野限制实际测量。扩大前者能显示已有数据，却不能补测缺失射线。|Reconstruction field sets output extent while scan field limits measurement. Enlarging the output can reveal existing data but cannot acquire missing rays.
+扩展视野可利用边缘信息估计外侧轮廓。若要定位体表标记，需核实其相对真实皮肤线的位置。|Extended fields may estimate outer contours from boundary data. Verify surface marker position against the actual skin outline.
+评价补全可采用原本完整的体模投影，先人为截去外侧部分。这样可将估算轮廓与完整参照逐点比较。|Artificially truncate complete phantom data. This allows pointwise comparison of estimated contours with a full reference.
+[windmill]
+风车状叶片围绕局部高对比边缘逐层转向。记录同一亮瓣的角度比单纯数某层的放射线更有辨识力。|Windmill blades turn around a local high-contrast edge across slices. Track a lobe angle to distinguish this behavior from isolated rays.
+在螺旋扫描的骨端附近，可选轮廓随高度快速变化的位置。逐层核对同一骨缘附近亮瓣与暗瓣的排列。|Near a bone end in helical CT, select a rapidly changing profile. Compare bright and dark lobes around the same margin across levels.
+叶片转向会使遮挡的位置逐层移动。某一层边界完整时，相邻层同一目标仍可能落入暗瓣。|Turning lobes shift the site of obscuration. A margin spared on one slice may lie in a dark lobe on the next.
+固定方向的星芒缺少旋转证据。只有一张横断面时，局部放射状外观仍有多种解释。|A fixed starburst lacks evidence of rotation. A single axial pattern permits several explanations.
+螺旋采集在不同角度经过不同高度。纵向变化很快的结构在插值时可能出现相位相关的重建误差。|Helical views sample different heights. Interpolation near rapidly changing structures can introduce phase-dependent errors.
+改变螺距会改变相邻旋转的纵向采样位置。实际叶片强弱还取决于准直和重建方式。|Pitch affects longitudinal sampling between rotations. Blade prominence also depends on collimation and reconstruction.
+增加纵向平滑可以减轻部分叶片，同时拓宽薄结构。比较处理结果时还要看目标本身的纵向边缘。|Longitudinal smoothing may suppress lobes while broadening thin structures. Review the target along the scan axis as well.
+跨序列比较叶片方向时需对齐层位并统一翻层顺序。反向浏览会改变观察到的旋转方向。|Match levels and scrolling order across series. Reversing slice order reverses the apparent rotation.
+[stair_step]
+连续斜面在重组图上可分成短平台。记录台阶的高度和重复间距，有助于区别均匀采样与局部错接。|An oblique surface may break into short plateaus. Step height and spacing help distinguish regular sampling from local misalignment.
+冠脉曲面图上的单处跳变可回到原始层面定位。检查附近其他血管是否也在同一数据段交界处偏移。|Localize an isolated coronary jump on the source slices. Check whether nearby vessels also shift at the same slab junction.
+轮廓的大体走向可以保留，局部曲率却已失真。评价斜面时应区分连续追踪和精确描绘形状。|Overall course may be preserved despite distorted local curvature. Distinguish tracing a surface from defining its precise shape.
+最近邻放大也可显示锯齿。若恢复原始比例后轮廓平滑，需先排查显示采样的影响。|Nearest-neighbor enlargement can show jagged edges. If the native display is smooth, check display sampling first.
+重组斜面由一系列离散位置构成。层间移动距离较大时，轮廓可能沿扫描轴呈逐级偏移。|Reformatted oblique surfaces draw on discrete positions. Large shifts between slices can produce steps along the scan axis.
+减小层间距可使重组轮廓采样更密。若层厚仍大，纵向分辨率的改善仍有限。|A shorter interval samples the reformatted contour more densely. Thick sections can still limit longitudinal resolution.
+分段配准可减小交界位置差。若不同心搏间血管形状也改变，整段平移后仍可留下局部折角。|Slab alignment can reduce junction offsets. Changes in vessel shape between beats can leave a kink after simple translation.
+检查台阶校正时应同时比较接缝两侧的分支。平滑接缝若伴分支错接，局部连续性仍不可靠。|Check branches on both sides of a corrected seam. A smooth seam with misjoined branches still has unreliable continuity.
+[zebra]
+斑马纹表现为重复的明暗起伏。跨越条带的真实边缘有时保持连续，条带间距与边缘位置可分别观察。|Zebra patterns show repeated intensity variation. Real contours may remain continuous, so assess band spacing and edge position separately.
+在冠状位重组图上可比较中央与外周的平滑区域。离轴区域的周期纹理有时更明显。|Compare smooth central and peripheral areas on a coronal reformation. Periodic texture may be more visible away from the axis.
+明暗带可能削弱微小灰度差，即使器官外形仍然清楚。应指定条带经过的低对比目标。|Bands may mask subtle differences despite a sharp organ outline. Specify the low-contrast target crossed by the bands.
+单层轴位图只覆盖有限高度。判断纵向周期性需要多个层面的信息或明确方向的重组图。|One axial section spans limited height. Longitudinal periodicity requires multiple levels or an oriented reformation.
+螺旋重建的采样和插值权重可随高度改变。纵向噪声起伏经投影显示后可能形成重复亮暗带。|Helical sampling and interpolation weights can vary with height. Longitudinal noise variation may appear as bands on projection.
+最大密度投影倾向保留局部高值。改变投影厚度时，噪声峰值对条带外观的影响也可能变化。|Maximum intensity projection selects high values. Slab thickness can change how noise peaks affect band appearance.
+纵向平滑可能压低周期起伏，同时减弱薄层细节。应在相同重组方向下比较小结构。|Longitudinal smoothing may reduce periodic variation while attenuating thin detail. Compare small structures in matched planes.
+在固定离轴距离上逐层记录均值和标准差。即便均值近似稳定，噪声幅度仍可能周期性起伏。|Measure mean and standard deviation at fixed radial distance across slices. Noise magnitude can oscillate even with stable means.

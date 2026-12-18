@@ -1,0 +1,67 @@
+0 1|追踪线影时要区分从单处向外散开与在两处金属间形成连续暗带。|Trace whether lines fan from one point or form a continuous shadow between implants.
+0 2|牙弓上多个起点能细化条纹的来源，单个金属边缘也能产生放射线。|Multiple origins on the dental arch refine attribution beyond a single metal fan.
+0 3|长线的外伸距离和校正后贴附钉体的新暗弧应分开判断。|Separate the reach of rays from a new arc against a corrected screw margin.
+0 10|金属和浓碘都能产生线束，关键在于起点属于植入物还是静脉腔。|Both metal and dense iodine can yield rays. Identify hardware or a venous lumen at the origin.
+0 14|一处金属边缘能定位线束起点，厚路径上的低计数还需要方向性证据。|A metal edge anchors a bundle. Low counts along a thick path need directional evidence.
+0 16|沿金属边缘增宽与从边缘向远处放射是两种空间特征。|Widening along a dense edge and rays leaving it have distinct spatial extents.
+0 18|金属条纹和稀疏角度细线外观可重叠，需核实材料及视角覆盖。|Metal and sparse-view streaks can overlap. Verify material and angular coverage.
+0 20|区别固定起点和逐层转向的叶片需要连续层面。|Consecutive slices distinguish rays at an implant from progressively turning lobes.
+1 3|两端连接的阴影与紧贴单个部件的新月形暗隙需要不同参照。|A two-ended shadow and a new crescent against one component require different references.
+1 8|横向暗带的两端可能分别是金属或厚骨，灰度本身不足以区分材料。|A transverse band may terminate at hardware or bone. Intensity alone cannot identify the material.
+1 9|局限于两个端点的暗带与多方向的宽中央低谷具有不同范围。|A shadow between two endpoints differs from a broad trough across several diameters.
+1 14|观察暗带是否连接金属，并独立检查带内有无方向性粗颗粒。|Check metal endpoints separately from directional grain inside a band.
+1 19|桥接阴影需要在内部找到两端，截断还需核对物体与采集边界。|Locate both internal endpoints for bridging and check the scan boundary for truncation.
+2 7|牙冠发出的直线可越过咽壁，吞咽相关重影则复制局部轮廓。|Dental rays may cross the pharynx. Swallowing-related ghosts repeat local outlines.
+2 10|颈部增强图上的线束可分别追至牙列与强化静脉。|Neck streaks can be traced separately to dental material and enhanced veins.
+2 17|口内交叉线条可遮住清晰边界，边缘模糊则表现为过渡带展宽。|Crossing oral lines can hide an edge, whereas blur widens the transition.
+2 4|多处牙冠发出的交叉线与多个结构同向重复的轮廓需分别追踪。|Trace intersecting rays from crowns separately from aligned copies of several structures.
+3 11|螺钉周缘与扫描旋转中心是判读圆弧时两个不同的坐标参照。|A screw margin and the scanner rotation center give different references for an arc.
+3 15|校正开关和层厚都可改变钉周薄暗边，需要各自匹配的对照。|Correction settings and thickness can both alter a thin rim. Match each factor separately.
+3 16|新增透亮带与亮区扩张的灰度方向不同，均应回到匹配重建核对。|New lucency and bright expansion have opposite intensity signs. Check matched reconstructions.
+3 17|校正图上的局部暗缝要与普遍变宽的灰度过渡分开。|Separate a new focal cleft from generally broadened transitions.
+4 5|多个固定骨缘一起重复和膈顶附近的跨层错位提示不同的运动范围。|Duplication of multiple bones and displacement at the diaphragm suggest different motion extents.
+4 6|胸壁是否也出现副本有助于确定重影局限于心旁还是分布更广。|Chest wall copies help determine whether ghosting extends beyond the heart.
+4 7|颈椎与咽壁是否同步重复可用于区分整体运动和局部动作。|Check whether spine and pharynx duplicate together to distinguish bulk from local motion.
+4 15|位移副本需核对运动范围，层内混合需核对层厚和组织占比。|For displaced copies check motion extent. For voxel mixing check thickness and tissue fraction.
+4 17|分离副轮廓与连续宽过渡可分别出现，也可能随平滑程度互相混淆。|Separate secondary outlines and broad transitions can become difficult to distinguish after smoothing.
+4 21|横断面内的双轮廓与纵向重组的台阶应在各自平面内核实。|Verify axial duplication and longitudinal steps in their respective planes.
+5 6|对照膈顶和心缘的运动范围时，应允许呼吸和搏动同时参与。|Compare the diaphragm and heart while allowing for both breathing and pulsation.
+5 15|肺底厚层的界面混合与呼吸时的层间跳变需要不同的层面对照。|Basal averaging and respiratory jumps need different slice comparisons.
+5 21|台阶是形态描述，呼吸是可能的成因之一，还需检查采集接缝。|A step describes shape. Breathing is one possible cause, and slab seams merit inspection.
+5 22|肺底错位改变轮廓位置，斑马纹更关注背景亮度的重复起伏。|Basal displacement changes position. Zebra patterns concern repeated background variation.
+6 10|心旁短弧的时相变化和强化静脉外伸的直线应独立定位。|Localize phase-dependent cardiac arcs separately from straight rays leaving an enhanced vein.
+6 11|随心动改变的局部弧影与固定在扫描坐标的圆纹需要不同参照。|A phase-dependent arc and a scanner-fixed circle require different coordinates.
+6 16|冠脉拖尾和钙化膨胀都可影响管腔，分辨时应分别控制相位和空间分辨率。|Control phase and spatial resolution separately for coronary trailing and calcium blooming.
+6 17|心缘发虚既可能反映局部运动，也可能受全局分辨率限制。|An indistinct cardiac edge can reflect local motion or a global resolution limit.
+6 21|同一相位内的拖尾与不同心搏接缝的突跳可分别影响血管。|Within-phase trailing and jumps between heartbeats may affect vessels separately.
+7 15|咽壁厚层混合和短时动作都能使边缘不清，层厚与动作时间要分别核实。|Check thickness and timing separately for pharyngeal averaging and brief movement.
+7 17|孤立的咽部模糊缺乏动作特异性，需要骨缘或其他界面作对照。|Isolated pharyngeal blur is nonspecific. Compare bone or other interfaces.
+8 9|双骨间阴影与均质圆柱体的中央低谷可涉及相近物理过程，空间分布不同。|Interosseous shading and phantom cupping may share physics despite different spatial distributions.
+8 10|厚骨和浓碘都可能引起暗带，需确认射线路径经过哪类高衰减结构。|Dense bone and iodine can both cause shadows. Check the attenuating structure along the path.
+8 14|平缓的骨间阴影与粗糙噪声束可以叠加，均值变化和局部波动应分开看。|Smooth shading and coarse streaks can overlap. Inspect mean shift and variability separately.
+8 18|骨缘附近的扇形细纹与两端对准骨质的宽暗带有不同的宽度和方向。|Fine fans near bone and broad interosseous bands differ in width and orientation.
+9 11|宽中央低谷和单个窄环在径向曲线上的宽度不同。|A central trough and a single ring differ in radial width.
+9 12|多重窄峰可叠加在杯状背景上，去除缓慢趋势后仍需复核峰位。|Narrow peaks may overlay cupping. Recheck their locations after accounting for the slow trend.
+9 13|均匀体模中应区分测区均值的系统差异与测区内部的随机波动。|Distinguish systematic regional means from random variation within a uniform phantom region.
+9 19|中央偏低和周边增亮都需要核对体模是否完整落入采集范围。|Check full phantom coverage when interpreting central depression or peripheral brightening.
+10 14|上胸部可同时出现短程静脉条纹与横过肩带的噪声束。|Short perivenous rays can coexist with trans-shoulder noise.
+10 16|血管腔外的长线需沿线找起点，局部亮区扩张需测量边缘位置。|Trace the origin of extravascular lines and measure local expansion at the margin.
+11 12|按独立半径区分单环和多环，同半径断开的弧段不能重复计数。|Count distinct radii. Disconnected arcs on the same circle should count once.
+11 13|圆周固定的细纹与缺乏固定位置的颗粒可用跨层复现性区分。|Check recurrence across slices for a fixed circle amid variable grain.
+11 19|采集边缘的弧形增亮和内部固定圆纹需要体表位置作参照。|Use the body contour to separate peripheral truncation brightening from an internal fixed ring.
+12 13|同心纹理有固定径向次序，随机起伏一般不重复同一组半径。|Concentric texture has a radial order that random fluctuations seldom repeat.
+12 22|同心纹理的间距沿半径测量，纵向明暗带的间距沿扫描轴测量。|Measure concentric spacing radially and longitudinal band spacing along the scan axis.
+13 14|两种外观都可含粗颗粒，方向集中程度提供额外线索。|Both patterns can be grainy. Directional concentration provides another clue.
+13 17|噪声影响背景起伏，模糊影响边界过渡，平滑可能同时改变两者。|Noise affects background variation and blur affects transitions. Smoothing can alter both.
+13 22|单层颗粒的粗细与跨层噪声幅度的周期性属于不同观察尺度。|Grain within a slice and periodic noise variation across slices occur at different scales.
+14 18|方向性线纹可能涉及计数不足或视角不足，需核对透射和角度记录。|Directional lines may reflect low counts or few views. Check transmission and angular records.
+14 19|大横径既影响穿透也影响覆盖，应分开检查低计数路径和缺失边界。|Large width affects penetration and coverage. Check low-count paths and missing boundaries separately.
+15 16|体素混合可参与亮区膨胀，前者描述机制，后者描述亮缘扩展。|Voxel mixing can contribute to blooming. One describes a mechanism and the other bright-edge expansion.
+15 17|改变层厚和改变平面内锐度是检查边界展宽的两种对照。|Section thickness and in-plane sharpness provide two controls for edge broadening.
+15 21|层内平均与层间离散采样都能改变斜面外观，需要区分层厚和间隔。|Averaging and discrete sampling affect oblique surfaces. Separate thickness from interval.
+16 17|高密度向腔内扩展与普遍锐度下降可共享分辨率因素。|Inward bright spread and general loss of sharpness may share resolution limits.
+18 20|角向稀疏和纵向混叠均可产生细线，后者需观察叶片跨层转向。|Angular sparsity and longitudinal aliasing can yield fine rays. Check for turning lobes across slices.
+18 21|扇形细线与重组图上的平台分别提示核查角度采样与层间采样。|Fans and reformatted plateaus warrant checks of angular and slice sampling respectively.
+20 21|轴位叶片随层面转向和重组轮廓逐级错位呈现不同的纵向变化。|Turning axial lobes and stepped reformatted margins show different longitudinal behavior.
+20 22|局部叶片围绕高对比结构变化，较宽明暗带可越过多个结构。|Local lobes vary around a dense edge. Broad bands may traverse multiple structures.
+21 22|纵向重组中，轮廓位置跳变和背景灰度起伏应分别追踪。|Track contour jumps and background modulation separately on longitudinal reformats.

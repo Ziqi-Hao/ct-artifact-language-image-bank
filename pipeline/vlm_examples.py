@@ -11,6 +11,9 @@ REVIEW_ROLES = {"algorithm": "校正算法", "protocol": "实验与采集设置"
 STUDY_BASES = {"method": "方法", "result": "报告结果", "inference": "原理推断", "proposal": "建议验证"}
 CLASS_FOCUS = {"site": "部位与形态", "diff": "鉴别与反例", "mixed": "多伪影并存",
                "post": "校正前后", "param": "参数与机制"}
+PASSAGE_SETS = {"core": {"literature_synthesis","authored_passage"},
+                "new": {"authored_passage","qa_to_prose","scenario_note","composed_comparison"},
+                "scenarios": {"scenario_note","composed_comparison"}}
 
 
 def as_example(row, lang="zh"):
@@ -29,8 +32,10 @@ def as_example(row, lang="zh"):
     ]}
 
 
-def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None, bases=None, focus=None):
+def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None, bases=None,
+             focus=None, collection=None, aspect=None, one_per_family=False):
     source = "vqa.jsonl" if mode == "vqa" else "text.jsonl"
+    seen = set()
     with (root / source).open(encoding="utf8") as stream:
         for line in stream:
             row = json.loads(line)
@@ -40,7 +45,12 @@ def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, rol
                 continue
             if origin and row.get("origin") != origin:
                 continue
-            task = row.get("classification", {})
+            passage = row.get("passage", {})
+            if collection and row.get("origin") not in PASSAGE_SETS[collection]:
+                continue
+            if aspect and passage.get("focus") != aspect:
+                continue
+            task = row.get("classification", passage)
             if topic and topic not in task.get("topics", [row.get("topic_id")]):
                 continue
             if focus and task.get("focus") != focus:
@@ -51,6 +61,11 @@ def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, rol
                 continue
             if mode == "vqa" and not (root / row["image"]).is_file():
                 raise FileNotFoundError(row["image"])
+            if one_per_family:
+                family = passage.get("family",row["id"])
+                if family in seen:
+                    continue
+                seen.add(family)
             yield as_example(row, lang)
 
 
@@ -59,17 +74,24 @@ def main():
     parser.add_argument("mode", choices=["qa", "passage", "vqa"])
     parser.add_argument("--lang", choices=["zh", "en"], default="zh")
     parser.add_argument("--root", type=Path, default=DATA)
-    parser.add_argument("--kind", help="For example, classification, study, reduction or evidence")
+    parser.add_argument("--kind", help="For example, lesson, distinction, classification or study")
     parser.add_argument("--origin", help="For example, literature_qa or authored_scenario")
     parser.add_argument("--topic", help="Match a topic in any position, including secondary findings")
     parser.add_argument("--focus", choices=CLASS_FOCUS, help="Select one classification exercise type")
+    parser.add_argument("--collection", choices=PASSAGE_SETS, help="Passages only. Core includes original and new lessons.")
+    parser.add_argument("--aspect", help="Passage focus, e.g. physics, post, evidence or anchors")
+    parser.add_argument("--one-per-family", action="store_true", help="First matching passage per family, in file order")
     parser.add_argument("--role", choices=REVIEW_ROLES, help="Filter correction QA by its teaching purpose")
     parser.add_argument("--basis", nargs="+", choices=STUDY_BASES,
                         help="Accept any listed evidence basis, e.g. --basis method result")
     parser.add_argument("--out", type=Path, help="New UTF-8 JSONL path. Default: show one record.")
     args = parser.parse_args()
+    if args.mode != "passage" and (args.collection or args.aspect or args.one_per_family):
+        parser.error("Use passage for --collection, --aspect or --one-per-family")
+    if args.mode != "qa" and (args.focus or args.role or args.basis):
+        parser.error("Use qa for --focus, --role or --basis")
     rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic, args.role,
-                    args.basis, args.focus)
+                    args.basis, args.focus, args.collection, args.aspect, args.one_per_family)
     selected = list(rows)
     if not selected:
         parser.error("No matching records")

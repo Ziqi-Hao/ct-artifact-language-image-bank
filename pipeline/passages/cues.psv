@@ -1,0 +1,23 @@
+metal_star|植入物与放射线的交点|where the rays meet the implant
+metal_bridge|暗带两端的材料|the materials at both ends of the band
+metal_dental|牙弓上的线束起点|the streak origins on the dental arch
+mar_lucency|暗隙在常规重建中的对应位置|the corresponding site on conventional reconstruction
+motion_double|不同轮廓的副本方向|the direction of copies across structures
+motion_breath|肺底与膈顶的层间连续性|continuity across the lung bases and diaphragm
+motion_cardiac|心旁轮廓的时相变化|cardiac contour changes across phases
+motion_swallow|咽壁相对颈椎的位移|pharyngeal displacement relative to the spine
+bone_band|阴影与厚骨连线的关系|alignment of the shadow with dense bones
+cupping|均质体模的中心至外周趋势|the center-to-edge trend in a uniform phantom
+contrast_streak|条纹与强化静脉的连接|the connection of streaks to an enhanced vein
+ring_single|单圈相对旋转轴的半径|the ring radius about the rotation axis
+ring_multiple|多个环纹是否共用圆心|whether the rings share a center
+quantum_mottle|均匀区颗粒的方向性|the directionality of grain in uniform areas
+photon_starvation|粗纹与高衰减路径的对应关系|alignment of coarse streaks with high attenuation paths
+partial_volume|同一目标对层厚变化的响应|the response of the same target to section thickness
+blooming|亮缘向管腔内扩展的宽度|the inward extent of the bright margin
+edge_blur|垂直于边缘的过渡宽度|the transition width normal to the edge
+aliasing|高对比边缘外的细线间距|fine line spacing beyond a high-contrast edge
+truncation|体表和采集范围的相对位置|body position relative to the scan field
+windmill|同一局部亮瓣逐层转向的顺序|the order of lobe rotation across slices
+stair_step|轮廓突跳与层间位置的对应关系|the levels of contour jumps
+zebra|背景沿扫描轴的明暗周期|the longitudinal period of background bands

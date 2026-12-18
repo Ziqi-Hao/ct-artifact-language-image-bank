@@ -4,7 +4,7 @@
 
 若首项任务是**看图判断伪影类别**，核心监督应来自图像和经核对的类别。文字 QA 适合教模型用词、辨别相似表现和表达证据不足。学会读一段已经描述了条纹的文字，不能证明模型能从像素里找到条纹。
 
-- **生成式 VLM** 可用「原图＋问题 → 简短答案」练习视觉问答，用纯文字 QA 辅助指令训练。监督微调时只计算助手回答部分的损失。保留 92 段原理短文作为检索和编题资料，小规模起步时可先不做继续预训练。
+- **生成式 VLM** 可用「原图＋问题 → 简短答案」练习视觉问答，用纯文字 QA 辅助指令训练。监督微调时只计算助手回答部分的损失。可先从 276 段核心短文选材，作为检索、编题和文本消融的起点。只有视觉模块参与更新时，无图文本通常无法直接训练该模块。
 - **图像分类器** 优先准备同一标注规范下的图像和类别。若一张图有多个伪影，应明确多标签规则，未确认的类别不能直接填阴性。若一个 Figure 有多个对照面板，先标明评估面板再按图像单位训练。
 - **CLIP 类双编码器** 可把经过筛选的可见形态描述用作类别提示词，与图像嵌入比较。纯文字问答缺少视觉输入，无法独立提供图文对齐监督。
 
@@ -16,6 +16,11 @@
 
 ```sh
 python vlm_examples.py passage --topic metal_dental
+python vlm_examples.py passage --collection core --out core_zh.jsonl
+python vlm_examples.py passage --kind lesson --lang en --out lessons_en.jsonl
+python vlm_examples.py passage --collection new --one-per-family --out reduced_zh.jsonl
+python vlm_examples.py passage --kind distinction --topic motion_breath --aspect anchors
+python vlm_examples.py passage --kind finding --aspect post --topic mar_lucency
 python vlm_examples.py qa --kind classification --out classification_zh.jsonl
 python vlm_examples.py qa --focus diff --lang en
 python vlm_examples.py qa --focus mixed --topic mar_lucency
@@ -57,7 +62,36 @@ python vlm_examples.py vqa
 
 脚本输出通用示例。图像路径以原始 JSONL 所在目录为基准。接入实际模型时用对应的图像处理器和对话模板编码，按照模板处理图像占位符。推理时只送用户消息，助手回答只用于监督或评分。避免将 `text.jsonl` 的整行直接当提示词，问答行的 `text` 已经合并了题目和答案。
 
-## 文本的生成与追溯
+## 新增短文如何生成
+
+当前共有 3000 条纯文本，含 2092 段短文和 908 道问答。以下集合相互重叠。命令中的 `--out` 会导出面向模型的文本，来源与分组保存在原始 JSONL 中，先完成分组再导出。
+
+| 选择条件 | 段数 | 适用场景 |
+|---|---:|---|
+| `passage --collection core` | 276 | 92 段原有短文和 184 段新编短文，含原有的教学示例 |
+| `passage --kind lesson` | 184 | 只读新编的知识归纳与质控建议 |
+| `passage --collection new` | 2000 | 所有新增段落，含下述改写及衍生情境 |
+| `passage --collection new --one-per-family` | 1013 | 每个新增练习组按文件顺序取首段，适合快速检查，仍有共享句子 |
+| `passage --collection scenarios` | 1655 | 观察、对照、并存与辨析练习 |
+
+在仓库中运行 `python pipeline/build_passages.py`，脚本读取原有 1000 条记录、历史双语观察库和 `pipeline/passages/` 的编写材料，重建新增部分。首次发布时前 1000 条及图像问答均保持原样。中文和英文以同一条记录为单位。短文第一行是索引主题，第二行是正文。主题可以是候选类别、反例或辨析的一方，不能直接作为阳性标签。
+
+| 类型 | 生成与复核方法 |
+|---|---|
+| `lesson` | 每主题 8 段，依据旧库引文归纳。形态、部位、局部影响、证据边界和物理机制可按 `--aspect shape / location / impact / ambiguity / physics` 分别选择。参数、校正和验证分别用 `parameter`、`correction`、`validation`。 |
+| `context` | 161 道旧题改写为小标题加陈述。原理推断 78 段、原题归纳 45 段、文献方法 21 段、评估建议 11 段和文献结果 6 段。保留原题的适用条件与证据层级。 |
+| `finding` | 每主题 19 条，使用已有观察材料、部位题、鉴别题与处理前后题。术语题同时保留口语和专业描述。 |
+| `contrast` | 每主题 17 条，将两个独立教学例并列，比较证据、局部显示、处理效果或解剖位置。甲乙两例之间没有随访关系。 |
+| `joint` | 58 条来自多表现题，300 条来自历史库预设组合。后者的 `passage.archive_id` 指向仓库的 `data/v2/ct_qc_bilingual.jsonl`。两种表现可以共同存在，不能由组合推断发生率。 |
+| `distinction` | 67 组主题对照各 7 段，分别比较定位、部位、可见性、证据不足、反例、机制和复核。两段并列描述按独立情境理解。 |
+
+**逐条溯源**。例如 `metal_dental.finding017` 的 `passage.reference_ids` 指向 `metal_dental.post01`，原题给出假设的校正前后所见、`classification.change` 与原理依据。教学例中的条纹数量和部位由编写者设定，不能作为论文观测值引用。查找原始材料用完整 ID，Excel 同主题的引用省略主题前缀。蓝字打开主要参考资料，其余资料在 JSONL 的 `sources`。
+
+**防止泄漏**。新增段落通过 `passage.topics` 标明相关主题，`passage.basis` 标明证据性质，`passage.family` 连接同组练习，`passage.authored_units` 标示共用的编写材料。以原始题、教学场景或论文为单位先选定独立测试集，再剔除引用任何留出材料的训练段落。检查直接和间接引用、共用短文、原始 `seed_family`、双语版本及论文 URL。只按 `family` 去重仍可能让同一原句进入两侧。对于组合数据，如果无法安全切分，可只作训练候选，并用外部独立图像进行最终评价。
+
+**建议的首轮实验**。先用经审核的图像与标签建立基线，再分别加入核心短文、纯文本 QA 以及两者的组合。控制视觉样本曝光、优化步数和可训练模块，尽量匹配文本 token。对照结果决定是否采样衍生练习。文件里的数量比例不规定训练权重。
+
+## 原有文本的生成与追溯
 
 - 92 条 `literature_synthesis` 保留原有中英文短文。短文的 `text` 含标题与正文。
 - 344 条 `literature_qa` 由 184 道基础题和 160 道研究拓展题组成。基础题覆盖 `parameter`、`anatomy`、`differential`、`reduction`，新增题用 `kind=study`。题目和答案按论文与成像原理编写。

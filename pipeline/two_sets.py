@@ -1,10 +1,12 @@
 """Check the two curated JSONL files, their Excel view and the portable ZIP."""
 import argparse
 import zipfile
+from pathlib import Path
 from collections import Counter
 from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
 from vlm_examples import examples, REVIEW_ROLES, STUDY_BASES, CLASS_FOCUS
+from build_passages import make as make_passages
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
 KINDS = ("mechanism", "conditions", "visibility", "example")
@@ -18,8 +20,8 @@ INPUTS = {"projection", "paired", "phantom", "multiphase", "image", "reconstruct
           "spectral", "position", "motion", "hybrid", "hardware"}
 
 
-def check_workbook(qa, texts):
-    with zipfile.ZipFile(BANK / "CT_VLM.xlsx") as book:
+def check_workbook(qa, texts, workbook):
+    with zipfile.ZipFile(workbook) as book:
         assert book.testzip() is None
         xml = lambda name: ET.fromstring(book.read("xl/" + name + ".xml"))
         names = [node.get("name") for node in xml("workbook").find("{*}sheets")]
@@ -37,7 +39,7 @@ def check_workbook(qa, texts):
                     assert formula.startswith('HYPERLINK("') and val and "#REF!" not in formula
                     links[pos] = formula.split('"')[1]
             topics = list(dict.fromkeys(t["topic_id"] for t in texts))
-            assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 3 * len(topics))
+            assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 5 * len(topics)), len(links)
             if n == 2:
                 counts = Counter(t["topic_id"] for t in texts if t["format"] == "qa")
                 layout = {}
@@ -46,6 +48,14 @@ def check_workbook(qa, texts):
                     layout[topic] = (5 + 2 * index, header)
                     header += counts[topic] + 1
                 positions = Counter()
+                read_positions = {}
+                for topic in topics:
+                    n_items = sum(1 for t in texts if "passage" in t and t["topic_id"] == topic)
+                    read_positions[topic] = header + 1
+                    i = layout[topic][0]
+                    assert links[f"A{i}"] == f"#'伪影知识'!A{header}"
+                    assert links[f"A{header}"] == f"#'伪影知识'!A{i}"
+                    header += 1 + n_items
             for offset, rec in enumerate(records):
                 if n == 1:
                     i = 5 + offset
@@ -59,11 +69,19 @@ def check_workbook(qa, texts):
                     i, header = layout[topic]
                     part = positions[topic]
                     positions[topic] += 1
-                    assert cells[f"A{i}"] == rec["type"]
+                    assert cells[f"A{i}"] == rec["type"] + "  ↓"
                     assert cells[f"A{i+1}"] == f"查看 {counts[topic]} 道题 ↓"
                     assert links[f"A{i+1}"] == f"#'伪影知识'!A{header}"
                     assert links[f"A{header}"] == f"#'伪影知识'!A{i}"
-                    if part < len(KINDS):
+                    if "passage" in rec:
+                        row = read_positions[topic]
+                        read_positions[topic] += 1
+                        assert cells[f"A{row}"].endswith(rec["id"]), rec["id"]
+                        assert cells[f"C{row}"] == rec["text"].split("\n")[1], rec["id"]
+                        for key in rec["passage"]["reference_ids"]:
+                            assert key.removeprefix(topic+".") in cells[f"G{row}"], (rec["id"],key)
+                        link = f"I{row}"
+                    elif part < len(KINDS):
                         col = "CEGI"[part]
                         assert cells[f"{col}{i}"] == rec["text"].split("\n")[1], rec["id"]
                         link = f"{col}{i+1}"
@@ -208,7 +226,24 @@ def check_records(qa, texts):
         assert sha(BANK / path) == digest, path
     topics = list(dict.fromkeys(t["topic_id"] for t in texts))
     assert set(topics) == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
-    assert len(texts) == len({t["id"] for t in texts}) == 1000
+    assert len(texts) == len({t["id"] for t in texts}) == 3000
+    original, added = texts[:1000], texts[1000:]
+    assert added == make_passages(original)
+    assert Counter(t["kind"] for t in added) == dict(lesson=184,context=161,finding=437,
+        distinction=469,contrast=391,joint=358)
+    for t in added:
+        p = t["passage"]
+        assert t["format"] == "passage" and "question" not in t and "answer" not in t
+        assert p["topics"][0] == t["topic_id"] and set(p["topics"]) <= set(topics)
+        assert p["reference_ids"] and p["family"] and p["basis"]
+        assert p["basis"] != "teaching" or t["teaching_example"]
+    for col, count in [("new",2000),("core",276),("scenarios",1655)]:
+        assert len(list(examples("passage", root=BANK, collection=col))) == count
+    assert len(list(examples("passage", root=BANK, collection="new", one_per_family=True))) == len(
+        {x["passage"]["family"] for x in added})
+    for topic in topics:
+        chosen = [r["text_en"] for r in added if topic in r["passage"]["topics"]]
+        assert [r["text"] for r in examples("passage","en",BANK,topic=topic,collection="new")] == chosen
     check_classification(texts, topics)
     order = []
     for topic in topics:
@@ -217,13 +252,13 @@ def check_records(qa, texts):
         size = sum(t["topic_id"] == topic and t["kind"] == "classification" for t in texts)
         kinds = TOPIC_START + ("study",) * len(study) + ("classification",) * size + SCENARIOS
         order.extend((topic, k) for k in kinds)
-    assert [(r["topic_id"], r["kind"]) for r in texts] == order
+    assert [(r["topic_id"], r["kind"]) for r in original] == order
     assert len({s["url"] for r in texts for s in r["sources"]}) == 69
     originals = {r["id"]: r for r in lines(ROOT / "data/v2/authored.jsonl")}
     assert {t["seed_id"] for t in texts if "seed_id" in t} == set(originals)
     passages = {r["id"]: r for r in texts if r["format"] == "passage"}
     questions = [r for r in texts if r["format"] == "qa"]
-    assert len(passages) == 92 and len(questions) == 908
+    assert len(passages) == 2092 and len(questions) == 908
     assert Counter(x["origin"] for x in questions) == {
         "literature_qa": 344, "authored_scenario": 230, "authored_classification": 334}
     assert Counter(t["answer"].split("。")[0] for t in questions if t["kind"] == "evidence") == {
@@ -253,7 +288,9 @@ def check_records(qa, texts):
             first, second = t["text" + suffix].split("\n")
             assert first.strip() and second.strip()
             if t["format"] == "passage":
-                assert first == t["type"+suffix] and t["kind"] in KINDS
+                assert first == t["type"+suffix] and (t["kind"] in KINDS or "passage" in t)
+                if "passage" in t:
+                    assert not any(sign in second for sign in ("？","?","\ufffd")), t["id"]
             else:
                 assert first == t["question"+suffix] and second == t["answer"+suffix]
                 assert second.casefold() not in first.casefold(), t["id"]
@@ -274,12 +311,12 @@ def check_records(qa, texts):
     return papers, images
 
 
-def verify_two_sets(pack=False):
+def verify_two_sets(pack=False, workbook=BANK / "CT_VLM.xlsx"):
     if not __debug__:
         raise RuntimeError("Run without -O to enable all assertions")
     qa, texts = (lines(BANK / name) for name in ("vqa.jsonl", "text.jsonl"))
     papers, images = check_records(qa, texts)
-    check_workbook(qa, texts)
+    check_workbook(qa, texts, workbook)
     sections = rd(BANK / "ATTRIBUTION.md").split("### ")[1:]
     credits = [part for part in sections if part[:4] in papers]
     assert {part[:4] for part in credits} == papers
@@ -288,7 +325,8 @@ def verify_two_sets(pack=False):
             "尚待专业复核。每道题的原图链接或文献入口、图号、面板、许可和文件校验值见 vqa.jsonl 的 source。"
             "文字参考文献见 text.jsonl 的 sources。标为 teaching_example=true 的情境和演算用来解释原理，"
             "不代表新增患者或实测数据。\n\n")
-    files = {p: (BANK / p).read_bytes() for p in ("CT_VLM.xlsx", "vqa.jsonl", "text.jsonl", *images)}
+    files = {p: (BANK / p).read_bytes() for p in ("vqa.jsonl", "text.jsonl", *images)}
+    files["CT_VLM.xlsx"] = workbook.read_bytes()
     files["ATTRIBUTION.md"] = (note + "".join("### " + x for x in credits)).encode("utf8")
     files["vlm_examples.py"] = (ROOT / "pipeline/vlm_examples.py").read_bytes()
     files["VLM_FORMATS.md"] = (ROOT / "docs/VLM_FORMATS.md").read_bytes()
@@ -309,4 +347,6 @@ def verify_two_sets(pack=False):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pack", action="store_true", help="rebuild the portable ZIP before checking it")
-    verify_two_sets(parser.parse_args().pack)
+    parser.add_argument("--workbook",type=Path,default=BANK/"CT_VLM.xlsx",help="Check a separately built workbook")
+    args = parser.parse_args()
+    verify_two_sets(args.pack,args.workbook)
