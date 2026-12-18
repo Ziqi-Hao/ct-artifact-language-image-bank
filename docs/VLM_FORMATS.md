@@ -16,6 +16,10 @@
 
 ```sh
 python vlm_examples.py passage --topic metal_dental
+python vlm_examples.py qa --kind classification --out classification_zh.jsonl
+python vlm_examples.py qa --focus diff --lang en
+python vlm_examples.py qa --focus mixed --topic mar_lucency
+python vlm_examples.py qa --focus post --out comparison_zh.jsonl
 python vlm_examples.py qa --role algorithm
 python vlm_examples.py qa --role validation --lang en
 python vlm_examples.py qa --kind reduction --out reduction_zh.jsonl
@@ -58,7 +62,28 @@ python vlm_examples.py vqa
 - 92 条 `literature_synthesis` 保留原有中英文短文。短文的 `text` 含标题与正文。
 - 344 条 `literature_qa` 由 184 道基础题和 160 道研究拓展题组成。基础题覆盖 `parameter`、`anatomy`、`differential`、`reduction`，新增题用 `kind=study`。题目和答案按论文与成像原理编写。
 - 230 条 `authored_scenario` 使用项目原有的 230 条双语描述编题。按 `seed_id` 可在仓库的 `data/v2/authored.jsonl` 回查原句，按 `reference_id` 在同一文本文件回查有关原理。包括 46 道表现识别、69 道证据判断、23 道术语改写、23 道复核题和 69 道局部影响题。证据判断的支持、不支持和证据不足各 23 道。
+- 334 条 `authored_classification` 根据伪影原理、成像条件和对照关系另行编写。每题以 `reference_ids` 指向同库的观察方法或原理段落，按 `sources` 和 `source_note` 回查文献。42 项资料用于支持基础原理。描述中的部位组合、模拟数值、结果和处理前后差异是教学设定。
 - `teaching_example=true` 标明编写的情境或假设演算。参考论文为原理提供依据，情境不代表论文患者。所有记录均待专业复核。类别、来源、情境家族和审核字段只用于追溯、分组和过滤。
+
+## 分类专项如何使用
+
+`--kind classification` 选取 334 道分类练习。用 `--focus` 单独选择下列任一组，无须同时指定 kind。切换语言请用 `--lang en`。这些题用于训练文字判断和描述，视觉分类效果要用独立图像验证。
+
+| 子任务 | 数量 | 读题与评分 |
+|---|---:|---|
+| site | 69 | 根据部位、形态和必要的对照条件，给出最符合的表现及依据。包括患者场景和体模设定。 |
+| diff | 69 | 判断指定候选类别。支持、不支持和证据不足各 23 道，每个主题各一道。 |
+| mixed | 58 | 55 道有两项表现，3 道有三项。按叙述顺序逐项匹配，另可比较无序标签集合。 |
+| post | 69 | 判断同一目标处理前后的变化，尤其注意基线遮挡、体位或采集时相改变。 |
+| param | 69 | 给定参数变化，解释形成机制、变化方向或无法归因的原因。 |
+
+**字段说明。** `topic_id` 负责 Excel 归档。`classification.topics` 按叙述顺序列出涉及的主题，`--topic` 会匹配任一位置。多伪影题在 Excel 只出现一次。对 site 和 mixed，`classification.supported` 是本题支持的表现，未提及的其他类别保持未知。对 diff，问题中出现的是候选类别，按 `verdict` 读取 supported、unsupported 或 uncertain。对 param，不推断图像阳性。
+
+对 post，按 `change` 区分减轻但有残余（reduced_residual，22 题）、仍存在且未见明显减轻（persistent，11 题）、新增表现（new_appearance，11 题）、当前条件下未见原表现（not_visible，7 题）和无法单独判断处理效果（indeterminate，18 题）。最后两者都不能自动作为整图阴性。没有可比基线时，即使能看到钉旁暗带，也不能确认是校正新增。
+
+**训练示例。** `metal_star.mixed06` 同时描述了校正后杆外发散线、两杆间暗带和钉旁新暗隙。参考顺序为 `metal_star`、`metal_bridge`、`mar_lucency`。按最后一个主题检索也能找到这题。监督时只送入问题，标签数组、来源、题号和答案均应留在用户消息之外。
+
+**防止泄漏。** 先在带元数据的 JSONL 内分组，再导出。若保留某个主题单独测试，检查所有 `classification.topics`，剔除训练中涉及该主题的混合题和对应原理段落。同组情境、中英文版本、同源论文及相关图像要放在同一侧。各子任务的问法有统一结构，不能用重合模板上的高分代替外部验证。
 
 ## 从伪影校正研究中提取了哪些问题
 
@@ -83,6 +108,6 @@ python vlm_examples.py vqa
 ## 怎样验证文字是否帮助了分类
 
 1. **先切分，再导出**。在原始 JSONL 保留 ID 和来源。相同病例、整图和子图、校正前后、同一论文及跨论文重复图放在一起。中英译文和相同 `seed_family` 同组。若按论文留出测试，把引用该测试论文的文字也从训练中排除。单独做陌生主题测试时才按 `topic_id` 整体留出。
-2. **用相同的视觉样本做对照**。固定视觉数据、初始模型、视觉样本曝光次数和评价集。先用视觉监督，再加入文献 QA，再加入情境 QA。另报告总训练步数及文字 token 预算，避免把额外计算量误当作文本效果。不要按 574 比 31 的文件行数直接决定采样权重。
+2. **用相同的视觉样本做对照**。固定视觉数据、初始模型、视觉样本曝光次数和评价集。先用视觉监督，再加入文献 QA，再加入情境及分类 QA。另报告总训练步数及文字 token 预算，避免把额外计算量误当作文本效果。不要按 908 比 31 的文件行数直接决定采样权重。
 3. **用图像测试分类**。对独立且已审核的 CT 图像报告宏平均 F1、每类召回率和混淆情况。比较有图、遮图和打乱配图后的表现，检查模型是否依赖题干和面板文字。图像类别、目标显示是否受限、临床严重程度分开评估。
 4. **当前边界**。19 幅整图对应 31 个研究问答，其中 4 幅含模拟成分。这个规模适合验证读取、标注和对照流程。正式分类指标需要独立、经审核的图像样本。本次没有训练模型或报告准确率。

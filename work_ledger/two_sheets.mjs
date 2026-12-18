@@ -68,6 +68,7 @@ const kinds=['mechanism','conditions','visibility','example'];
 const sources=new Set(articles.flatMap(x=>x.sources.map(s=>s.url)));
 const reviewRoles={algorithm:'校正算法',protocol:'实验与采集设置',validation:'评估建议',limitation:'适用局限',training:'训练数据构造',finding:'研究结果'};
 const studyBasis={method:'方法',result:'报告结果',inference:'原理推断',proposal:'建议验证'};
+const classFocus={site:'部位与形态',diff:'鉴别与反例',mixed:'多伪影并存',post:'校正前后',param:'参数与机制'};
 const tags={parameter:'参数变化',anatomy:'解剖与位置',differential:'相似表现',
  pattern:'识别表现',evidence:'证据判断',terminology:'规范表述',verification:'核对方法',impact:'局部影响'};
 const startQA=5+topics.length*2;
@@ -76,7 +77,7 @@ const target=n=>"#'伪影知识'!A"+n;
 header(t,[158,15,299,18,293,18,293,18,299],
  ['主题与问答入口','','怎样形成','','什么情况下容易出现','','在哪里看得更清楚','','对照举例'],
  '  02    CT 伪影知识与文字问答',
- '   '+topics.length+' 个主题  ·  '+(articles.length-nQuestions)+' 段短文  ·  '+nQuestions+' 道文字题  ·  '+sources.size+' 项参考资料      点左侧蓝字查看问答。紫色标签为研究拓展题。情境与演算为教学示例，内容待专业复核。',topics.length*3+nQuestions);
+ '   '+topics.length+' 个主题  ·  '+(articles.length-nQuestions)+' 段短文  ·  '+nQuestions+' 道文字题  ·  '+sources.size+' 项资料     蓝字跳转。橙色为分类练习，紫色为研究拓展。教学情境与演算均待专业复核。',topics.length*3+nQuestions);
 let nextHeader=startQA;
 for(const [i,topic] of topics.entries()){
  const group=articles.filter(x=>x.topic_id===topic&&x.format==='passage');
@@ -100,7 +101,10 @@ for(const [i,topic] of topics.entries()){
  }
  const nav=t.getRange('A'+dest+':I'+dest);
  format(nav,navy,white,11,true,'center');nav.format.rowHeightPx=44;
- headline(t,'C'+dest+':E'+dest,group[0].type+'    ·    文字问题',navy,white,11,true,'center');
+ const firstClass=questions.findIndex(x=>x.kind==='classification');
+ if(firstClass<0)throw Error(topic);
+ headline(t,'C'+dest+':E'+dest,'',mist,link,11,true,'center');
+ jump(t,'C'+dest,target(dest+1+firstClass),group[0].type+'    ·    跳到分类练习 ↓');
  t.getRange('G'+dest).values=[['参考答案']];
  t.getRange('I'+dest).values=[['主要参考文献']];
  format(t.getRange('A'+dest),mint);jump(t,'A'+dest,target(n),'↑ 返回本主题');
@@ -109,20 +113,21 @@ for(const [i,topic] of topics.entries()){
    const r=t.getRange('A'+m+':I'+m);
    format(r,bg,ink,11);
    r.format.rowHeightPx=24+22*Math.max(2,Math.ceil(x.question.length/35),Math.ceil(x.answer.length/17));
-   const tag=x.correction_review?reviewRoles[x.correction_review.role]:tags[x.kind];
+   const tag=x.classification?classFocus[x.classification.focus]:x.correction_review?reviewRoles[x.correction_review.role]:tags[x.kind];
    if(!tag)throw Error(x.id);
    t.getRange('A'+m).values=[[tag]];
    const study=x.kind==='study';
    format(t.getRange('A'+m),study?'#EDE9FB':x.seed_id?'#E1EEF5':mint,study?'#513788':x.seed_id?navy:deep,10,true,'center');
+   if(x.classification) format(t.getRange('A'+m),'#FDE8D2','#843A0D',10,true,'center');
    headline(t,'C'+m+':E'+m,x.question,bg,ink,11);
    t.getRange('G'+m).values=[[x.answer]];
    const paper=x.sources[0];
-   const note=study?(x.teaching_example?'教学演算':studyBasis[x.correction_review.basis]):x.seed_id?'情境题原理':'';
+   const note=x.classification?'教学题依据':study?(x.teaching_example?'教学演算':studyBasis[x.correction_review.basis]):x.seed_id?'情境题原理':'';
    jump(t,'I'+m,paper.url,paper.label+(note?' · '+note:''));
  }
 }
 wb.recalculate();
-for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:I10'],[3,t,'A57:I68'],[4,t,'A'+(nextHeader-14)+':I'+(nextHeader-1)]]){
+for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:I10'],[3,t,'A73:I86'],[4,t,'A51:I55'],[5,t,'A'+(nextHeader-14)+':I'+(nextHeader-1)]]){
  const png=await wb.render({sheetName:sh.name,range:area,scale:0.91,format:'png'});
  await fs.writeFile(local('figwork/preview_two_'+i+'.png'),new Uint8Array(await png.arrayBuffer()));
 }

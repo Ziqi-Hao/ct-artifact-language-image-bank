@@ -4,7 +4,7 @@ import zipfile
 from collections import Counter
 from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
-from vlm_examples import examples, REVIEW_ROLES, STUDY_BASES
+from vlm_examples import examples, REVIEW_ROLES, STUDY_BASES, CLASS_FOCUS
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
 KINDS = ("mechanism", "conditions", "visibility", "example")
@@ -37,7 +37,7 @@ def check_workbook(qa, texts):
                     assert formula.startswith('HYPERLINK("') and val and "#REF!" not in formula
                     links[pos] = formula.split('"')[1]
             topics = list(dict.fromkeys(t["topic_id"] for t in texts))
-            assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 2 * len(topics))
+            assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 3 * len(topics))
             if n == 2:
                 counts = Counter(t["topic_id"] for t in texts if t["format"] == "qa")
                 layout = {}
@@ -73,6 +73,11 @@ def check_workbook(qa, texts):
                         assert cells[f"G{row}"] == rec["answer"], rec["id"]
                         if "correction_review" in rec:
                             assert cells[f"A{row}"] == REVIEW_ROLES[rec["correction_review"]["role"]]
+                        if "classification" in rec:
+                            assert cells[f"A{row}"] == CLASS_FOCUS[rec["classification"]["focus"]]
+                            if records[offset-1]["kind"] != "classification":
+                                assert links[f"C{header}"] == f"#'伪影知识'!A{row}"
+                                assert cells[f"C{header}"].startswith(rec["type"])
                         link = f"I{row}"
                     assert links[link] == rec["sources"][0]["url"]
                     assert cells[link].startswith(rec["sources"][0]["label"])
@@ -127,6 +132,56 @@ def check_correction(qa, texts):
         assert [r["messages"][0]["content"] for r in output] == [t["question"] for t in selection]
 
 
+def check_classification(texts, topics):
+    rows = [t for t in texts if t["kind"] == "classification"]
+    assert len(rows) == 334 and len({s["url"] for t in rows for s in t["sources"]}) == 42
+    assert all(("classification" in t) == (t["kind"] == "classification") for t in texts)
+    passages = {t["id"] for t in texts if t["format"] == "passage"}
+    names = {t["topic_id"]: t["type"] for t in texts}
+    verdicts = {"supported": "支持", "unsupported": "不支持", "uncertain": "证据不足"}
+    changes = {"reduced_residual": "减轻但有残余", "persistent": "仍存在，未见明显减轻",
+               "new_appearance": "对照显示新增异常", "not_visible": "当前未见原表现",
+               "indeterminate": "无法单独判断处理效果"}
+    seen = Counter()
+    for t in rows:
+        task = t["classification"]
+        key, ids = task["focus"], task["topics"]
+        assert t["origin"] == "authored_classification" and t["teaching_example"]
+        assert t["format"] == "qa" and key in CLASS_FOCUS and ids[0] == t["topic_id"]
+        assert len(ids) == len(set(ids)) and set(ids) <= set(topics)
+        assert len(ids) in ((2, 3) if key == "mixed" else (1,))
+        assert [p.split(".")[0] for p in t["reference_ids"]] == ids
+        assert set(t["reference_ids"]) <= passages
+        assert all(s["label"] in t["source_note"] for s in t["sources"])
+        seen[ids[0], key] += 1
+        assert t["id"] == f"{ids[0]}.{key}{seen[ids[0], key]:02d}"
+        if key in ("site", "mixed"):
+            assert task["supported"] == ids
+            assert all(names[i] in t["answer"] for i in ids)
+        else:
+            assert "supported" not in task
+        if key == "diff":
+            assert t["answer"].startswith(verdicts[task["verdict"]] + "。")
+        if key == "post":
+            assert t["answer"].startswith(changes[task["change"]] + "。")
+    for topic in topics:
+        group = [r["classification"] for r in rows if r["topic_id"] == topic]
+        assert all(seen[topic, key] == 3 for key in CLASS_FOCUS if key != "mixed")
+        assert {x["verdict"] for x in group if x["focus"] == "diff"} == set(verdicts)
+    mixed = [t["classification"]["topics"] for t in rows if t["classification"]["focus"] == "mixed"]
+    assert Counter(map(len, mixed)) == {2: 55, 3: 3}
+    assert {i for group in mixed for i in group} == set(topics)
+    assert len({frozenset(group) for group in mixed}) == len(mixed)
+    for focus in CLASS_FOCUS:
+        expected = [t for t in rows if t["classification"]["focus"] == focus]
+        assert [r["messages"][0]["content"] for r in examples("qa", root=BANK, focus=focus)] == [
+            t["question"] for t in expected]
+    for topic in topics:
+        expected = [t for t in rows if topic in t["classification"]["topics"]]
+        selected = examples("qa", "en", BANK, kind="classification", topic=topic)
+        assert [r["messages"][0]["content"] for r in selected] == [t["question_en"] for t in expected]
+
+
 def check_records(qa, texts):
     check_correction(qa, texts)
     figures = {f["id"]: f for f in lines(BANK / "audit/figures.jsonl")}
@@ -153,20 +208,24 @@ def check_records(qa, texts):
         assert sha(BANK / path) == digest, path
     topics = list(dict.fromkeys(t["topic_id"] for t in texts))
     assert set(topics) == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
-    assert len(texts) == len({t["id"] for t in texts}) == 666
+    assert len(texts) == len({t["id"] for t in texts}) == 1000
+    check_classification(texts, topics)
     order = []
     for topic in topics:
         study = [t for t in texts if t["topic_id"] == topic and t["kind"] == "study"]
         assert study and [r["id"] for r in study] == [f"{topic}.study{i+1:02d}" for i in range(len(study))]
-        order.extend((topic, k) for k in TOPIC_START + ("study",) * len(study) + SCENARIOS)
+        size = sum(t["topic_id"] == topic and t["kind"] == "classification" for t in texts)
+        kinds = TOPIC_START + ("study",) * len(study) + ("classification",) * size + SCENARIOS
+        order.extend((topic, k) for k in kinds)
     assert [(r["topic_id"], r["kind"]) for r in texts] == order
     assert len({s["url"] for r in texts for s in r["sources"]}) == 69
     originals = {r["id"]: r for r in lines(ROOT / "data/v2/authored.jsonl")}
     assert {t["seed_id"] for t in texts if "seed_id" in t} == set(originals)
     passages = {r["id"]: r for r in texts if r["format"] == "passage"}
     questions = [r for r in texts if r["format"] == "qa"]
-    assert len(passages) == 92 and len(questions) == 574
-    assert Counter(x["origin"] for x in questions) == {"literature_qa": 344, "authored_scenario": 230}
+    assert len(passages) == 92 and len(questions) == 908
+    assert Counter(x["origin"] for x in questions) == {
+        "literature_qa": 344, "authored_scenario": 230, "authored_classification": 334}
     assert Counter(t["answer"].split("。")[0] for t in questions if t["kind"] == "evidence") == {
         "支持": 23, "不支持": 23, "证据不足": 23}
     for suffix in ("", "_en"):
@@ -237,7 +296,7 @@ def verify_two_sets(pack=False):
     if pack:
         with zipfile.ZipFile(PACKAGE, "w") as z:
             for key in sorted(files):
-                entry = zipfile.ZipInfo("CT/" + key, (2026, 12, 17, 0, 0, 0))
+                entry = zipfile.ZipInfo("CT/" + key, (2026, 12, 18, 0, 0, 0))
                 z.writestr(entry, files[key], compress_type=zipfile.ZIP_DEFLATED)
     with zipfile.ZipFile(PACKAGE) as z:
         assert sorted(z.namelist()) == sorted("CT/" + k for k in files)

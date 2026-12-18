@@ -9,6 +9,8 @@ DATA = HERE if (HERE / "vqa.jsonl").exists() else HERE.parent / "bank"
 REVIEW_ROLES = {"algorithm": "校正算法", "protocol": "实验与采集设置", "finding": "研究结果",
                 "limitation": "适用局限", "training": "训练数据构造", "validation": "评估建议"}
 STUDY_BASES = {"method": "方法", "result": "报告结果", "inference": "原理推断", "proposal": "建议验证"}
+CLASS_FOCUS = {"site": "部位与形态", "diff": "鉴别与反例", "mixed": "多伪影并存",
+               "post": "校正前后", "param": "参数与机制"}
 
 
 def as_example(row, lang="zh"):
@@ -27,7 +29,7 @@ def as_example(row, lang="zh"):
     ]}
 
 
-def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None, bases=None):
+def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None, bases=None, focus=None):
     source = "vqa.jsonl" if mode == "vqa" else "text.jsonl"
     with (root / source).open(encoding="utf8") as stream:
         for line in stream:
@@ -38,7 +40,10 @@ def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, rol
                 continue
             if origin and row.get("origin") != origin:
                 continue
-            if topic and row.get("topic_id") != topic:
+            task = row.get("classification", {})
+            if topic and topic not in task.get("topics", [row.get("topic_id")]):
+                continue
+            if focus and task.get("focus") != focus:
                 continue
             if role and row.get("correction_review", {}).get("role") != role:
                 continue
@@ -54,15 +59,17 @@ def main():
     parser.add_argument("mode", choices=["qa", "passage", "vqa"])
     parser.add_argument("--lang", choices=["zh", "en"], default="zh")
     parser.add_argument("--root", type=Path, default=DATA)
-    parser.add_argument("--kind", help="For example, study, reduction or evidence")
+    parser.add_argument("--kind", help="For example, classification, study, reduction or evidence")
     parser.add_argument("--origin", help="For example, literature_qa or authored_scenario")
-    parser.add_argument("--topic", help="For example, metal_dental")
+    parser.add_argument("--topic", help="Match a topic in any position, including secondary findings")
+    parser.add_argument("--focus", choices=CLASS_FOCUS, help="Select one classification exercise type")
     parser.add_argument("--role", choices=REVIEW_ROLES, help="Filter correction QA by its teaching purpose")
     parser.add_argument("--basis", nargs="+", choices=STUDY_BASES,
                         help="Accept any listed evidence basis, e.g. --basis method result")
     parser.add_argument("--out", type=Path, help="New UTF-8 JSONL path. Default: show one record.")
     args = parser.parse_args()
-    rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic, args.role, args.basis)
+    rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic, args.role,
+                    args.basis, args.focus)
     selected = list(rows)
     if not selected:
         parser.error("No matching records")
