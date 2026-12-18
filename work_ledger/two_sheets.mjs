@@ -1,0 +1,83 @@
+// From the repository root, run python pipeline/release_views.py to refresh
+// the thumbnail cache, then node work_ledger/two_sheets.mjs with @oai/artifact-tool.
+// Review the previews, copy work_ledger/figwork/CT.xlsx to bank/CT.xlsx,
+// refresh bank/SHA256SUMS.txt and run python pipeline/two_sets.py --pack.
+import fs from 'node:fs/promises';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+
+const base=new URL('./',import.meta.url), local=name=>new URL(name,base);
+const read=async name=>(await fs.readFile(local('../bank/'+name+'.jsonl'),'utf8')).trim().split(/\r?\n/).map(JSON.parse);
+const qa=await read('vqa'), articles=await read('text');
+const thumbs=JSON.parse(await fs.readFile(local('figwork/github/thumbs.json'),'utf8'));
+const wb=Workbook.create();
+const v=wb.worksheets.add('论文图像 VQA'),t=wb.worksheets.add('伪影知识');
+const navy='#113349',ink='#203B4B',deep='#00675F',link='#075F94';
+const white='#FFFFFF',pale='#F0F6F9',mint='#DFF3EE',mist='#F2FAF7';
+const font=(color,size=10,bold=false)=>({name:'Microsoft YaHei',size,color,bold});
+function format(r,bg,fg=ink,size=10,bold=false,align='left'){
+ r.format.fill=bg;r.format.font=font(fg,size,bold);r.format.wrapText=true;
+ r.format.horizontalAlignment=align;r.format.verticalAlignment='center';
+}
+function headline(sh,range,value,...styles){
+ const r=sh.getRange(range);r.merge();sh.getRange(range.split(':')[0]).values=[[value]];format(r,...styles);
+}
+function header(sh,widths,labels,title,subtitle,n){
+ sh.showGridLines=false;
+ const last='ABCDEFGHIJKLMNOPQRSTUVWXYZ'[widths.length-1];
+ widths.forEach((w,j)=>sh.getRangeByIndexes(0,j,n+4,1).format.columnWidthPx=w);
+ [46,34,8,38].forEach((px,i)=>sh.getRange('A'+(i+1)).format.rowHeightPx=px);
+ headline(sh,'A1:'+last+'1',title,white,navy,17,true);
+ headline(sh,'A2:'+last+'2',subtitle,mint,deep,10);
+ const bar=sh.getRange('A4:'+last+'4'); bar.values=[labels];format(bar,navy,white,10,true,'center');
+ sh.freezePanes.freezeRows(4);sh.freezePanes.freezeColumns(1);
+}
+const quote=s=>'"'+String(s).replaceAll('"','""')+'"';
+function jump(sh,cell,target,caption){
+ const r=sh.getRange(cell);r.formulas=[['=HYPERLINK('+quote(target)+','+quote(caption)+')']];
+ r.format.font={...font(link,10,true),underline:'single'};r.format.horizontalAlignment='center';
+}
+const figs=[...new Set(qa.map(q=>q.image))],papers=new Set(qa.map(q=>q.source.paper_id));
+header(v,[318,71,12,252,16,284,117,159],['论文原图','题号','','问题','','参考答案','看原图','查论文'],
+ '  01    论文图像问答',
+ '   '+papers.size+' 篇论文  ·  '+figs.length+' 幅原图  ·  '+qa.length+' 道题      每道题只看左侧一幅整图。蓝字可打开大图和文献。模拟图已标明，答案待专业复核。',qa.length);
+let row=5;
+for(const [k,image] of figs.entries()){
+ const set=qa.filter(p=>p.image===image);
+ const [width,height,dataUrl]=thumbs[image];
+ const h=set.length>2?88:set.length===2?118:Math.min(252,Math.max(140,Math.round(height*296/width)+22));
+ const areaH=set.length*h;
+ const scale=Math.min(296/width,(areaH-16)/height);
+ const wpx=Math.round(width*scale),hpx=Math.round(height*scale);
+ const start=row;
+ for(const [j,q] of set.entries()){
+  if(qa[row-5].id!==q.id)throw Error('Rows must be contiguous by figure');
+  const r=v.getRange('A'+row+':H'+row);
+  r.values=[[null,q.id,null,q.question,null,q.answer,null,null]];
+  format(r,j%2?pale:white,ink,11);r.format.rowHeightPx=h;
+  format(v.getRange('B'+row),k%2?mint:'#E1EEF5',deep,10,true,'center');
+  const s=q.source,fig='图 '+s.figure.match(/\d+/)[0];
+  jump(v,'G'+row,image,s.origin==='论文 CT 图例'?'打开整图':s.origin);
+  jump(v,'H'+row,s.url,s.author+' '+s.year+' · '+fig);
+  row++;
+ }
+ const bg=v.getRange('A'+start+':A'+(row-1));bg.format.fill=k%2?'#DDE8ED':'#EAF0F3';
+ v.images.add({dataUrl,anchor:{from:{row:start-1,col:0,rowOffsetPx:Math.round((areaH-hpx)/2),colOffsetPx:Math.round((318-wpx)/2)},extent:{widthPx:wpx,heightPx:hpx}}});
+}
+header(t,[188,13,250,20,328,20,264,153],['类型或表现','','图上能看到什么','','可能的产生机制','','如何区分','查文献'],
+ '  02    CT 伪影知识',
+ '   '+articles.length+' 个主题  ·  每行是一条独立文字记录。相似外观可能有不同成因，需结合右侧的核对方法判断。蓝字链接主要参考文献。',articles.length);
+for(const [i,x] of articles.entries()){
+ const n=i+5; const r=t.getRange('A'+n+':H'+n);
+ r.values=[[x.type,null,x.appearance,null,x.mechanism,null,x.check,null]];
+ format(r,i%2?pale:white,ink,11);r.format.rowHeightPx=123;
+ format(t.getRange('A'+n),i%2?mint:mist,deep,11,true,'center');
+ jump(t,'H'+n,x.sources[0].url,x.sources[0].label);
+}
+wb.recalculate();
+for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:H9'],[3,v,'A22:H25'],[4,v,'A30:H35']]){
+ const png=await wb.render({sheetName:sh.name,range:area,scale:0.91,format:'png'});
+ await fs.writeFile(local('figwork/preview_two_'+i+'.png'),new Uint8Array(await png.arrayBuffer()));
+}
+console.log((await wb.inspect({kind:'table',range:'论文图像 VQA!A4:H7',include:'values,formulas',tableMaxRows:4,tableMaxCols:8,maxChars:480})).ndjson);
+console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:10},maxChars:700})).ndjson);
+await (await SpreadsheetFile.exportXlsx(wb)).save('work_ledger/figwork/CT.xlsx');

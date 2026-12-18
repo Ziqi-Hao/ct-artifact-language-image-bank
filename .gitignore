@@ -7,6 +7,7 @@ data/processed/
 *.zip
 !/experiments/CT_classification_first.zip
 !/experiments/CT_artifact_focus.zip
+!/experiments/CT_VQA_text.zip
 !/experiments/CT_VLM_pilot.zip
 *.raw
 *.pkl

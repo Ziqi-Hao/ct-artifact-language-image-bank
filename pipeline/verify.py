@@ -157,5 +157,7 @@ def verify(folder=BANK):
  return result
 if __name__=='__main__':
  if not __debug__:raise RuntimeError('Run without -O to enable all assertions')
+ from two_sets import verify_two_sets
+ verify_two_sets()
  verify()
  if '--offline-pack'in sys.argv:verify(ROOT/'outputs/CT_QC_v2')

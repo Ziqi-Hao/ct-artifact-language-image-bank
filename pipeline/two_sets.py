@@ -1,0 +1,111 @@
+"""Check the two curated JSONL files, their Excel view and the portable ZIP."""
+import argparse
+import zipfile
+from xml.etree import ElementTree as ET
+from build import BANK, ROOT, js, lines, rd, sha
+
+PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
+
+
+def check_workbook(qa, texts):
+    with zipfile.ZipFile(BANK / "CT.xlsx") as book:
+        assert book.testzip() is None
+        xml = lambda name: ET.fromstring(book.read("xl/" + name + ".xml"))
+        names = [node.get("name") for node in xml("workbook").find("{*}sheets")]
+        assert names == ["论文图像 VQA", "伪影知识"]
+        shared = ["".join(s.itertext()) for s in xml("sharedStrings")]
+        for n, records in enumerate((qa, texts), 1):
+            sheet = xml(f"worksheets/sheet{n}")
+            cells, links = {}, {}
+            for cell in sheet.findall(".//{*}c"):
+                pos, val = cell.get("r"), cell.findtext("{*}v")
+                assert cell.get("t") != "e", (n, pos)
+                cells[pos] = shared[int(val)] if cell.get("t") == "s" else val
+                formula = cell.findtext("{*}f")
+                if formula:
+                    assert formula.startswith('HYPERLINK("') and val and "#REF!" not in formula
+                    links[pos] = formula.split('"')[1]
+            assert len(links) == len(records) * (2 if n == 1 else 1)
+            assert len([c for c in cells if c.startswith("H") and int(c[1:]) >= 5 and cells[c]]) == len(records)
+            for i, rec in enumerate(records, 5):
+                if n == 1:
+                    fields = {"B": "id", "D": "question", "F": "answer"}
+                    assert links[f"G{i}"] == rec["image"]
+                    assert links[f"H{i}"] == rec["source"]["url"]
+                else:
+                    fields = {"A": "type", "C": "appearance", "E": "mechanism", "G": "check"}
+                    assert links[f"H{i}"] == rec["sources"][0]["url"]
+                for col, key in fields.items():
+                    assert cells[f"{col}{i}"] == rec[key], (n, i, key)
+        anchors = [(int(a.findtext("{*}from/{*}row")), int(a.findtext("{*}from/{*}col")))
+                   for a in xml("drawings/drawing1")]
+        starts = [(i + 4, 0) for i, item in enumerate(qa) if not i or item["image"] != qa[i-1]["image"]]
+        assert anchors == starts and len(starts) == len({q["image"] for q in qa})
+
+
+def check_records(qa, texts):
+    figures = {f["id"]: f for f in lines(BANK / "audit/figures.jsonl")}
+    previous = {p["id"]: p for p in lines(BANK / "audit/pairs.jsonl")}
+    papers = set()
+    images = {}
+    assert len(qa) == len({q["id"] for q in qa}) == len({(q["image"], q["question"]) for q in qa})
+    for q in qa:
+        s = q["source"]
+        f, p = figures[s["figure_id"]], previous[s["prior_record"]]
+        assert f["id"] == p["figure"] and f["source"] == p["source"] == s["paper_id"]
+        assert f["path"] == q["image"] and q["image"].startswith("figures/")
+        assert f["sha"] == p["figure_sha256"] == s["sha256"]
+        assert s["url"] == (f["pageurl"] or f["article"]) and s["url"].startswith("https://")
+        assert s["license"] == f["lic"] == "CC BY 4.0" and s["license_url"] == f["licenseurl"]
+        assert s["doi"] == f["doi"] and s["location"] == f["loc"] and s["panels"]
+        assert f["modality_scope"] in {"CT 示例", "体模、模拟或合成"}
+        assert (s["origin"] == "论文 CT 图例") == (f["modality_scope"] == "CT 示例")
+        assert all(q[k].strip() for k in ("question", "answer", "question_en", "answer_en"))
+        papers.add(s["paper_id"])
+        images[q["image"]] = f["sha"]
+    assert (len(qa), len(images), len(set(images.values())), len(papers)) == (31, 19, 19, 10)
+    for path, digest in images.items():
+        assert sha(BANK / path) == digest, path
+    assert len(texts) == len({t["id"] for t in texts}) == 23
+    assert {t["id"] for t in texts} == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
+    for t in texts:
+        assert "image" not in t and t["sources"] and t["source_note"]
+        assert all(s["title"] and s["url"].startswith("https://") for s in t["sources"])
+        assert t["text"] == t["type"] + "。" + t["appearance"] + t["mechanism"] + t["check"]
+        assert t["text_en"] == " ".join([t["type_en"] + ".", t["appearance_en"], t["mechanism_en"], t["check_en"]])
+    assert all(r["reviewed"] is False for r in qa + texts)
+    return papers, images
+
+
+def verify_two_sets(pack=False):
+    if not __debug__:
+        raise RuntimeError("Run without -O to enable all assertions")
+    qa, texts = (lines(BANK / name) for name in ("vqa.jsonl", "text.jsonl"))
+    papers, images = check_records(qa, texts)
+    check_workbook(qa, texts)
+    sections = rd(BANK / "ATTRIBUTION.md").split("### ")[1:]
+    credits = [part for part in sections if part[:4] in papers]
+    assert {part[:4] for part in credits} == papers
+    note = ("# 论文图像来源与署名\n\n文件名前四位对应下方论文编号。原图保留 PMC 文件或论文 PDF 的整幅图区，"
+            "Excel 使用缩略图。图中原有的字母和标记均保留。图像问答与知识文本由项目根据图像和文献编写，"
+            "尚待专业复核。每道题的原图链接或文献入口、图号、面板、许可和文件校验值见 vqa.jsonl 的 source。"
+            "文字参考文献见 text.jsonl 的 sources。\n\n")
+    files = {p: (BANK / p).read_bytes() for p in ("CT.xlsx", "vqa.jsonl", "text.jsonl", *images)}
+    files["ATTRIBUTION.md"] = (note + "".join("### " + x for x in credits)).encode("utf8")
+    if pack:
+        with zipfile.ZipFile(PACKAGE, "w") as z:
+            for key in sorted(files):
+                entry = zipfile.ZipInfo("CT/" + key, (2026, 12, 17, 0, 0, 0))
+                z.writestr(entry, files[key], compress_type=zipfile.ZIP_DEFLATED)
+    with zipfile.ZipFile(PACKAGE) as z:
+        assert sorted(z.namelist()) == sorted("CT/" + k for k in files)
+        for path, data in files.items():
+            assert z.read("CT/" + path) == data, path
+    print(f"{len(papers)} papers, {len(images)} figures, {len(qa)} questions, "
+          f"{len(texts)} texts, 2 sheets, {len(files)} files verified in {PACKAGE.name}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pack", action="store_true", help="rebuild the portable ZIP before checking it")
+    verify_two_sets(parser.parse_args().pack)
