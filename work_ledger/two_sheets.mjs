@@ -63,18 +63,31 @@ for(const [k,image] of figs.entries()){
  const bg=v.getRange('A'+start+':A'+(row-1));bg.format.fill=k%2?'#DDE8ED':'#EAF0F3';
  v.images.add({dataUrl,anchor:{from:{row:start-1,col:0,rowOffsetPx:Math.round((areaH-hpx)/2),colOffsetPx:Math.round((318-wpx)/2)},extent:{widthPx:wpx,heightPx:hpx}}});
 }
-header(t,[188,13,250,20,328,20,264,153],['类型或表现','','图上能看到什么','','可能的产生机制','','如何区分','查文献'],
- '  02    CT 伪影知识',
- '   '+articles.length+' 个主题  ·  每行是一条独立文字记录。相似外观可能有不同成因，需结合右侧的核对方法判断。蓝字链接主要参考文献。',articles.length);
-for(const [i,x] of articles.entries()){
- const n=i+5; const r=t.getRange('A'+n+':H'+n);
- r.values=[[x.type,null,x.appearance,null,x.mechanism,null,x.check,null]];
- format(r,i%2?pale:white,ink,11);r.format.rowHeightPx=123;
- format(t.getRange('A'+n),i%2?mint:mist,deep,11,true,'center');
- jump(t,'H'+n,x.sources[0].url,x.sources[0].label);
+const topics=Array.from(new Set(articles.map(x=>x.topic_id)));
+const kinds=['mechanism','conditions','visibility','example'];
+const sources=new Set(articles.flatMap(x=>x.sources.map(s=>s.url)));
+header(t,[158,15,299,18,293,18,293,18,299],
+ ['类型或表现','','怎样形成','','什么情况下容易出现','','在哪里看得更清楚','','对照举例'],
+ '  02    CT 伪影的成因与观察方法',
+ '   '+topics.length+' 个主题  ·  '+articles.length+' 段文字  ·  '+sources.size+' 项参考资料      每段下方蓝字链接主要出处。数字演算和右栏情境为教学举例，内容待专业复核。',topics.length*2);
+for(const [i,topic] of topics.entries()){
+ const group=articles.filter(x=>x.topic_id===topic);
+ if(group.length!==4||group.some((x,j)=>x.kind!==kinds[j]))throw Error(topic);
+ const n=5+2*i, shade=i%2?pale:white;
+ const row=t.getRange('A'+n+':I'+n), refs=t.getRange('A'+(n+1)+':I'+(n+1));
+ const paragraphs=group.map(x=>x.text.split('\n')[1]);
+ row.values=[[null,...paragraphs.flatMap(p=>[null,p])]];
+ format(row,shade,ink,11);format(refs,shade,ink,10);
+ row.format.rowHeightPx=Math.max(...paragraphs.map(p=>Math.ceil(p.length/18)))*21+24;
+ refs.format.rowHeightPx=32;
+ headline(t,'A'+n+':A'+(n+1),group[0].type,i%2?mint:mist,deep,11,true,'center');
+ for(const [j,x] of group.entries()){
+  const primary=x.sources[0];
+  jump(t,'CEGI'[j]+(n+1),primary.url,primary.label);
+ }
 }
 wb.recalculate();
-for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:H9'],[3,v,'A22:H25'],[4,v,'A30:H35']]){
+for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:I10'],[3,t,'A31:I36'],[4,t,'A45:I50']]){
  const png=await wb.render({sheetName:sh.name,range:area,scale:0.91,format:'png'});
  await fs.writeFile(local('figwork/preview_two_'+i+'.png'),new Uint8Array(await png.arrayBuffer()));
 }

@@ -5,6 +5,7 @@ from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
+KINDS = ("mechanism", "conditions", "visibility", "example")
 
 
 def check_workbook(qa, texts):
@@ -26,17 +27,21 @@ def check_workbook(qa, texts):
                     assert formula.startswith('HYPERLINK("') and val and "#REF!" not in formula
                     links[pos] = formula.split('"')[1]
             assert len(links) == len(records) * (2 if n == 1 else 1)
-            assert len([c for c in cells if c.startswith("H") and int(c[1:]) >= 5 and cells[c]]) == len(records)
-            for i, rec in enumerate(records, 5):
+            for offset, rec in enumerate(records):
                 if n == 1:
-                    fields = {"B": "id", "D": "question", "F": "answer"}
+                    i = 5 + offset
+                    assert cells[f"B{i}"] == rec["id"]
+                    assert cells[f"D{i}"] == rec["question"]
+                    assert cells[f"F{i}"] == rec["answer"]
                     assert links[f"G{i}"] == rec["image"]
                     assert links[f"H{i}"] == rec["source"]["url"]
                 else:
-                    fields = {"A": "type", "C": "appearance", "E": "mechanism", "G": "check"}
-                    assert links[f"H{i}"] == rec["sources"][0]["url"]
-                for col, key in fields.items():
-                    assert cells[f"{col}{i}"] == rec[key], (n, i, key)
+                    topic, part = divmod(offset, len(KINDS))
+                    i, col = 5 + topic * 2, "CEGI"[part]
+                    assert cells[f"A{i}"] == rec["type"]
+                    assert cells[f"{col}{i}"] == rec["text"].split("\n")[1], rec["id"]
+                    assert links[f"{col}{i+1}"] == rec["sources"][0]["url"]
+                    assert cells[f"{col}{i+1}"] == rec["sources"][0]["label"]
         anchors = [(int(a.findtext("{*}from/{*}row")), int(a.findtext("{*}from/{*}col")))
                    for a in xml("drawings/drawing1")]
         starts = [(i + 4, 0) for i, item in enumerate(qa) if not i or item["image"] != qa[i-1]["image"]]
@@ -66,13 +71,22 @@ def check_records(qa, texts):
     assert (len(qa), len(images), len(set(images.values())), len(papers)) == (31, 19, 19, 10)
     for path, digest in images.items():
         assert sha(BANK / path) == digest, path
-    assert len(texts) == len({t["id"] for t in texts}) == 23
-    assert {t["id"] for t in texts} == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
+    topics = list(dict.fromkeys(t["topic_id"] for t in texts))
+    assert set(topics) == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
+    assert len(texts) == len({t["id"] for t in texts}) == 23 * len(KINDS)
+    assert [(r["topic_id"], r["kind"]) for r in texts] == [(k, v) for k in topics for v in KINDS]
+    assert len({s["url"] for r in texts for s in r["sources"]}) == 35
+    for suffix in ("", "_en"):
+        assert len({t["text"+suffix].split("\n")[1] for t in texts}) == len(texts)
+        assert len({(t["topic_id"], t["type"+suffix]) for t in texts}) == len(topics)
     for t in texts:
+        assert t["id"] == t["topic_id"] + "." + t["kind"]
         assert "image" not in t and t["sources"] and t["source_note"]
-        assert all(s["title"] and s["url"].startswith("https://") for s in t["sources"])
-        assert t["text"] == t["type"] + "。" + t["appearance"] + t["mechanism"] + t["check"]
-        assert t["text_en"] == " ".join([t["type_en"] + ".", t["appearance_en"], t["mechanism_en"], t["check_en"]])
+        assert all(s["title"] and s["label"] and s["url"].startswith("https://") for s in t["sources"])
+        assert t["teaching_example"] == (t["kind"] == "example" or t["id"] == "quantum_mottle.mechanism")
+        for suffix in ("", "_en"):
+            title, paragraph = t["text" + suffix].split("\n")
+            assert title == t["type"+suffix] and paragraph.strip()
     assert all(r["reviewed"] is False for r in qa + texts)
     return papers, images
 
@@ -89,7 +103,8 @@ def verify_two_sets(pack=False):
     note = ("# 论文图像来源与署名\n\n文件名前四位对应下方论文编号。原图保留 PMC 文件或论文 PDF 的整幅图区，"
             "Excel 使用缩略图。图中原有的字母和标记均保留。图像问答与知识文本由项目根据图像和文献编写，"
             "尚待专业复核。每道题的原图链接或文献入口、图号、面板、许可和文件校验值见 vqa.jsonl 的 source。"
-            "文字参考文献见 text.jsonl 的 sources。\n\n")
+            "文字参考文献见 text.jsonl 的 sources。标为 teaching_example=true 的情境和演算用来解释原理，"
+            "不代表新增患者或实测数据。\n\n")
     files = {p: (BANK / p).read_bytes() for p in ("CT.xlsx", "vqa.jsonl", "text.jsonl", *images)}
     files["ATTRIBUTION.md"] = (note + "".join("### " + x for x in credits)).encode("utf8")
     if pack:
