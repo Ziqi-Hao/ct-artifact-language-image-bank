@@ -19,6 +19,9 @@ python vlm_examples.py passage --topic metal_dental
 python vlm_examples.py qa --role algorithm
 python vlm_examples.py qa --role validation --lang en
 python vlm_examples.py qa --kind reduction --out reduction_zh.jsonl
+python vlm_examples.py qa --kind study --out study_zh.jsonl
+python vlm_examples.py qa --kind study --basis method result --out study_methods_results.jsonl
+python vlm_examples.py qa --kind study --topic metal_dental --lang en
 python vlm_examples.py qa --origin authored_scenario --lang en
 python vlm_examples.py vqa
 ```
@@ -53,13 +56,15 @@ python vlm_examples.py vqa
 ## 文本的生成与追溯
 
 - 92 条 `literature_synthesis` 保留原有中英文短文。短文的 `text` 含标题与正文。
-- 184 条 `literature_qa` 按参考论文和成像原理编写，覆盖 `parameter`、`anatomy`、`differential`、`reduction`。其中包括根据论文方法设计的验证问题，回答并非原文摘录。
+- 344 条 `literature_qa` 由 184 道基础题和 160 道研究拓展题组成。基础题覆盖 `parameter`、`anatomy`、`differential`、`reduction`，新增题用 `kind=study`。题目和答案按论文与成像原理编写。
 - 230 条 `authored_scenario` 使用项目原有的 230 条双语描述编题。按 `seed_id` 可在仓库的 `data/v2/authored.jsonl` 回查原句，按 `reference_id` 在同一文本文件回查有关原理。包括 46 道表现识别、69 道证据判断、23 道术语改写、23 道复核题和 69 道局部影响题。证据判断的支持、不支持和证据不足各 23 道。
 - `teaching_example=true` 标明编写的情境或假设演算。参考论文为原理提供依据，情境不代表论文患者。所有记录均待专业复核。类别、来源、情境家族和审核字段只用于追溯、分组和过滤。
 
 ## 从伪影校正研究中提取了哪些问题
 
-详见 [CT 伪影校正算法审查](CT_CORRECTION_REVIEW.md)。`--kind reduction` 包括 46 道题，按 `correction_review.role` 可细分为算法原理（algorithm，16 题）、评估建议（validation，11 题）、适用局限（limitation，8 题）、采集与重建设置（protocol，6 题）、研究结果（finding，4 题）和训练数据构造（training，1 题）。`basis` 表示答案的主要依据，`input` 表示问题涉及的输入或条件。这些信息和来源都不写入导出的对话。
+详见 [CT 伪影校正算法审查](CT_CORRECTION_REVIEW.md)。原 46 道校正题用 `--kind reduction`，新增 160 题用 `--kind study`。两组共 206 题，按 `--role` 选择教学用途，按 `--basis` 选择主要依据。多个依据之间取并集，不同参数之间取交集。只指定 `--role algorithm` 会得到 33 道题，再加 `--kind study` 则取其中新增的 17 道。`correction_review.input` 表示问题涉及的数据或条件。脚本不将这些信息或来源写入对话。
+
+新增题引用 52 项资料。25 道方法题（method）和 27 道结果题（result）以论文报告为依据。59 道原理推断题（inference）和 49 道评估建议题（proposal）是基于文献的推理与验证设计，后两类中共含 8 道假设数值的教学演算。若只需新增题中的论文方法和报告结果，使用 `--kind study --basis method result`。按来源切分时，先在带 ID 和文献链接的原始文件里完成分组，再导出对话。
 
 把“使用了校正算法”留作处理记录。逐幅判断残余伪影、指定目标可见性及处理后新增异常。将校正图直接配成阴性会把处理信息混入分类标签。情境题 `mar_lucency.case03` 和 `bone_band.case10` 仅对原种子的处理用词或可见性表述做了修订，旧版原句仍可按 `seed_id` 查阅。
 
@@ -78,6 +83,6 @@ python vlm_examples.py vqa
 ## 怎样验证文字是否帮助了分类
 
 1. **先切分，再导出**。在原始 JSONL 保留 ID 和来源。相同病例、整图和子图、校正前后、同一论文及跨论文重复图放在一起。中英译文和相同 `seed_family` 同组。若按论文留出测试，把引用该测试论文的文字也从训练中排除。单独做陌生主题测试时才按 `topic_id` 整体留出。
-2. **用相同的视觉样本做对照**。固定视觉数据、初始模型、视觉样本曝光次数和评价集。先用视觉监督，再加入文献 QA，再加入情境 QA。另报告总训练步数及文字 token 预算，避免把额外计算量误当作文本效果。不要按 414 比 31 的文件行数直接决定采样权重。
+2. **用相同的视觉样本做对照**。固定视觉数据、初始模型、视觉样本曝光次数和评价集。先用视觉监督，再加入文献 QA，再加入情境 QA。另报告总训练步数及文字 token 预算，避免把额外计算量误当作文本效果。不要按 574 比 31 的文件行数直接决定采样权重。
 3. **用图像测试分类**。对独立且已审核的 CT 图像报告宏平均 F1、每类召回率和混淆情况。比较有图、遮图和打乱配图后的表现，检查模型是否依赖题干和面板文字。图像类别、目标显示是否受限、临床严重程度分开评估。
 4. **当前边界**。19 幅整图对应 31 个研究问答，其中 4 幅含模拟成分。这个规模适合验证读取、标注和对照流程。正式分类指标需要独立、经审核的图像样本。本次没有训练模型或报告准确率。

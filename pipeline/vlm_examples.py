@@ -6,8 +6,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE if (HERE / "vqa.jsonl").exists() else HERE.parent / "bank"
-REVIEW_ROLES = {"algorithm": "校正算法", "protocol": "采集与重建设置", "finding": "研究结果",
+REVIEW_ROLES = {"algorithm": "校正算法", "protocol": "实验与采集设置", "finding": "研究结果",
                 "limitation": "适用局限", "training": "训练数据构造", "validation": "评估建议"}
+STUDY_BASES = {"method": "方法", "result": "报告结果", "inference": "原理推断", "proposal": "建议验证"}
 
 
 def as_example(row, lang="zh"):
@@ -26,7 +27,7 @@ def as_example(row, lang="zh"):
     ]}
 
 
-def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None):
+def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, role=None, bases=None):
     source = "vqa.jsonl" if mode == "vqa" else "text.jsonl"
     with (root / source).open(encoding="utf8") as stream:
         for line in stream:
@@ -41,6 +42,8 @@ def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None, rol
                 continue
             if role and row.get("correction_review", {}).get("role") != role:
                 continue
+            if bases and row.get("correction_review", {}).get("basis") not in bases:
+                continue
             if mode == "vqa" and not (root / row["image"]).is_file():
                 raise FileNotFoundError(row["image"])
             yield as_example(row, lang)
@@ -51,13 +54,15 @@ def main():
     parser.add_argument("mode", choices=["qa", "passage", "vqa"])
     parser.add_argument("--lang", choices=["zh", "en"], default="zh")
     parser.add_argument("--root", type=Path, default=DATA)
-    parser.add_argument("--kind", help="For example, reduction or evidence")
+    parser.add_argument("--kind", help="For example, study, reduction or evidence")
     parser.add_argument("--origin", help="For example, literature_qa or authored_scenario")
     parser.add_argument("--topic", help="For example, metal_dental")
     parser.add_argument("--role", choices=REVIEW_ROLES, help="Filter correction QA by its teaching purpose")
+    parser.add_argument("--basis", nargs="+", choices=STUDY_BASES,
+                        help="Accept any listed evidence basis, e.g. --basis method result")
     parser.add_argument("--out", type=Path, help="New UTF-8 JSONL path. Default: show one record.")
     args = parser.parse_args()
-    rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic, args.role)
+    rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic, args.role, args.basis)
     selected = list(rows)
     if not selected:
         parser.error("No matching records")

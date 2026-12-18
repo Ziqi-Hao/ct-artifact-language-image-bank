@@ -4,14 +4,14 @@ import zipfile
 from collections import Counter
 from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
-from vlm_examples import examples, REVIEW_ROLES
+from vlm_examples import examples, REVIEW_ROLES, STUDY_BASES
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
 KINDS = ("mechanism", "conditions", "visibility", "example")
 QA_KINDS = ("parameter", "anatomy", "differential", "reduction")
 SCENARIOS = ("pattern", "evidence", "pattern", "terminology", "verification",
              "evidence", "evidence", "impact", "impact", "impact")
-TOPIC_ORDER = KINDS + tuple(k for k in QA_KINDS for _ in range(2)) + SCENARIOS
+TOPIC_START = KINDS + tuple(k for k in QA_KINDS for _ in range(2))
 ROLE_BASES = {"algorithm": {"method"}, "protocol": {"method", "result"}, "finding": {"result"},
               "limitation": {"inference"}, "training": {"method"}, "validation": {"proposal"}}
 INPUTS = {"projection", "paired", "phantom", "multiphase", "image", "reconstruction",
@@ -38,6 +38,14 @@ def check_workbook(qa, texts):
                     links[pos] = formula.split('"')[1]
             topics = list(dict.fromkeys(t["topic_id"] for t in texts))
             assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 2 * len(topics))
+            if n == 2:
+                counts = Counter(t["topic_id"] for t in texts if t["format"] == "qa")
+                layout = {}
+                header = 5 + 2 * len(topics)
+                for index, topic in enumerate(topics):
+                    layout[topic] = (5 + 2 * index, header)
+                    header += counts[topic] + 1
+                positions = Counter()
             for offset, rec in enumerate(records):
                 if n == 1:
                     i = 5 + offset
@@ -47,10 +55,12 @@ def check_workbook(qa, texts):
                     assert links[f"G{i}"] == rec["image"]
                     assert links[f"H{i}"] == rec["source"]["url"]
                 else:
-                    topic, part = divmod(offset, len(TOPIC_ORDER))
-                    i = 5 + topic * 2
-                    header = 5 + 2 * len(topics) + topic * 19
+                    topic = rec["topic_id"]
+                    i, header = layout[topic]
+                    part = positions[topic]
+                    positions[topic] += 1
                     assert cells[f"A{i}"] == rec["type"]
+                    assert cells[f"A{i+1}"] == f"查看 {counts[topic]} 道题 ↓"
                     assert links[f"A{i+1}"] == f"#'伪影知识'!A{header}"
                     assert links[f"A{header}"] == f"#'伪影知识'!A{i}"
                     if part < len(KINDS):
@@ -61,11 +71,14 @@ def check_workbook(qa, texts):
                         row = header + 1 + part - len(KINDS)
                         assert cells[f"C{row}"] == rec["question"], rec["id"]
                         assert cells[f"G{row}"] == rec["answer"], rec["id"]
-                        if rec["kind"] == "reduction":
+                        if "correction_review" in rec:
                             assert cells[f"A{row}"] == REVIEW_ROLES[rec["correction_review"]["role"]]
                         link = f"I{row}"
                     assert links[link] == rec["sources"][0]["url"]
                     assert cells[link].startswith(rec["sources"][0]["label"])
+                    if rec["kind"] == "study":
+                        note = "教学演算" if rec["teaching_example"] else STUDY_BASES[rec["correction_review"]["basis"]]
+                        assert cells[link].endswith(" · " + note), rec["id"]
         anchors = [(int(a.findtext("{*}from/{*}row")), int(a.findtext("{*}from/{*}col")))
                    for a in xml("drawings/drawing1")]
         starts = [(i + 4, 0) for i, item in enumerate(qa) if not i or item["image"] != qa[i-1]["image"]]
@@ -79,15 +92,25 @@ def check_correction(qa, texts):
                            ("text", "text_en", "question", "answer", "question_en", "answer_en"))
         assert not any(term in content.lower() for term in
                        ("消除", "去金属处理", "完全消失", "eliminat", "completely disappeared")), rec["id"]
-        assert ("correction_review" in rec) == (rec.get("kind") == "reduction"), rec["id"]
-    rows = [t for t in texts if t["kind"] == "reduction"]
+        assert ("correction_review" in rec) == (rec.get("kind") in {"reduction", "study"}), rec["id"]
+    rows = [t for t in texts if "correction_review" in t]
+    study = [t for t in rows if t["kind"] == "study"]
+    assert len(study) == 160 and sum(t["teaching_example"] for t in study) == 8
+    assert len({t["sources"][0]["url"] for t in study}) == 52
+    assert Counter(t["correction_review"]["basis"] for t in study) == {
+        "method": 25, "result": 27, "inference": 59, "proposal": 49}
+    for t in study:
+        assert t["origin"] == "literature_qa" and t["format"] == "qa"
+        assert t["teaching_example"] == ("教学演算" in t["source_note"])
+        if t["teaching_example"]:
+            assert t["correction_review"]["basis"] in {"inference", "proposal"}
     sources = {s["url"] for t in rows for s in t["sources"]}
     review = rd(ROOT / "docs/CT_CORRECTION_REVIEW.md")
-    assert len(sources) == 38 and all(f"]({url})" in review for url in sources)
+    assert len(sources) == 52 and all(f"]({url})" in review for url in sources)
     assert Counter(r["correction_review"]["basis"] for r in rows) == {
-        "method": 21, "proposal": 11, "inference": 8, "result": 6}
+        "method": 46, "proposal": 60, "inference": 67, "result": 33}
     assert Counter(r["correction_review"]["role"] for r in rows) == {
-        "algorithm": 16, "validation": 11, "limitation": 8, "protocol": 6, "finding": 4, "training": 1}
+        "algorithm": 33, "validation": 60, "limitation": 67, "protocol": 10, "finding": 30, "training": 6}
     for rec in rows:
         meta = rec["correction_review"]
         assert meta["basis"] in ROLE_BASES[meta["role"]] and meta["input"] in INPUTS, rec["id"]
@@ -98,6 +121,10 @@ def check_correction(qa, texts):
         for lang, suffix in (("zh", ""), ("en", "_en")):
             output = list(examples("qa", lang, BANK, role=role))
             assert [r["messages"][0]["content"] for r in output] == [t["question"+suffix] for t in selection]
+    for bases in [*[(key,) for key in STUDY_BASES], ("method", "result")]:
+        selection = [t for t in study if t["correction_review"]["basis"] in bases]
+        output = examples("qa", root=BANK, kind="study", bases=bases)
+        assert [r["messages"][0]["content"] for r in output] == [t["question"] for t in selection]
 
 
 def check_records(qa, texts):
@@ -126,15 +153,20 @@ def check_records(qa, texts):
         assert sha(BANK / path) == digest, path
     topics = list(dict.fromkeys(t["topic_id"] for t in texts))
     assert set(topics) == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
-    assert len(texts) == len({t["id"] for t in texts}) == 23 * len(TOPIC_ORDER)
-    assert [(r["topic_id"], r["kind"]) for r in texts] == [(k, v) for k in topics for v in TOPIC_ORDER]
-    assert len({s["url"] for r in texts for s in r["sources"]}) == 60
+    assert len(texts) == len({t["id"] for t in texts}) == 666
+    order = []
+    for topic in topics:
+        study = [t for t in texts if t["topic_id"] == topic and t["kind"] == "study"]
+        assert study and [r["id"] for r in study] == [f"{topic}.study{i+1:02d}" for i in range(len(study))]
+        order.extend((topic, k) for k in TOPIC_START + ("study",) * len(study) + SCENARIOS)
+    assert [(r["topic_id"], r["kind"]) for r in texts] == order
+    assert len({s["url"] for r in texts for s in r["sources"]}) == 69
     originals = {r["id"]: r for r in lines(ROOT / "data/v2/authored.jsonl")}
     assert {t["seed_id"] for t in texts if "seed_id" in t} == set(originals)
     passages = {r["id"]: r for r in texts if r["format"] == "passage"}
     questions = [r for r in texts if r["format"] == "qa"]
-    assert len(passages) == 92 and len(questions) == 414
-    assert Counter(x["origin"] for x in questions) == {"literature_qa": 184, "authored_scenario": 230}
+    assert len(passages) == 92 and len(questions) == 574
+    assert Counter(x["origin"] for x in questions) == {"literature_qa": 344, "authored_scenario": 230}
     assert Counter(t["answer"].split("。")[0] for t in questions if t["kind"] == "evidence") == {
         "支持": 23, "不支持": 23, "证据不足": 23}
     for suffix in ("", "_en"):
