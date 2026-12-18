@@ -1,0 +1,77 @@
+# 用这两类数据训练 CT 伪影模型
+
+## 先决定模型要学什么
+
+若首项任务是**看图判断伪影类别**，核心监督应来自图像和经核对的类别。文字 QA 适合教模型用词、辨别相似表现和表达证据不足。学会读一段已经描述了条纹的文字，不能证明模型能从像素里找到条纹。
+
+- **生成式 VLM** 可用「原图＋问题 → 简短答案」练习视觉问答，用纯文字 QA 辅助指令训练。监督微调时只计算助手回答部分的损失。保留 92 段原理短文作为检索和编题资料，小规模起步时可先不做继续预训练。
+- **图像分类器** 优先准备同一标注规范下的图像和类别。若一张图有多个伪影，应明确多标签规则，未确认的类别不能直接填阴性。若一个 Figure 有多个对照面板，先标明评估面板再按图像单位训练。
+- **CLIP 类双编码器** 可把经过筛选的可见形态描述用作类别提示词，与图像嵌入比较。纯文字问答缺少视觉输入，无法独立提供图文对齐监督。
+
+[LLaVA-Med](https://arxiv.org/abs/2306.00890) 的训练先对齐医学图像和概念，再做多模态指令微调。[Qwen2-VL 的训练说明](https://arxiv.org/html/2409.12191v2) 展示了纯文字对话与多模态对话共同参与指令微调的做法。[CLIP](https://arxiv.org/abs/2103.00020) 则提供了利用类别文本做图像识别的思路。这里的分工是本项目的建议，尚未通过本库的分类实验验证。
+
+## 如何读取
+
+在解压后的 `CT` 目录运行以下命令。在仓库根目录运行时，将脚本名改成 `pipeline/vlm_examples.py`。只依赖 Python 3.10 以上版本的标准库。省略 `--out` 会预览一条，指定文件名会写出所有匹配行，并保留已有同名文件。
+
+```sh
+python vlm_examples.py passage --topic metal_dental
+python vlm_examples.py qa --kind reduction --out reduction_zh.jsonl
+python vlm_examples.py qa --origin authored_scenario --lang en
+python vlm_examples.py vqa
+```
+
+以 `ring_multiple.reduction1` 为例，文字题会导出为一轮对话，包含一问一答。
+
+```json
+{
+  "messages": [
+    {"role": "user", "content": "稀疏模型怎样分离引起环纹的异常？"},
+    {"role": "assistant", "content": "把测量分成理想投影和误差分量，对后者增加稀疏约束。"}
+  ]
+}
+```
+
+视觉题 `Q002` 会保留论文整图和面板定位信息。
+
+```json
+{
+  "messages": [
+    {"role": "user", "content": [
+      {"type": "image", "image": "figures/R008-F04.jpg"},
+      {"type": "text", "text": "A 和 B 中，哪一幅更容易辨认舌体轮廓？"}
+    ]},
+    {"role": "assistant", "content": "B。舌体轮廓清楚，A 中横穿口腔的粗大暗带在 B 的舌体区域不明显。"}
+  ]
+}
+```
+
+脚本输出通用示例。图像路径以原始 JSONL 所在目录为基准。接入实际模型时用对应的图像处理器和对话模板编码，按照模板处理图像占位符。推理时只送用户消息，助手回答只用于监督或评分。避免将 `text.jsonl` 的整行直接当提示词，问答行的 `text` 已经合并了题目和答案。
+
+## 文本的生成与追溯
+
+- 92 条 `literature_synthesis` 保留原有中英文短文。短文的 `text` 含标题与正文。
+- 184 条 `literature_qa` 按参考论文和成像原理编写，覆盖 `parameter`、`anatomy`、`differential`、`reduction`。其中包括根据论文方法设计的验证问题，回答并非原文摘录。
+- 230 条 `authored_scenario` 使用项目原有的 230 条双语描述编题。按 `seed_id` 可在仓库的 `data/v2/authored.jsonl` 回查原句，按 `reference_id` 在同一文本文件回查有关原理。包括 46 道表现识别、69 道证据判断、23 道术语改写、23 道复核题和 69 道局部影响题。证据判断的支持、不支持和证据不足各 23 道。
+- `teaching_example=true` 标明编写的情境或假设演算。参考论文为原理提供依据，情境不代表论文患者。所有记录均待专业复核。类别、来源、情境家族和审核字段只用于追溯、分组和过滤。
+
+## 从伪影校正研究中提取了哪些问题
+
+| 研究方向 | 训练时要分辨的内容 | 可回查的论文与题号 |
+|---|---|---|
+| 金属投影修复 | 识别受影响的射线，理解先验归一化和插值局限 | [Meyer 等](https://pubmed.ncbi.nlm.nih.gov/21089784/) · `mar_lucency.reduction2` |
+| 牙科条纹 | 口位、重建核和虚拟单能量会改变局部表现，按解剖部位核对 | [Bae 等](https://pmc.ncbi.nlm.nih.gov/articles/PMC7971535/) 与 [Risch 等](https://pubmed.ncbi.nlm.nih.gov/36897803/) · `metal_dental.parameter1` |
+| 金属校正后新增伪影 | 条纹减轻时仍需检查骨缘是否新增缺口 | [Wayer 等](https://pmc.ncbi.nlm.nih.gov/articles/PMC6975108/) · `mar_lucency.differential1` |
+| 运动补偿 | 全头刚性位移与局部软组织变形的区别 | [Jang 等](https://pubmed.ncbi.nlm.nih.gov/29194656/) 与 [Wu 等](https://pmc.ncbi.nlm.nih.gov/articles/PMC8511518/) · `motion_double.reduction2` |
+| 束硬化 | 如何用投影一致性估计补偿 | [Tang 等](https://pubmed.ncbi.nlm.nih.gov/29863486/) · `bone_band.reduction2` |
+| 环状伪影 | 固定通道偏差、投影误差分解与模拟环纹的边界 | [Kim 等](https://pubmed.ncbi.nlm.nih.gov/24921532/)、[Selim 等](https://pubmed.ncbi.nlm.nih.gov/35763462/) 与 [Hein 等](https://pubmed.ncbi.nlm.nih.gov/39842097/) · `ring_multiple.reduction1` |
+| 去噪与分辨率 | 同时检查噪声、细节和低对比可检出性 | [Higaki 等](https://pubmed.ncbi.nlm.nih.gov/31818389/) · `quantum_mottle.reduction1` |
+| 视野截断 | 扩展视野后需检查体表位置与 CT 值 | [Fonseca 等](https://pubmed.ncbi.nlm.nih.gov/33978240/) · `truncation.reduction2` |
+| 风车与阶梯伪影 | 纵向补采样与跨心搏拼接是不同问题 | [Magonov 等](https://pubmed.ncbi.nlm.nih.gov/38227833/) 和 [Moser 等](https://pubmed.ncbi.nlm.nih.gov/38284879/) · `windmill.reduction2`、`stair_step.reduction2` |
+
+## 怎样验证文字是否帮助了分类
+
+1. **先切分，再导出**。在原始 JSONL 保留 ID 和来源。相同病例、整图和子图、校正前后、同一论文及跨论文重复图放在一起。中英译文和相同 `seed_family` 同组。若按论文留出测试，把引用该测试论文的文字也从训练中排除。单独做陌生主题测试时才按 `topic_id` 整体留出。
+2. **用相同的视觉样本做对照**。固定视觉数据、初始模型、视觉样本曝光次数和评价集。先用视觉监督，再加入文献 QA，再加入情境 QA。另报告总训练步数及文字 token 预算，避免把额外计算量误当作文本效果。不要按 414 比 31 的文件行数直接决定采样权重。
+3. **用图像测试分类**。对独立且已审核的 CT 图像报告宏平均 F1、每类召回率和混淆情况。比较有图、遮图和打乱配图后的表现，检查模型是否依赖题干和面板文字。图像类别、目标显示是否受限、临床严重程度分开评估。
+4. **当前边界**。19 幅整图对应 31 个研究问答，其中 4 幅含模拟成分。这个规模适合验证读取、标注和对照流程。正式分类指标需要独立、经审核的图像样本。本次没有训练模型或报告准确率。

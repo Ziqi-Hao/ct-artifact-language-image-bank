@@ -1,15 +1,21 @@
 """Check the two curated JSONL files, their Excel view and the portable ZIP."""
 import argparse
 import zipfile
+from collections import Counter
 from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
+from vlm_examples import examples
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
 KINDS = ("mechanism", "conditions", "visibility", "example")
+QA_KINDS = ("parameter", "anatomy", "differential", "reduction")
+SCENARIOS = ("pattern", "evidence", "pattern", "terminology", "verification",
+             "evidence", "evidence", "impact", "impact", "impact")
+TOPIC_ORDER = KINDS + tuple(k for k in QA_KINDS for _ in range(2)) + SCENARIOS
 
 
 def check_workbook(qa, texts):
-    with zipfile.ZipFile(BANK / "CT.xlsx") as book:
+    with zipfile.ZipFile(BANK / "CT_VLM.xlsx") as book:
         assert book.testzip() is None
         xml = lambda name: ET.fromstring(book.read("xl/" + name + ".xml"))
         names = [node.get("name") for node in xml("workbook").find("{*}sheets")]
@@ -26,7 +32,8 @@ def check_workbook(qa, texts):
                 if formula:
                     assert formula.startswith('HYPERLINK("') and val and "#REF!" not in formula
                     links[pos] = formula.split('"')[1]
-            assert len(links) == len(records) * (2 if n == 1 else 1)
+            topics = list(dict.fromkeys(t["topic_id"] for t in texts))
+            assert len(links) == (2 * len(qa) if n == 1 else len(texts) + 2 * len(topics))
             for offset, rec in enumerate(records):
                 if n == 1:
                     i = 5 + offset
@@ -36,12 +43,23 @@ def check_workbook(qa, texts):
                     assert links[f"G{i}"] == rec["image"]
                     assert links[f"H{i}"] == rec["source"]["url"]
                 else:
-                    topic, part = divmod(offset, len(KINDS))
-                    i, col = 5 + topic * 2, "CEGI"[part]
+                    topic, part = divmod(offset, len(TOPIC_ORDER))
+                    i = 5 + topic * 2
+                    header = 5 + 2 * len(topics) + topic * 19
                     assert cells[f"A{i}"] == rec["type"]
-                    assert cells[f"{col}{i}"] == rec["text"].split("\n")[1], rec["id"]
-                    assert links[f"{col}{i+1}"] == rec["sources"][0]["url"]
-                    assert cells[f"{col}{i+1}"] == rec["sources"][0]["label"]
+                    assert links[f"A{i+1}"] == f"#'伪影知识'!A{header}"
+                    assert links[f"A{header}"] == f"#'伪影知识'!A{i}"
+                    if part < len(KINDS):
+                        col = "CEGI"[part]
+                        assert cells[f"{col}{i}"] == rec["text"].split("\n")[1], rec["id"]
+                        link = f"{col}{i+1}"
+                    else:
+                        row = header + 1 + part - len(KINDS)
+                        assert cells[f"C{row}"] == rec["question"], rec["id"]
+                        assert cells[f"G{row}"] == rec["answer"], rec["id"]
+                        link = f"I{row}"
+                    assert links[link] == rec["sources"][0]["url"]
+                    assert cells[link].startswith(rec["sources"][0]["label"])
         anchors = [(int(a.findtext("{*}from/{*}row")), int(a.findtext("{*}from/{*}col")))
                    for a in xml("drawings/drawing1")]
         starts = [(i + 4, 0) for i, item in enumerate(qa) if not i or item["image"] != qa[i-1]["image"]]
@@ -73,20 +91,53 @@ def check_records(qa, texts):
         assert sha(BANK / path) == digest, path
     topics = list(dict.fromkeys(t["topic_id"] for t in texts))
     assert set(topics) == set(js(ROOT / "configs/artifact_23_to_8.json")["mapping"])
-    assert len(texts) == len({t["id"] for t in texts}) == 23 * len(KINDS)
-    assert [(r["topic_id"], r["kind"]) for r in texts] == [(k, v) for k in topics for v in KINDS]
-    assert len({s["url"] for r in texts for s in r["sources"]}) == 35
+    assert len(texts) == len({t["id"] for t in texts}) == 23 * len(TOPIC_ORDER)
+    assert [(r["topic_id"], r["kind"]) for r in texts] == [(k, v) for k in topics for v in TOPIC_ORDER]
+    assert len({s["url"] for r in texts for s in r["sources"]}) == 60
+    originals = {r["id"]: r for r in lines(ROOT / "data/v2/authored.jsonl")}
+    assert {t["seed_id"] for t in texts if "seed_id" in t} == set(originals)
+    passages = {r["id"]: r for r in texts if r["format"] == "passage"}
+    questions = [r for r in texts if r["format"] == "qa"]
+    assert len(passages) == 92 and len(questions) == 414
+    assert Counter(x["origin"] for x in questions) == {"literature_qa": 184, "authored_scenario": 230}
+    assert Counter(t["answer"].split("。")[0] for t in questions if t["kind"] == "evidence") == {
+        "支持": 23, "不支持": 23, "证据不足": 23}
     for suffix in ("", "_en"):
-        assert len({t["text"+suffix].split("\n")[1] for t in texts}) == len(texts)
+        for field in ("question", "answer"):
+            assert len({t[field+suffix] for t in questions}) == len(questions)
+        assert len({t["text"+suffix] for t in texts}) == len(texts)
         assert len({(t["topic_id"], t["type"+suffix]) for t in texts}) == len(topics)
     for t in texts:
-        assert t["id"] == t["topic_id"] + "." + t["kind"]
+        assert t["id"].startswith(t["topic_id"] + ".")
         assert "image" not in t and t["sources"] and t["source_note"]
         assert all(s["title"] and s["label"] and s["url"].startswith("https://") for s in t["sources"])
-        assert t["teaching_example"] == (t["kind"] == "example" or t["id"] == "quantum_mottle.mechanism")
+        if t["origin"] == "authored_scenario":
+            seed = originals[t["seed_id"]]
+            assert t["teaching_example"] and seed["family_id"] == t["seed_family"]
+            assert t["seed_id"].startswith(t["topic_id"]+"-")
+            assert t["question"].startswith(seed["zh"]) and t["question_en"].startswith(seed["en"])
+            assert passages[t["reference_id"]]["topic_id"] == t["topic_id"]
         for suffix in ("", "_en"):
-            title, paragraph = t["text" + suffix].split("\n")
-            assert title == t["type"+suffix] and paragraph.strip()
+            first, second = t["text" + suffix].split("\n")
+            assert first.strip() and second.strip()
+            if t["format"] == "passage":
+                assert first == t["type"+suffix] and t["kind"] in KINDS
+            else:
+                assert first == t["question"+suffix] and second == t["answer"+suffix]
+                assert second.casefold() not in first.casefold(), t["id"]
+    for lang, suffix in (("zh", ""), ("en", "_en")):
+        for mode, selection in (("vqa", qa), ("qa", questions), ("passage", passages.values())):
+            result = list(examples(mode, lang, BANK))
+            assert len(result) == len(selection)
+            for rec, record in zip(selection, result):
+                if mode == "passage":
+                    assert record == {"text": rec["text"+suffix]}
+                    continue
+                question = rec["question"+suffix]
+                if mode == "vqa":
+                    question = [{"type": "image", "image": rec["image"]}, {"type": "text", "text": question}]
+                assert record == {"messages": [{"role": "user", "content": question},
+                                                 {"role": "assistant", "content": rec["answer"+suffix]}]}
     assert all(r["reviewed"] is False for r in qa + texts)
     return papers, images
 
@@ -105,8 +156,10 @@ def verify_two_sets(pack=False):
             "尚待专业复核。每道题的原图链接或文献入口、图号、面板、许可和文件校验值见 vqa.jsonl 的 source。"
             "文字参考文献见 text.jsonl 的 sources。标为 teaching_example=true 的情境和演算用来解释原理，"
             "不代表新增患者或实测数据。\n\n")
-    files = {p: (BANK / p).read_bytes() for p in ("CT.xlsx", "vqa.jsonl", "text.jsonl", *images)}
+    files = {p: (BANK / p).read_bytes() for p in ("CT_VLM.xlsx", "vqa.jsonl", "text.jsonl", *images)}
     files["ATTRIBUTION.md"] = (note + "".join("### " + x for x in credits)).encode("utf8")
+    files["vlm_examples.py"] = (ROOT / "pipeline/vlm_examples.py").read_bytes()
+    files["VLM_FORMATS.md"] = (ROOT / "docs/VLM_FORMATS.md").read_bytes()
     if pack:
         with zipfile.ZipFile(PACKAGE, "w") as z:
             for key in sorted(files):

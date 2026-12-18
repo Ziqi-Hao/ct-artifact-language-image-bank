@@ -1,6 +1,6 @@
 // From the repository root, run python pipeline/release_views.py to refresh
 // the thumbnail cache, then node work_ledger/two_sheets.mjs with @oai/artifact-tool.
-// Review the previews, copy work_ledger/figwork/CT.xlsx to bank/CT.xlsx,
+// Review the previews, copy work_ledger/figwork/CT.xlsx to bank/CT_VLM.xlsx,
 // refresh bank/SHA256SUMS.txt and run python pipeline/two_sets.py --pack.
 import fs from 'node:fs/promises';
 import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
@@ -29,7 +29,7 @@ function header(sh,widths,labels,title,subtitle,n){
  headline(sh,'A1:'+last+'1',title,white,navy,17,true);
  headline(sh,'A2:'+last+'2',subtitle,mint,deep,10);
  const bar=sh.getRange('A4:'+last+'4'); bar.values=[labels];format(bar,navy,white,10,true,'center');
- sh.freezePanes.freezeRows(4);sh.freezePanes.freezeColumns(1);
+ sh.freezePanes.freezeRows(sh===t?2:4);sh.freezePanes.freezeColumns(1);
 }
 const quote=s=>'"'+String(s).replaceAll('"','""')+'"';
 function jump(sh,cell,target,caption){
@@ -66,12 +66,20 @@ for(const [k,image] of figs.entries()){
 const topics=Array.from(new Set(articles.map(x=>x.topic_id)));
 const kinds=['mechanism','conditions','visibility','example'];
 const sources=new Set(articles.flatMap(x=>x.sources.map(s=>s.url)));
+const tags={parameter:'参数变化',anatomy:'解剖与位置',differential:'相似表现',reduction:'校正与验证',
+ pattern:'识别表现',evidence:'证据判断',terminology:'规范表述',verification:'核对方法',impact:'局部影响'};
+const startQA=5+topics.length*2;
+const nQuestions=articles.filter(x=>x.format==='qa').length;
+const target=n=>"#'伪影知识'!A"+n;
 header(t,[158,15,299,18,293,18,293,18,299],
- ['类型或表现','','怎样形成','','什么情况下容易出现','','在哪里看得更清楚','','对照举例'],
- '  02    CT 伪影的成因与观察方法',
- '   '+topics.length+' 个主题  ·  '+articles.length+' 段文字  ·  '+sources.size+' 项参考资料      每段下方蓝字链接主要出处。数字演算和右栏情境为教学举例，内容待专业复核。',topics.length*2);
+ ['主题与问答入口','','怎样形成','','什么情况下容易出现','','在哪里看得更清楚','','对照举例'],
+ '  02    CT 伪影知识与文字问答',
+ '   '+topics.length+' 个主题  ·  '+(articles.length-nQuestions)+' 段短文  ·  '+nQuestions+' 道文字题  ·  '+sources.size+' 项参考资料      点左侧蓝字跳到对应问答。对照情境与演算为教学示例，内容待专业复核。',topics.length*3+nQuestions);
 for(const [i,topic] of topics.entries()){
- const group=articles.filter(x=>x.topic_id===topic);
+ const group=articles.filter(x=>x.topic_id===topic&&x.format==='passage');
+ const questions=articles.filter(x=>x.topic_id===topic&&x.format==='qa');
+ const dest=startQA+i*19;
+ if(questions.length!==18)throw Error(topic);
  if(group.length!==4||group.some((x,j)=>x.kind!==kinds[j]))throw Error(topic);
  const n=5+2*i, shade=i%2?pale:white;
  const row=t.getRange('A'+n+':I'+n), refs=t.getRange('A'+(n+1)+':I'+(n+1));
@@ -80,14 +88,34 @@ for(const [i,topic] of topics.entries()){
  format(row,shade,ink,11);format(refs,shade,ink,10);
  row.format.rowHeightPx=Math.max(...paragraphs.map(p=>Math.ceil(p.length/18)))*21+24;
  refs.format.rowHeightPx=32;
- headline(t,'A'+n+':A'+(n+1),group[0].type,i%2?mint:mist,deep,11,true,'center');
+ t.getRange('A'+n).values=[[group[0].type]];
+ format(t.getRange('A'+n+':A'+(n+1)),i%2?mint:mist,deep,11,true,'center');
+ jump(t,'A'+(n+1),target(dest),'查看 18 道题 ↓');
  for(const [j,x] of group.entries()){
   const primary=x.sources[0];
   jump(t,'CEGI'[j]+(n+1),primary.url,primary.label);
  }
+ const nav=t.getRange('A'+dest+':I'+dest);
+ format(nav,navy,white,11,true,'center');nav.format.rowHeightPx=44;
+ headline(t,'C'+dest+':E'+dest,group[0].type+'    ·    文字问题',navy,white,11,true,'center');
+ t.getRange('G'+dest).values=[['参考答案']];
+ t.getRange('I'+dest).values=[['主要参考文献']];
+ format(t.getRange('A'+dest),mint);jump(t,'A'+dest,target(n),'↑ 返回本主题');
+ for(const [j,x] of questions.entries()){
+   const m=dest+j+1, bg=j%2?pale:white;
+   const r=t.getRange('A'+m+':I'+m);
+   format(r,bg,ink,11);
+   r.format.rowHeightPx=24+22*Math.max(2,Math.ceil(x.question.length/35),Math.ceil(x.answer.length/17));
+   t.getRange('A'+m).values=[[tags[x.kind]]];
+   format(t.getRange('A'+m),j<8?mint:'#E1EEF5',j<8?deep:navy,10,true,'center');
+   headline(t,'C'+m+':E'+m,x.question,bg,ink,11);
+   t.getRange('G'+m).values=[[x.answer]];
+   const paper=x.sources[0];
+   jump(t,'I'+m,paper.url,paper.label+(x.seed_id?' · 情境题原理':''));
+ }
 }
 wb.recalculate();
-for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:I10'],[3,t,'A31:I36'],[4,t,'A45:I50']]){
+for(const [i,sh,area] of [[1,v,'A1:H10'],[2,t,'A1:I10'],[3,t,'A51:I60'],[4,t,'A470:I488']]){
  const png=await wb.render({sheetName:sh.name,range:area,scale:0.91,format:'png'});
  await fs.writeFile(local('figwork/preview_two_'+i+'.png'),new Uint8Array(await png.arrayBuffer()));
 }

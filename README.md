@@ -1,8 +1,8 @@
 # CT 伪影图像问答与知识文本
 
-**[下载两类数据和原图（ZIP，约 3.7 MB）](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_VQA_text.zip)**　·　[只看两页 Excel](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT.xlsx)
+**[下载两类数据和原图（ZIP，约 3.9 MB）](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_VQA_text.zip)**　·　[只看两页 Excel](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT_VLM.xlsx)　·　[VLM 训练格式与伪影校正论文](docs/VLM_FORMATS.md)
 
-完整解压后打开 `CT/CT.xlsx`。第一页看图答题，第二页查伪影知识。Excel 用中文展示，两个 JSONL 文件都保留中英文，每行对应一条记录。
+完整解压后打开 `CT/CT_VLM.xlsx`。第一页看图答题，第二页查伪影知识。点击主题下方的「查看 18 道题」即可跳到问答区。Excel 用中文展示。两个 JSONL 文件每行保留同一条记录的中英文版本，译文不重复计数。
 
 ## 1. 论文原图 VQA
 
@@ -14,18 +14,17 @@
 
 ## 2. 伪影知识文本
 
-[**text.jsonl**](bank/text.jsonl) 收录 **23 个主题、92 段双语文本**，参考 35 项文献资料。去掉标题后，中文正文共 9,206 个字符，英文正文共 4,626 词。Excel 第二页按主题横向排列，每段下方的蓝字可打开主要参考资料。
+[**text.jsonl**](bank/text.jsonl) 收录 **23 个主题、506 条双语知识文本**，共引用 60 项资料。每个主题有 4 段短文和 18 道纯文字题。
 
-| 每个主题的四段文字 | `kind` | 以肩部光子不足样条纹为例 |
-|---|---|---|
-| 怎样形成 | `mechanism` | 某些角度透射光子过少，衰减估计不稳定，误差在重建时沿对应方向延伸。 |
-| 什么情况下容易出现 | `conditions` | 射线横穿双肩时经过的肌肉和骨骼很厚，侧向信号可能特别弱。 |
-| 在哪里看得更清楚 | `visibility` | 在颈胸交界的轴位软组织窗看横向粗糙条纹，再与上方颈部比较。 |
-| 对照举例 | `example` | 比较颗粒状条纹和宽而平滑的暗带，说明单看图像还不能确定光子计数。 |
+| 内容 | 数量 | 适合的用途 |
+|---|---:|---|
+| 原理短文 | 92 | 理解形成机制、易发条件、观察方法和对照情境 |
+| 文献知识问答 | 184 | 扫描参数、解剖位置、相似表现、校正与验证各 46 题 |
+| 文字情境问答 | 230 | 根据合成的观察描述练习识别、证据判断、术语、复核和局部影响 |
 
-示例依据 [Barrett 与 Keat 的综述](https://pubmed.ncbi.nlm.nih.gov/15537976/) 和 [CT 成像教材第 8 章](https://www.ncbi.nlm.nih.gov/books/NBK546157/)。对照情境和数字演算标为 `teaching_example: true`，不计作真实病例。
+原理短文用 `format=passage`，两类文字题共 414 道，均用 `format=qa`。文字问答只用问题和答案，不配图。按 `topic_id` 查主题，按 `kind` 查任务，按 `sources` 与 `source_note` 查出处。
 
-每行用 `text` 或 `text_en` 直接读取标题及正文，来源和定位线索见 `sources` 与 `source_note`。旧版以主题为一行，新版用 `topic_id` 保留原主题编号，`id` 区分每一段。训练时把同主题的四段和对应译文放在同一数据分组中。
+在解压后的 `CT` 目录运行 `python vlm_examples.py qa --kind reduction` 可预览校正题的对话格式。命令加上 `--out reduction.jsonl` 即可导出 46 道题。在仓库根目录使用 `python pipeline/vlm_examples.py` 加上相同参数。
 
 两类内容均为依据论文整理的研究草稿，尚待专业复核（`reviewed: false`）。用于伪影分类前，需另行核对类别和严重程度标签。
 

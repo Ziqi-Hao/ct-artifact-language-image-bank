@@ -1,0 +1,70 @@
+"""Stream one input format at a time. Data are research drafts, not adjudicated labels."""
+import argparse
+import json
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+DATA = HERE if (HERE / "vqa.jsonl").exists() else HERE.parent / "bank"
+
+
+def as_example(row, lang="zh"):
+    """Output a model-neutral draft. Apply your model's image processor/chat template later."""
+    suffix = {"zh": "", "en": "_en"}[lang]
+    if row.get("format") == "passage":
+        return {"text": row["text" + suffix]}
+    question = row["question" + suffix]
+    if "image" in row:
+        # Resolve the image path from the data root, not from the export destination.
+        question = [{"type": "image", "image": row["image"]},
+                    {"type": "text", "text": question}]
+    return {"messages": [
+        {"role": "user", "content": question},
+        {"role": "assistant", "content": row["answer" + suffix]},
+    ]}
+
+
+def examples(mode, lang="zh", root=DATA, kind=None, origin=None, topic=None):
+    source = "vqa.jsonl" if mode == "vqa" else "text.jsonl"
+    with (root / source).open(encoding="utf8") as stream:
+        for line in stream:
+            row = json.loads(line)
+            if row.get("format", "vqa") != mode:
+                continue
+            if kind and row.get("kind") != kind:
+                continue
+            if origin and row.get("origin") != origin:
+                continue
+            if topic and row.get("topic_id") != topic:
+                continue
+            if mode == "vqa" and not (root / row["image"]).is_file():
+                raise FileNotFoundError(row["image"])
+            yield as_example(row, lang)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("mode", choices=["qa", "passage", "vqa"])
+    parser.add_argument("--lang", choices=["zh", "en"], default="zh")
+    parser.add_argument("--root", type=Path, default=DATA)
+    parser.add_argument("--kind", help="For example, reduction or evidence")
+    parser.add_argument("--origin", help="For example, literature_qa or authored_scenario")
+    parser.add_argument("--topic", help="For example, metal_dental")
+    parser.add_argument("--out", type=Path, help="New UTF-8 JSONL path. Default: show one record.")
+    args = parser.parse_args()
+    rows = examples(args.mode, args.lang, args.root, args.kind, args.origin, args.topic)
+    selected = list(rows)
+    if not selected:
+        parser.error("No matching records")
+    if args.out:
+        with args.out.open("x", encoding="utf8", newline="\n") as out:
+            for example in selected:
+                out.write(json.dumps(example, ensure_ascii=False) + "\n")
+    else:
+        print(json.dumps(selected[0], ensure_ascii=False, indent=2))
+    print(f"{len(selected)} draft examples matched. Image paths are relative to {args.root}.",
+          file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
