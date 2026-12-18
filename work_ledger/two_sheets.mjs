@@ -66,7 +66,8 @@ for(const [k,image] of figs.entries()){
 const topics=Array.from(new Set(articles.map(x=>x.topic_id)));
 const kinds=['mechanism','conditions','visibility','example'];
 const sources=new Set(articles.flatMap(x=>x.sources.map(s=>s.url)));
-const tags={parameter:'参数变化',anatomy:'解剖与位置',differential:'相似表现',reduction:'校正与验证',
+const reviewRoles={algorithm:'校正算法',protocol:'采集与重建设置',validation:'评估建议',limitation:'适用局限',training:'训练数据构造',finding:'研究结果'};
+const tags={parameter:'参数变化',anatomy:'解剖与位置',differential:'相似表现',
  pattern:'识别表现',evidence:'证据判断',terminology:'规范表述',verification:'核对方法',impact:'局部影响'};
 const startQA=5+topics.length*2;
 const nQuestions=articles.filter(x=>x.format==='qa').length;
@@ -106,7 +107,9 @@ for(const [i,topic] of topics.entries()){
    const r=t.getRange('A'+m+':I'+m);
    format(r,bg,ink,11);
    r.format.rowHeightPx=24+22*Math.max(2,Math.ceil(x.question.length/35),Math.ceil(x.answer.length/17));
-   t.getRange('A'+m).values=[[tags[x.kind]]];
+   const tag=x.kind==='reduction'?reviewRoles[x.correction_review.role]:tags[x.kind];
+   if(!tag)throw Error(x.id);
+   t.getRange('A'+m).values=[[tag]];
    format(t.getRange('A'+m),j<8?mint:'#E1EEF5',j<8?deep:navy,10,true,'center');
    headline(t,'C'+m+':E'+m,x.question,bg,ink,11);
    t.getRange('G'+m).values=[[x.answer]];

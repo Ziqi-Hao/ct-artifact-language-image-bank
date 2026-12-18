@@ -16,6 +16,8 @@
 
 ```sh
 python vlm_examples.py passage --topic metal_dental
+python vlm_examples.py qa --role algorithm
+python vlm_examples.py qa --role validation --lang en
 python vlm_examples.py qa --kind reduction --out reduction_zh.jsonl
 python vlm_examples.py qa --origin authored_scenario --lang en
 python vlm_examples.py vqa
@@ -27,7 +29,7 @@ python vlm_examples.py vqa
 {
   "messages": [
     {"role": "user", "content": "稀疏模型怎样分离引起环纹的异常？"},
-    {"role": "assistant", "content": "把测量分成理想投影和误差分量，对后者增加稀疏约束。"}
+    {"role": "assistant", "content": "把实测投影写成理想投影与通道误差之和，对误差加稀疏约束。只有部分模型还假设同一通道的误差不随角度变化。"}
   ]
 }
 ```
@@ -56,6 +58,10 @@ python vlm_examples.py vqa
 - `teaching_example=true` 标明编写的情境或假设演算。参考论文为原理提供依据，情境不代表论文患者。所有记录均待专业复核。类别、来源、情境家族和审核字段只用于追溯、分组和过滤。
 
 ## 从伪影校正研究中提取了哪些问题
+
+详见 [CT 伪影校正算法审查](CT_CORRECTION_REVIEW.md)。`--kind reduction` 包括 46 道题，按 `correction_review.role` 可细分为算法原理（algorithm，16 题）、评估建议（validation，11 题）、适用局限（limitation，8 题）、采集与重建设置（protocol，6 题）、研究结果（finding，4 题）和训练数据构造（training，1 题）。`basis` 表示答案的主要依据，`input` 表示问题涉及的输入或条件。这些信息和来源都不写入导出的对话。
+
+把“使用了校正算法”留作处理记录。逐幅判断残余伪影、指定目标可见性及处理后新增异常。将校正图直接配成阴性会把处理信息混入分类标签。情境题 `mar_lucency.case03` 和 `bone_band.case10` 仅对原种子的处理用词或可见性表述做了修订，旧版原句仍可按 `seed_id` 查阅。
 
 | 研究方向 | 训练时要分辨的内容 | 可回查的论文与题号 |
 |---|---|---|

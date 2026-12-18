@@ -4,7 +4,7 @@ import zipfile
 from collections import Counter
 from xml.etree import ElementTree as ET
 from build import BANK, ROOT, js, lines, rd, sha
-from vlm_examples import examples
+from vlm_examples import examples, REVIEW_ROLES
 
 PACKAGE = ROOT / "experiments/CT_VQA_text.zip"
 KINDS = ("mechanism", "conditions", "visibility", "example")
@@ -12,6 +12,10 @@ QA_KINDS = ("parameter", "anatomy", "differential", "reduction")
 SCENARIOS = ("pattern", "evidence", "pattern", "terminology", "verification",
              "evidence", "evidence", "impact", "impact", "impact")
 TOPIC_ORDER = KINDS + tuple(k for k in QA_KINDS for _ in range(2)) + SCENARIOS
+ROLE_BASES = {"algorithm": {"method"}, "protocol": {"method", "result"}, "finding": {"result"},
+              "limitation": {"inference"}, "training": {"method"}, "validation": {"proposal"}}
+INPUTS = {"projection", "paired", "phantom", "multiphase", "image", "reconstruction",
+          "spectral", "position", "motion", "hybrid", "hardware"}
 
 
 def check_workbook(qa, texts):
@@ -57,6 +61,8 @@ def check_workbook(qa, texts):
                         row = header + 1 + part - len(KINDS)
                         assert cells[f"C{row}"] == rec["question"], rec["id"]
                         assert cells[f"G{row}"] == rec["answer"], rec["id"]
+                        if rec["kind"] == "reduction":
+                            assert cells[f"A{row}"] == REVIEW_ROLES[rec["correction_review"]["role"]]
                         link = f"I{row}"
                     assert links[link] == rec["sources"][0]["url"]
                     assert cells[link].startswith(rec["sources"][0]["label"])
@@ -66,7 +72,36 @@ def check_workbook(qa, texts):
         assert anchors == starts and len(starts) == len({q["image"] for q in qa})
 
 
+def check_correction(qa, texts):
+    # Preserve the published titles, but check the wording actually sent to the model.
+    for rec in qa + texts:
+        content = " ".join(rec.get(k, "") for k in
+                           ("text", "text_en", "question", "answer", "question_en", "answer_en"))
+        assert not any(term in content.lower() for term in
+                       ("消除", "去金属处理", "完全消失", "eliminat", "completely disappeared")), rec["id"]
+        assert ("correction_review" in rec) == (rec.get("kind") == "reduction"), rec["id"]
+    rows = [t for t in texts if t["kind"] == "reduction"]
+    sources = {s["url"] for t in rows for s in t["sources"]}
+    review = rd(ROOT / "docs/CT_CORRECTION_REVIEW.md")
+    assert len(sources) == 38 and all(f"]({url})" in review for url in sources)
+    assert Counter(r["correction_review"]["basis"] for r in rows) == {
+        "method": 21, "proposal": 11, "inference": 8, "result": 6}
+    assert Counter(r["correction_review"]["role"] for r in rows) == {
+        "algorithm": 16, "validation": 11, "limitation": 8, "protocol": 6, "finding": 4, "training": 1}
+    for rec in rows:
+        meta = rec["correction_review"]
+        assert meta["basis"] in ROLE_BASES[meta["role"]] and meta["input"] in INPUTS, rec["id"]
+        assert rec["source_note"].startswith(rec["sources"][0]["label"])
+        assert all(s["label"] in rec["source_note"] for s in rec["sources"]), rec["id"]
+    for role in REVIEW_ROLES:
+        selection = [t for t in rows if t["correction_review"]["role"] == role]
+        for lang, suffix in (("zh", ""), ("en", "_en")):
+            output = list(examples("qa", lang, BANK, role=role))
+            assert [r["messages"][0]["content"] for r in output] == [t["question"+suffix] for t in selection]
+
+
 def check_records(qa, texts):
+    check_correction(qa, texts)
     figures = {f["id"]: f for f in lines(BANK / "audit/figures.jsonl")}
     previous = {p["id"]: p for p in lines(BANK / "audit/pairs.jsonl")}
     papers = set()
@@ -115,7 +150,13 @@ def check_records(qa, texts):
             seed = originals[t["seed_id"]]
             assert t["teaching_example"] and seed["family_id"] == t["seed_family"]
             assert t["seed_id"].startswith(t["topic_id"]+"-")
-            assert t["question"].startswith(seed["zh"]) and t["question_en"].startswith(seed["en"])
+            zh, en = seed["zh"], seed["en"]
+            # Keep the historical seeds intact and permit only these two terminology edits.
+            if seed["id"] == "mar_lucency-3-obs":
+                zh = zh.replace("只有去金属处理后", "仅金属伪影校正后")
+            if seed["id"] == "bone_band-specific-severe":
+                en = en.replace("eliminates the target boundary", "obscures the target boundary")
+            assert t["question"].startswith(zh) and t["question_en"].startswith(en)
             assert passages[t["reference_id"]]["topic_id"] == t["topic_id"]
         for suffix in ("", "_en"):
             first, second = t["text" + suffix].split("\n")
@@ -160,6 +201,7 @@ def verify_two_sets(pack=False):
     files["ATTRIBUTION.md"] = (note + "".join("### " + x for x in credits)).encode("utf8")
     files["vlm_examples.py"] = (ROOT / "pipeline/vlm_examples.py").read_bytes()
     files["VLM_FORMATS.md"] = (ROOT / "docs/VLM_FORMATS.md").read_bytes()
+    files["CT_CORRECTION_REVIEW.md"] = (ROOT / "docs/CT_CORRECTION_REVIEW.md").read_bytes()
     if pack:
         with zipfile.ZipFile(PACKAGE, "w") as z:
             for key in sorted(files):

@@ -1,6 +1,6 @@
 # CT 伪影图像问答与知识文本
 
-**[下载两类数据和原图（ZIP，约 3.9 MB）](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_VQA_text.zip)**　·　[只看两页 Excel](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT_VLM.xlsx)　·　[VLM 训练格式与伪影校正论文](docs/VLM_FORMATS.md)
+**[下载两类数据和原图（ZIP，约 3.9 MB）](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/experiments/CT_VQA_text.zip)**　·　[只看两页 Excel](https://github.com/Ziqi-Hao/ct-artifact-language-image-bank/raw/refs/heads/main/bank/CT_VLM.xlsx)　·　[CT 伪影校正算法审查](docs/CT_CORRECTION_REVIEW.md)　·　[VLM 训练格式](docs/VLM_FORMATS.md)
 
 完整解压后打开 `CT/CT_VLM.xlsx`。第一页看图答题，第二页查伪影知识。点击主题下方的「查看 18 道题」即可跳到问答区。Excel 用中文展示。两个 JSONL 文件每行保留同一条记录的中英文版本，译文不重复计数。
 
@@ -24,7 +24,9 @@
 
 原理短文用 `format=passage`，两类文字题共 414 道，均用 `format=qa`。文字问答只用问题和答案，不配图。按 `topic_id` 查主题，按 `kind` 查任务，按 `sources` 与 `source_note` 查出处。
 
-在解压后的 `CT` 目录运行 `python vlm_examples.py qa --kind reduction` 可预览校正题的对话格式。命令加上 `--out reduction.jsonl` 即可导出 46 道题。在仓库根目录使用 `python pipeline/vlm_examples.py` 加上相同参数。
+**校正相关的 46 道题**中，16 道讲算法，11 道讲评估建议，8 道讲适用局限，6 道讲采集与重建设置，4 道讲研究结果，1 道讲训练数据构造。Excel 问答区左栏已标明用途。校正后的图像仍需独立判断残余伪影、目标可见性和新增异常。[审查文档](docs/CT_CORRECTION_REVIEW.md)逐类说明了证据与局限。
+
+在解压后的 `CT` 目录运行 `python vlm_examples.py qa --role algorithm` 可预览算法题，加 `--out algorithms.jsonl` 导出这 16 题。用 `python vlm_examples.py qa --kind reduction --out reduction.jsonl` 导出全部 46 题。在仓库根目录使用 `python pipeline/vlm_examples.py` 加上相同参数。
 
 两类内容均为依据论文整理的研究草稿，尚待专业复核（`reviewed: false`）。用于伪影分类前，需另行核对类别和严重程度标签。
 
